@@ -25,10 +25,11 @@ jobs:
         run: |
           AMD64_LIST=$(curl -Ls https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64-apps)
           if [ -n "$AMD64_LIST" ] && echo "$AMD64_LIST" 2>/dev/null | grep -q "^◆ "; then
+            echo "$AMD64_LIST" > x86_64-apps
             ARGS=$(ls apps/ | xargs)
             wait
             for a in $ARGS; do
-              ! echo "$AMD64_LIST" 2>/dev/null | grep -q "◆ $a :" && rm -f "apps/$a" && echo "Removed apps/$a" &
+              ! grep -q "◆ $a :" ./x86_64-apps && rm -f "apps/$a" && echo "Removed apps/$a" && [ -f "icons/$a.png" ] && rm -f "icons/$a.png" &
             done
             wait
           fi
