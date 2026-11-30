@@ -1,0 +1,6 @@
+# comicoptimizer
+===
+ Lightweight tool in Python/PyQt6 to optimize your comic collection. Convert PDF to CBZ, repair damaged archives and reduce image weight via automatic WebP conversion. Intuitive interface with Drag&Drop support and duplicate management. 100% local and open-source..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/shuren81/comicoptimizer

@@ -1,0 +1,6 @@
+# havne
+===
+ OBD-II scan tool and data logger for Windows, Linux and Android: live gauges and charts, whole-car profiles of up to 32 modules, alerts and condition-triggered recording, trouble codes by name, UDS reads, plugins, OBDb imports. J2534, ELM327 (USB, Bluetooth, WiFi), SocketCAN. Qt-free C++17 core behind a C ABI; Qt 6/QML app, havne-cli, Python..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/erickramer42/havne
