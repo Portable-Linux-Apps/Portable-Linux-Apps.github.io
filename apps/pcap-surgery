@@ -1,6 +1,71 @@
 # Pcap Surgery
 ===
- Free Community Edition PCAP analyzer and PCAP editor for local packet detail, bounded rewrite previews, checksum repair, and privacy evidence.
+> Edit, sanitize, and replay PCAP & PCAPNG captures with auto checksum repair.
+
+Free Community Edition PCAP analyzer and packet editor for Windows, macOS, and Linux — inspect flows, preview bounded header rewrites, auto-repair IPv4/TCP/UDP checksums.
+
+Open PCAP or Ethernet PCAPNG captures locally on Windows, macOS, and Linux: Find & Replace across headers and payloads, edit structured IPv4/IPv6/MAC/TCP/UDP fields or raw bytes with live Before/After Hex Diff, apply batch anonymization rules, and replay traffic over UDP/TCP.
+
+**PCAP Surgery Community Edition is free to download and use.** Full local packet inspection, Find & Replace preview, 3-column structured field editing, live Before/After Hex Diff, and Batch Rules dry-run.
+
+## Why PCAP Surgery exists
+
+A local desktop packet-editing workbench built for the step after capture—anonymizing sensitive customer captures before sharing, patching headers and payloads with automatic IPv4/TCP/UDP checksum repair, and replaying lab traffic fixtures.
+
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
+
+### Stop wrestling fragile editcap, tcprewrite, and Scapy scripts.
+
+PCAP Surgery replaces error-prone CLI pipelines with a fast native Rust workbench: edit packet headers and payloads visually, inspect exact Before/After hex diffs, run repeatable batch anonymization rules, replay traffic live over UDP/TCP, and export verified PCAP & PCAPNG files.
+
+### Structured Field Editor + Find & Replace
+
+Search with Filter, Text, or Hex modes (Ctrl+F / Ctrl+H), edit IPv4/IPv6, MAC, TTL, TCP/UDP ports, flags, and variable-length L4 payloads in a 3-column inspector, and let PCAP Surgery recalculate lengths and checksums automatically.
+
+### Live Before/After Hex Diff & L2–L7 Layers
+
+Inspect decoded protocol trees linked to exact byte offsets, verify every modified byte in a 16-byte Before/After hex diff, and confirm green L3/L4 checksum repair badges before writing to disk.
+
+### Floating Batch Packet Rules & Anonymization
+
+Open Batch Packet Rules (Ctrl+Shift+H) to run one-click Vendor Support Safe, Lab Replay Fixture, or Headers Only (L2–L4) presets with dry-run preview, scrub IPs/MACs/DNS/TLS SNI/HTTP secrets, and save reusable .pcapsurgery.json recipes.
+
+### Live Wire TX Scope, UDP/TCP Replay & Verified Export
+
+Replay modified packets onto your target host over UDP or TCP with a 0.1x–100x timing fader and hardware-style TX oscilloscope, then export independently verified .pcap or .pcapng files with SHA-256 audit manifests.
+
+### Visual packet editing with automatic length & checksum repair
+
+- Edit IPv4/IPv6 addresses, MAC addresses, TTL, TCP/UDP ports, TCP flags, and variable-length L4 payloads in a focused 3-column inspector.
+- Switch seamlessly between Filter, Text, and Hex Find & Replace modes (Ctrl+F / Ctrl+H) to patch strings, tokens, or hex sequences across selected or matching packets.
+- Every field edit, payload length change, raw hex edit, and batch rule automatically repairs Ethernet/IP/TCP/UDP lengths and L3/L4 checksums.
+
+### Batch anonymization & team recipes with live hex diff
+
+- Scrub IPv4, IPv6, MAC addresses, DNS query names, TLS SNI hostnames, HTTP Authorization/Cookie/API-Key/Host/X-Forwarded-For headers, emails, and custom secret strings in place.
+- Apply Vendor Support Safe, Lab Replay Fixture, or Headers Only (L2–L4) presets inside the Ctrl+Shift+H Batch Rules modal with instant dry-run preview.
+- Inspect the exact 16-byte Before/After Hex Diff and save standardized .pcapsurgery.json recipes for your team.
+
+### Live Wire TX Replay Studio & verified .pcap / .pcapng export
+
+- Replay edited captures directly to a target host and port over UDP or TCP with a 0.1x–100x rate fader, loop controls, hardware-style Live Wire TX Scope, and real-time TX stream table.
+- Export independently re-parsed .pcap or .pcapng files alongside SHA-256 .manifest.json audit trails and Before/After Artifact Review PDF reports.
+- Capture live packets directly from network interfaces on Windows, Linux, and macOS direct desktop builds.
+
+### Native Rust speed, local desktop license
+
+- Built natively in Rust with egui and ecomp-core — instant launch, dark and light themes, 10 UI languages, zero Electron/WebView overhead, and 100% offline operation.
+- Community Edition includes full local inspection, Find & Replace preview, structured field editing, live Before/After Hex Diff, and Batch Rules dry-run.
+
+## Community Edition is genuinely useful
+
+- Native PCAP & PCAPNG packet workbench
+- Filter / Text / Hex Find & Replace (Ctrl+F / Ctrl+H)
+- 3-column structured field & payload editor
+- Live 16-byte Before/After Hex Diff & checksum preview
+- 100% offline native Rust app (Dark/Light, 10 languages)
+
+Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/pcap-surgery-official
+# SCREENSHOTS: Packet_list_with_the_byte_comparison_below::https://images.hannes-software.com/assets/pcap-surgery/screenshots/packet-detail-b2187a8f27-1280.webp Packet_editor_with_protocol_fields_for_the_selected_packet::https://images.hannes-software.com/assets/pcap-surgery/screenshots/capture-start-5eee1391f9-1280.webp
+# SITES: https://github.com/hannes-wan/pcap-surgery-official https://hannes-software.com/pcap-surgery/download/

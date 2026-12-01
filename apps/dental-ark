@@ -1,6 +1,12 @@
 # Dental Ark
 ===
- Free Community Edition dental clinic management software for local patients, appointments, FDI charting, billing, visit workflow, and restorable backups.
+> Local FDI tooth charting, scheduling, and billing—no monthly fee.
+
+Free Community Edition dental clinic management software for Windows, macOS, and Linux — local SQLite patient records, FDI charting, scheduling, billing, and backups.
+
+Dental Ark gives a small independent dental clinic one local desktop system on Windows, macOS, and Linux for patient records, appointments, visits, FDI tooth charting, treatment notes, billing, images, follow-ups, PDF export, and manual backups—no internet required and no monthly fee.
+
+**Dental Ark Community Edition is free to download and use.** Full clinic workflow for evaluation. Up to 50 patients, 200 visits, 200 appointments, and 100 images. Backups included.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/dental-ark-official
+# SCREENSHOTS: Appointments_in_the_chair_schedule::https://images.hannes-software.com/assets/dental-ark/screenshots/schedule-calendar-d44b7b2e24-1280.webp
+# SITES: https://github.com/hannes-wan/dental-ark-official https://hannes-software.com/dental-ark/download/

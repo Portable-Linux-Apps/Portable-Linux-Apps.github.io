@@ -1,6 +1,46 @@
 # Practice Rack
 ===
- Free Community Edition standalone amp sim and guitar effects rack with a local signal chain, cabinet IR, tuner, looper, recorder, and reusable presets.
+> Plug in and play: desktop guitar amp, cab IR & looper—no DAW.
+
+Free Community Edition standalone amp sim and 16-effect guitar rack for Windows, macOS, and Linux — Neural Amp, Cabinet IR loader, tuner, looper, and WAV recorder.
+
+Practice Rack combines real-time audio input, deterministic drive and effects DSP, cabinet impulse-response convolution, modulation and time effects, a tuner, a looper, and WAV take recording in one desktop rack.
+
+**Practice Rack Community Edition is free to download and use.** All 16 guitar effects, built-in Cabinet IR models, phrase looper, WAV recorder, FFT chromatic tuner, and manual/tap tempo — free forever with no trial timer.
+
+## Why Practice Rack exists
+
+Built for players who want one fast practice surface instead of a DAW session. The signal chain is explicit and inspectable: input conditioning, distinct deterministic drive circuits, tone shaping, cabinet convolution, modulation, delay, reverb, looping, recording, and tuning stay in the same local workflow.
+
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
+
+### Real-time deterministic effects DSP
+
+Run noise gate, dynamics, boost, pitch, drive, excitation, equalization, modulation, delay, and reverb stages in an ordered desktop signal chain.
+
+### Cabinet impulse-response convolution
+
+Load cabinet IR material and convolve it with the processed signal so cabinet coloration belongs to the same monitored path.
+
+### Practice capture without a DAW
+
+Tune, loop, overdub, and record WAV takes from the same rack used for daily input monitoring and tone work.
+
+### Key workflow details
+
+- Reorder and bypass stages without losing their settings, so gain staging and effect order remain deliberate.
+- Amp-voiced and pedal-style drive stages use distinct deterministic nonlinear circuits with explicit shaping, bias, and tone behavior.
+- Cabinet IR convolution, chorus, phaser, tremolo, delay, and reverb share the monitored rack instead of living in disconnected tools.
+- The tuner verifies setup before a take, the looper exposes timing against repeated material, and WAV recording makes the result reviewable.
+
+## Community Edition is genuinely useful
+
+- All 16 guitar effects & 36 factory rigs
+- Built-in Cabinet IR models
+- Looper, WAV recorder, and chromatic tuner
+- Manual/tap tempo & offline desktop monitoring
+
+Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/practice-rack-official
+# SCREENSHOTS: Guitar_effects_modules_in_a_rack_with_output_meters::https://images.hannes-software.com/assets/practice-rack/screenshots/workbench-overview-367fff57bf-1280.webp Cabinet_and_impulse_response_controls_in_the_effects_chain::https://images.hannes-software.com/assets/practice-rack/screenshots/cabinet-ir-44904f58e1-1280.webp
+# SITES: https://github.com/hannes-wan/practice-rack-official https://hannes-software.com/practice-rack/download/

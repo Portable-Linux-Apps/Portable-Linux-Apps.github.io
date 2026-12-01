@@ -1,6 +1,66 @@
 # Lowend Forge
 ===
- Free Community Edition bass tab generator and bass transcription software for local audio-to-tab evidence, four-string review, and correction.
+> Isolate bass lines from local audio and refine editable bass tab.
+
+Free Community Edition bass tab generator for Windows, macOS, and Linux — separate local bass stems, review pitch and onset detection, edit 4-string tab, export MIDI/PDF.
+
+LowEnd Forge is an offline bass-first transcription workbench for Windows, macOS, and Linux: isolate the low-end bass line from local audio, draft editable four-string tab synced with bass clef and waveform review, correct fret positions, and export clean charts.
+
+**LowEnd Forge Community Edition is free to download and use.** Bass detection preview and tab viewing for evaluation. Editing, quantization, and export are optional licensed workflows.
+
+## Why LowEnd Forge exists
+
+Built for bass players, teachers, and transcribers who need an instrument-focused workflow on Windows, macOS, and Linux: turn a local recording into editable four-string bass tab and bass-clef charts while keeping the audio context side by side.
+
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
+
+### Stop guessing under the guitars. Put the bass line on the grid.
+
+LowEnd Forge is a local desktop command center for bass isolation, editable four-string tab, waveform-locked review, chord context, follow playback, quantization, and export. It does not pretend dense records are clean data. It gives bass players a faster way to get to the truth.
+
+### Bass-first transcription
+
+Run one focused pass that isolates the bass role, traces the low-register line, maps it to four-string positions, and keeps every note editable.
+
+### Playable four-string tab
+
+Review G-D-A-E string lanes with fret positions, waveform timing, chord regions, and automatic follow playback in one dense workbench.
+
+### MIDI and PDF handoff
+
+Use the current desktop export actions to write MIDI for pitch-and-timing work or PDF for a rendered bass-tab page. A separate MusicXML backend exists only as a limited compatibility draft and is not exposed by the current UI.
+
+### The first pass is bass-first
+
+- Start from a local song and run a bass-focused transcription path instead of feeding the whole mix to a generic note detector.
+- Create an editable four-string tab draft with the waveform, chord regions, and playhead still in view, so every note can be checked against the recording.
+- LowEnd Forge treats machine output as a disciplined first pass, not a fake miracle. The player still makes the final musical call.
+
+### Correction is not an afterthought
+
+- Wrong notes, timing, duration, string, fret, and position decisions can be fixed in the same workspace that plays the source audio.
+- Quantize to practical grids when the draft needs to read cleanly, while keeping the listening workflow close enough to catch feel and placement.
+- Undo, redo, dense string lanes, and note-level edit controls keep the bassist in charge instead of burying the work in a generic inspector.
+
+### The chart leaves cleanly
+
+- Use the visible MIDI action for playback or DAW work and PDF for a rendered lesson or rehearsal chart.
+- The backend contains a MusicXML compatibility renderer for bass-clef notation. The current desktop UI does not expose it, and the file omits string and fret assignments.
+- Community supports bass detection preview and tab viewing; optional licensed workflows add export, quantization, and advanced editing.
+
+### A free Community Edition without a subscription leash
+
+- Use it when a serious editable starting point saves more time than drawing every note from silence.
+- No subscription is required for the Hannes desktop license model, and export is not trapped behind a recurring plan.
+- The value is brutal and simple: analyze, follow, correct, quantize, and export without pretending software can replace a bassist's ear.
+
+## Community Edition is genuinely useful
+
+- Chord detection
+- Bass detection
+- Bass tab viewing
+
+Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/lowend-forge-official
+# SCREENSHOTS: Bass_waveform_above_the_transcription_and_editable_tablature::https://images.hannes-software.com/assets/lowend-forge/screenshots/workbench-overview-08954ce0d4-1280.webp
+# SITES: https://github.com/hannes-wan/lowend-forge-official https://hannes-software.com/lowend-forge/download/
