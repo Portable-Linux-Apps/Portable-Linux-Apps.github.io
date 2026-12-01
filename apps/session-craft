@@ -1,6 +1,39 @@
 # Session Craft
 ===
- Free Community Edition music practice app and stem separation workstation for private local songs, loops, speed, pitch, and six-stem rehearsal.
+> Split local songs into stems, slow down tricky bars, and loop offline.
+
+Free Community Edition music practice app and DAW VST3 companion — local 6-stem separation, clean speed and pitch control, and A-B loops with no cloud uploads.
+
+Session Craft turns local songs into a focused offline practice workstation on Windows, macOS, and Linux: separate stems locally, follow the waveform, set A-B loops, shift speed or pitch, read the chord timeline, and export custom backing tracks—plus a bundled DAW VST3 plugin.
+
+**Session Craft Community Edition is free to download and use.** Local practice workflow with stem separation, speed and pitch control, loops, and project save.
+
+## Why Session Craft exists
+
+Built for musicians, vocalists, and teachers who practice from real local recordings without cloud upload queues or recurring subscriptions. Separate stems, slow down hard sections, and rehearse at your own pace locally.
+
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
+
+### Local audio import and six-stem practice
+
+Open MP3, WAV, and FLAC files locally and separate six stems — vocals, drums, bass, guitar, keyboard, and other — then solo, mute, or reshape the practice mix without an upload-first workflow.
+
+### Loop, tempo, pitch, and chords
+
+Set A/B loops on the waveform, slow a passage without losing pitch, transpose, detect BPM, and keep chord regions under the playhead.
+
+### Bundled DAW VST3 plugin
+
+Load SessionCraft.vst3 directly inside Reaper, Cubase, Ardour, Ableton Live, or Logic-compatible VST3 hosts with DAW transport sync, input monitor thru, bypass, and 26 automatable stem and master parameters.
+
+## Community Edition is genuinely useful
+
+- Audio import (MP3, WAV, FLAC)
+- Stem playback controls and local stem separation
+- Speed and pitch control
+- A/B loops and local project save
+
+Optional licensed workflows (chord detection and backing-track export) are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
 # SCREENSHOTS: Selected_waveform_loop_and_individual_stem_level_controls::https://images.hannes-software.com/assets/session-craft/screenshots/workbench-overview-86d4aba9c2-1280.webp
 # SITES: https://github.com/hannes-wan/session-craft-official https://hannes-software.com/session-craft/download/

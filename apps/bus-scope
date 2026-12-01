@@ -1,6 +1,12 @@
 # Bus Scope
 ===
- A free USB analyzer: Community Edition includes USBPcap/usbmon capture, packet and protocol evidence, descriptors, endpoints, HID, CDC, Mass Storage, and UVC.
+> Inspect USB captures, diff broken transfers, and generate replay code.
+
+Free USB analyzer (Community Edition) with Trace Diff and replay code generation — USBPcap/usbmon capture, descriptor decoding, HID, CDC, Mass Storage, and UVC.
+
+Capture live usbmon or USBPcap traffic and inspect .pcap, .pcapng, or .bscope traces offline across Windows, macOS, and Linux: browse structured USB descriptor trees with byte-linked Hex views, compare captures with Trace Diff, and generate C, Rust, or Python replay code.
+
+**Bus Scope Community Edition is free to download and use.** Complete local USB capture and diagnosis for labs, support desks, and field debugging sessions.
 ===
 # SCREENSHOTS: USB_transfer_timeline_and_packet_detail::https://images.hannes-software.com/assets/bus-scope/screenshots/packet-detail-a4c43133ec-1280.webp USB_descriptor_hierarchy_and_configuration_fields::https://images.hannes-software.com/assets/bus-scope/screenshots/descriptors-tree-00fe7029b4-1280.webp
 # SITES: https://github.com/hannes-wan/bus-scope-official https://hannes-software.com/bus-scope/download/

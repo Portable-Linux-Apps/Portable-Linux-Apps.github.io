@@ -1,6 +1,12 @@
 # Fretboard Lab
 ===
- Free Community Edition guitar chord chart maker and chord finder for playable voicings, alternate tunings, progressions, and fretboard study.
+> Compare playable guitar voicings across progressions and alternate tunings.
+
+Free Community Edition guitar chord chart maker and voicing workbench for Windows, macOS, and Linux — playable fingerings, roman numeral progressions, alternate tunings.
+
+Type Cmaj7, Am7, or I-V-vi-IV on Windows, macOS, or Linux and compare playable fingerings sorted by fret position, hand span, open strings, and difficulty across standard and alternate tunings.
+
+**Fretboard Lab Community Edition is free to download and use.** Chord look-up, voicing preview, progression analysis, and alternate tuning exploration.
 ===
 # SCREENSHOTS: Chord_fingerings_on_the_fretboard_with_alternative_voicings_below::https://images.hannes-software.com/assets/fretboard-lab/screenshots/workbench-overview-a84fb9b1b4-1280.webp
 # SITES: https://github.com/hannes-wan/fretboard-lab-official https://hannes-software.com/fretboard-lab/download/
