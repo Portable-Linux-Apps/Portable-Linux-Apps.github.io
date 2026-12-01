@@ -2,5 +2,5 @@
 ===
  Free Community Edition RTSP stream tester and diagnostic tool for RTSP/RTP/RTCP/H.264 evidence, IP-camera troubleshooting, and JSON preview.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/rtsp-inspector-official
+# SCREENSHOTS: Stream_summary_with_the_RTSP_handshake_and_bitrate_charts::https://images.hannes-software.com/assets/rtsp-inspector/screenshots/workbench-overview-5adfdff2e4-1280.webp Video_frame_sizes_in_the_codec_readiness_view::https://images.hannes-software.com/assets/rtsp-inspector/screenshots/codec-readiness-75b6a5af35-1280.webp
+# SITES: https://github.com/hannes-wan/rtsp-inspector-official https://hannes-software.com/rtsp-inspector/download/

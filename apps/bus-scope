@@ -2,5 +2,5 @@
 ===
  A free USB analyzer: Community Edition includes USBPcap/usbmon capture, packet and protocol evidence, descriptors, endpoints, HID, CDC, Mass Storage, and UVC.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/hannes-wan/bus-scope-official
+# SCREENSHOTS: USB_transfer_timeline_and_packet_detail::https://images.hannes-software.com/assets/bus-scope/screenshots/packet-detail-a4c43133ec-1280.webp USB_descriptor_hierarchy_and_configuration_fields::https://images.hannes-software.com/assets/bus-scope/screenshots/descriptors-tree-00fe7029b4-1280.webp
+# SITES: https://github.com/hannes-wan/bus-scope-official https://hannes-software.com/bus-scope/download/
