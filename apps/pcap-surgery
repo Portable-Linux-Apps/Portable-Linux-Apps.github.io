@@ -67,5 +67,5 @@ Replay modified packets onto your target host over UDP or TCP with a 0.1x–100x
 
 Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
-# SCREENSHOTS: Packet_list_with_the_byte_comparison_below::https://images.hannes-software.com/assets/pcap-surgery/screenshots/packet-detail-b2187a8f27-1280.webp Packet_editor_with_protocol_fields_for_the_selected_packet::https://images.hannes-software.com/assets/pcap-surgery/screenshots/capture-start-5eee1391f9-1280.webp
+# SCREENSHOTS: Packet_list_with_the_byte_comparison_below::https://pla-shots.mrcreamy112233.workers.dev/p/pcap-surgery/aa573c1c5f92b30b.avif Packet_editor_with_protocol_fields_for_the_selected_packet::https://pla-shots.mrcreamy112233.workers.dev/p/pcap-surgery/7f5139a13377be97.avif
 # SITES: https://github.com/hannes-wan/pcap-surgery-official https://hannes-software.com/pcap-surgery/download/

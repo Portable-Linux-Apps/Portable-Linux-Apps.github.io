@@ -41,5 +41,5 @@ Surface loss, duplicate packets, reordering, jitter, SSRC changes, malformed pac
 
 Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 ===
-# SCREENSHOTS: Stream_summary_with_the_RTSP_handshake_and_bitrate_charts::https://images.hannes-software.com/assets/rtsp-inspector/screenshots/workbench-overview-5adfdff2e4-1280.webp Video_frame_sizes_in_the_codec_readiness_view::https://images.hannes-software.com/assets/rtsp-inspector/screenshots/codec-readiness-75b6a5af35-1280.webp
+# SCREENSHOTS: Stream_summary_with_the_RTSP_handshake_and_bitrate_charts::https://pla-shots.mrcreamy112233.workers.dev/r/rtsp-inspector/7482d8669d2b9df0.avif Video_frame_sizes_in_the_codec_readiness_view::https://pla-shots.mrcreamy112233.workers.dev/r/rtsp-inspector/2f287a57c5a99033.avif
 # SITES: https://github.com/hannes-wan/rtsp-inspector-official https://hannes-software.com/rtsp-inspector/download/
