@@ -1,0 +1,6 @@
+# aichat-ui
+===
+ After binding a token, you can chat, voice chat, share screen, run Agent, and use it smoothly like a large AI official website. It does not rely on any realtime model and uses http calling methods with STT, TTS, VAD, preset voice and other technologies to achieve real-time functions. ..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/jhcwcolin/aichat-ui

@@ -1,0 +1,6 @@
+# opensees-studio
+===
+ OpenSees, but with a GUI. Draw frames, assign materials, run pushover and time-history, inspect deformed shapes and force diagrams — all without writing Tcl. Pre-alpha, AGPL-3.0..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/ogunc/opensees-studio
