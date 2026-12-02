@@ -1243,3 +1243,63 @@ msgstr ""
 "Aquí aparecen los $COUNT AppImage únicos gestionados por <a href=\"https://"
 "github.com/ivan-hc/AM\">AM</a> y <a href=\"https://github.com/ivan-hc/"
 "AppMan\">AppMan</a>"
+
+#: pla-site-tool:generated
+msgid "Screenshot $NUMBER"
+msgstr "Captura de pantalla $NUMBER"
+
+#: pla-site-tool:generated
+msgid "screenshot $NUMBER of $NAME"
+msgstr "captura de pantalla $NUMBER de $NAME"
+
+#: pla-site-tool:generated
+msgid "Previous"
+msgstr "Anterior"
+
+#: pla-site-tool:generated
+msgid "Next"
+msgstr "Siguiente"
+
+#: pla-site-tool:generated
+msgid "Links"
+msgstr "Enlaces"
+
+#: pla-site-tool:generated
+msgid "Link"
+msgstr "Enlace"
+
+#: pla-site-tool:generated
+msgid "Size"
+msgstr "Tamaño"
+
+#: pla-site-tool:generated
+msgid "Download Size"
+msgstr "Tamaño de descarga"
+
+#: pla-site-tool:generated
+msgid "Installed Size"
+msgstr "Tamaño instalado"
+
+#: pla-site-tool:generated
+msgid "Requirements"
+msgstr "Requisitos"
+
+#: pla-site-tool:generated
+msgid "Size & Requirements"
+msgstr "Tamaño y requisitos"
+
+#: pla-site-tool:generated
+msgid "bytes"
+msgstr "bytes"
+
+#: pla-site-tool:generated
+msgid "Goto $SUITE"
+msgstr "Ir a $SUITE"
+
+#: pla-site-tool:generated
+msgid "Archived"
+msgstr "Archivado"
+
+#: pla-site-tool:generated
+msgid "Obsolete since $YEAR"
+msgstr "Obsoleto desde $YEAR"

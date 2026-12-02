@@ -1221,3 +1221,63 @@ msgstr ""
 "Здесь перечислено уникальных AppImage: $COUNT, которыми управляют <a "
 "href=\"https://github.com/ivan-hc/AM\">AM</a> и <a href=\"https://github.com/"
 "ivan-hc/AppMan\">AppMan</a>"
+
+#: pla-site-tool:generated
+msgid "Screenshot $NUMBER"
+msgstr "Снимок экрана $NUMBER"
+
+#: pla-site-tool:generated
+msgid "screenshot $NUMBER of $NAME"
+msgstr "снимок экрана $NUMBER приложения $NAME"
+
+#: pla-site-tool:generated
+msgid "Previous"
+msgstr "Назад"
+
+#: pla-site-tool:generated
+msgid "Next"
+msgstr "Вперёд"
+
+#: pla-site-tool:generated
+msgid "Links"
+msgstr "Ссылки"
+
+#: pla-site-tool:generated
+msgid "Link"
+msgstr "Ссылка"
+
+#: pla-site-tool:generated
+msgid "Size"
+msgstr "Размер"
+
+#: pla-site-tool:generated
+msgid "Download Size"
+msgstr "Размер загрузки"
+
+#: pla-site-tool:generated
+msgid "Installed Size"
+msgstr "Размер после установки"
+
+#: pla-site-tool:generated
+msgid "Requirements"
+msgstr "Требования"
+
+#: pla-site-tool:generated
+msgid "Size & Requirements"
+msgstr "Размер и требования"
+
+#: pla-site-tool:generated
+msgid "bytes"
+msgstr "байт"
+
+#: pla-site-tool:generated
+msgid "Goto $SUITE"
+msgstr "Перейти к $SUITE"
+
+#: pla-site-tool:generated
+msgid "Archived"
+msgstr "В архиве"
+
+#: pla-site-tool:generated
+msgid "Obsolete since $YEAR"
+msgstr "Устарело с $YEAR года"

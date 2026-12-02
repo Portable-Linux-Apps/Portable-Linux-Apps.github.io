@@ -1227,3 +1227,63 @@ msgstr ""
 #~ "github.com/ivan-hc/AM\">AM</a> and <a href=\"https://github.com/ivan-hc/"
 #~ "AppMan\">AppMan</a> which can be used as a fallback in case the system "
 #~ "does not have them"
+
+#: pla-site-tool:generated
+msgid "Screenshot $NUMBER"
+msgstr "Screenshot $NUMBER"
+
+#: pla-site-tool:generated
+msgid "screenshot $NUMBER of $NAME"
+msgstr "screenshot $NUMBER of $NAME"
+
+#: pla-site-tool:generated
+msgid "Previous"
+msgstr "Previous"
+
+#: pla-site-tool:generated
+msgid "Next"
+msgstr "Next"
+
+#: pla-site-tool:generated
+msgid "Links"
+msgstr "Links"
+
+#: pla-site-tool:generated
+msgid "Link"
+msgstr "Link"
+
+#: pla-site-tool:generated
+msgid "Size"
+msgstr "Size"
+
+#: pla-site-tool:generated
+msgid "Download Size"
+msgstr "Download Size"
+
+#: pla-site-tool:generated
+msgid "Installed Size"
+msgstr "Installed Size"
+
+#: pla-site-tool:generated
+msgid "Requirements"
+msgstr "Requirements"
+
+#: pla-site-tool:generated
+msgid "Size & Requirements"
+msgstr "Size & Requirements"
+
+#: pla-site-tool:generated
+msgid "bytes"
+msgstr "bytes"
+
+#: pla-site-tool:generated
+msgid "Goto $SUITE"
+msgstr "Goto $SUITE"
+
+#: pla-site-tool:generated
+msgid "Archived"
+msgstr "Archived"
+
+#: pla-site-tool:generated
+msgid "Obsolete since $YEAR"
+msgstr "Obsolete since $YEAR"

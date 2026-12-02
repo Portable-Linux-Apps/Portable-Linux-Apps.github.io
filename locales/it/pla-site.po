@@ -363,7 +363,7 @@ msgstr "Come abilitare un sandbox"
 
 #: cat_page.in:80 app_page.in:82 index.in:67 apps.in:77
 msgid "How to install?"
-msgstr "How to install?"
+msgstr "Come installare?"
 
 #: wiki.in:76
 msgid "How to remove the orphan launchers"
@@ -395,7 +395,7 @@ msgstr "Sono qui solo per divertimento!"
 
 #: cat_page.in:79 app_page.in:81 index.in:66 apps.in:76
 msgid "If this button doesn't work, see FAQ #1"
-msgstr "If this button doesn't work, see FAQ #1"
+msgstr "Se questo pulsante non funziona, consulta la FAQ n. 1"
 
 #: cat_page.in:78 app_page.in:80 index.in:65 apps.in:75
 msgid "If this does not work, see FAQ#1"
@@ -436,7 +436,7 @@ msgstr "Migliora questa pagina"
 
 #: cat_page.in:77 app_page.in:79 index.in:64 apps.in:74
 msgid "Install"
-msgstr "Install"
+msgstr "Installa"
 
 #: wiki.in:64
 msgid ""
@@ -636,7 +636,7 @@ msgstr "Esempio di sandboxing"
 
 #: app_page.in:83
 msgid "Screenshots"
-msgstr "Screenshots"
+msgstr "Schermate"
 
 #: index.in:98 index.in:495 index.in:541 index.in:578
 msgid "Search Results"
@@ -684,7 +684,7 @@ msgstr "Progetti secondari"
 
 #: app_page.in:84
 msgid "Sites"
-msgstr "Sites"
+msgstr "Siti"
 
 #: cat_page.in:31 app_page.in:33 index.in:31
 msgid "Skip to main content"
@@ -692,7 +692,7 @@ msgstr "Vai al contenuto principale"
 
 #: app_page.in:85
 msgid "Sources"
-msgstr "Sources"
+msgstr "Sorgenti"
 
 #: wiki.in:114
 msgid "Spyware, malware and dangerous software"
@@ -1254,3 +1254,63 @@ msgstr ""
 #~ "github.com/ivan-hc/AM\">AM</a> e <a href=\"https://github.com/ivan-hc/"
 #~ "AppMan\">AppMan</a> che possono essere usati come alternativa nel caso il "
 #~ "sistema non li abbia"
+
+#: pla-site-tool:generated
+msgid "Screenshot $NUMBER"
+msgstr "Schermata $NUMBER"
+
+#: pla-site-tool:generated
+msgid "screenshot $NUMBER of $NAME"
+msgstr "schermata $NUMBER di $NAME"
+
+#: pla-site-tool:generated
+msgid "Previous"
+msgstr "Precedente"
+
+#: pla-site-tool:generated
+msgid "Next"
+msgstr "Successivo"
+
+#: pla-site-tool:generated
+msgid "Links"
+msgstr "Collegamenti"
+
+#: pla-site-tool:generated
+msgid "Link"
+msgstr "Collegamento"
+
+#: pla-site-tool:generated
+msgid "Size"
+msgstr "Dimensione"
+
+#: pla-site-tool:generated
+msgid "Download Size"
+msgstr "Dimensione download"
+
+#: pla-site-tool:generated
+msgid "Installed Size"
+msgstr "Dimensione installata"
+
+#: pla-site-tool:generated
+msgid "Requirements"
+msgstr "Requisiti"
+
+#: pla-site-tool:generated
+msgid "Size & Requirements"
+msgstr "Dimensione e requisiti"
+
+#: pla-site-tool:generated
+msgid "bytes"
+msgstr "byte"
+
+#: pla-site-tool:generated
+msgid "Goto $SUITE"
+msgstr "Vai a $SUITE"
+
+#: pla-site-tool:generated
+msgid "Archived"
+msgstr "Archiviato"
+
+#: pla-site-tool:generated
+msgid "Obsolete since $YEAR"
+msgstr "Obsoleto dal $YEAR"
