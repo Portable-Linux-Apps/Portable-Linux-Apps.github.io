@@ -1,6 +1,27 @@
-# we-manager
+# WE Manager
 ===
- Wallpaper Engine manager for Linux: browse the Steam Workshop, organize your library, and play animated wallpapers via linux-wallpaperengine-kde..
+A Wallpaper Engine manager for Linux. Browse the Steam Workshop, keep a library of your wallpapers and play them as your real desktop background with the linux-wallpaperengine-kde engine, on Wayland and X11.
+
+WE Manager downloads and updates the engine for you. Scene, video and web wallpapers are supported, and the engine comes with its own wallpaper editor.
+
+## Features
+- **Workshop:** search with filters, subscribe and unsubscribe, like, dislike and favorite, publish your own wallpapers
+- **Library:** folders, playlists, tags, filters, extra library folders on other disks, import of a Wallpaper Engine config.json from Windows
+- **Playback:** one wallpaper on every screen, one per screen, one stretched over several screens or several side by side
+- **Per wallpaper settings:** properties, volume, frame rate, scaling, image filters, video trimming and transitions
+- **Playlists and automation:** timed or time of day playlists, schedules, profiles and application rules
+- **Backups:** keep copies of wallpapers that get removed from the Workshop
+- **Video tools:** convert, downscale and cut video wallpapers
+- **Desktops:** KDE Plasma, GNOME, Hyprland, Sway, niri and other wlroots compositors, XFCE, Cinnamon and more on X11
+- 13 languages, light and dark theme
+
+## Requirements
+- Steam with Wallpaper Engine bought and installed (enable Proton for it to get the install button)
+- A GPU with OpenGL 3.3 and working drivers
+- glibc 2.35 or newer for the prebuilt engine
+- FUSE 2 to run the AppImage
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/wallpaperenginelover/we_manager
+# SCREENSHOTS: WE_Manager_on_KDE_Plasma_with_a_running_wallpaper::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/desktop.webp The_wallpaper_library::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/library.webp Settings_of_one_wallpaper::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/details.webp Playlists::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/playlists.webp The_wallpaper_editor::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/editor.webp
+# SITES: https://github.com/WallpaperEngineLover/we_manager
+# BUTTONS: Steam_setup_guide::https://steamcommunity.com/sharedfiles/filedetails/?id=3812271981 Engine::https://github.com/WallpaperEngineLover/linux-wallpaperengine-kde
+# REQUIRES: libfuse2 Wallpaper_Engine_on_Steam OpenGL_3.3
