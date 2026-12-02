@@ -7,6 +7,7 @@ you can only use **bold**, *italic*, ++underline++, lists, headings, table, code
 - do not add links or images here
 - use SOURCES field if you package someone else's app
 - SIZE field should not be added manually, it will be added by amcheck
+- app descriptions, BUTTONS labels, REQUIRES values and custom screenshot alt text are not translated; see CONTRIBUTING.md for generator-label translations
 ===
 
 # SCREENSHOTS: Contribute_Screenshot::https://Portable-Linux-Apps.github.io/contribute_ss.webp
