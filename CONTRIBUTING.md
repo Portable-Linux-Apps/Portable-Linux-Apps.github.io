@@ -2,7 +2,7 @@
 
 This catalog is the frontend of the [AM](https://github.com/ivan-hc/AM) package manager. The app pages are generated from the files in the [`apps/`](apps/) folder, which are kept in sync with AM's application list every 30 minutes by a [GitHub Actions workflow](.github/workflows/sync-with-AM.yml).
 
-The category pages and app pages are built by the [`pla-site-tool`](https://gitlab.com/kazam0180/pla-site-tool) generator and deployed with another [workflow](.github/workflows/static.yml) on every push to `main`.
+The category pages and app pages are built by the [`pla-site-tool`](https://gitlab.com/kazam0180/pla-site-tool) generator and deployed with another [workflow](.github/workflows/deploy-site.yml) on every push to `main`.
 
 **Any app that is not listed in AM will be automatically removed from this catalog!**<br>
 However, you are allowed to add icons and edit the app files of existing apps, and to contribute to the website itself.
@@ -82,7 +82,7 @@ The static pages those files are generated from can be edited freely:
 
 ### Translations
 
-The site supports multiple languages using gettext `.po` files. Translatable strings in templates are marked with `_("text")`.
+The site supports multiple languages using gettext `.po` files. Translatable strings in templates are marked with `_("text")` or `data-i18n-<attr>="text"`. The generator also extracts app-page labels, such as `Screenshots`, `Install`, and `Size & Requirements`, into the same catalog. Entries with `#: pla-site-tool:generated` come from the generator and may also have template references.
 
 **Directory structure:**
 ```
@@ -111,19 +111,20 @@ locales/
 - English (`en`) is the source language; its `.po` file has `msgstr` equal to `msgid`
 - Leave `msgstr ""` empty to use the original English text
 - HTML markup inside `_("...")` is preserved in translations
-- Template variables like `$CAT_NAME` are not translated — they're replaced at build time
+- Keep placeholders unchanged in translations. Generator labels use `$NUMBER`, `$NAME`, `$SUITE`, and `$YEAR`; template and category-comment strings can have other placeholders such as `$CAT_NAME` and `$COUNT`. They are replaced at build time.
+- App-authored descriptions, button labels, requirements, and custom screenshot alt text are not translated. A screenshot without custom alt text uses a translatable generated fallback.
 - Category names (AppImages, AI, Audio, etc.) are not translated — they're kept as-is across languages
 - **Important:** Always use straight quotes (`"`) in `.po` files, never curly/Unicode quotes (`"` `"`). Curly quotes will cause translations to silently fail (the entry won't be found). This commonly happens when copying text from web pages or word processors.
 
 **Updating translations:**
 
-1. Regenerate the `.pot` files: `./pla-site-tool --extract-pot --pla-dir .`
+1. Use a generator version that includes app-page label extraction (commit `ffec646` or later), then regenerate the template: `pla-site-tool -p . extract-pot`
 2. Merge changes into each `.po` file, preserving existing translations:
    ```sh
    msgmerge --update locales/<lang>/pla-site.po locales/pla-site.pot
    ```
    This adds new untranslated entries, removes obsolete ones, and marks changed entries as fuzzy. Use `--no-fuzzy-matching` to skip fuzzy matching if you don't want it.
-3. Edit the `.po` file and translate new/changed `msgstr` entries
+3. Edit the `.po` file and translate new/changed `msgstr` entries, retaining every placeholder exactly. Review fuzzy entries and remove the fuzzy flag when the translation is ready.
 4. Validate syntax: `msgfmt --check locales/<lang>/pla-site.po -o /dev/null`
 
 **Removing a language:**
@@ -134,7 +135,7 @@ locales/
 
 ### Build locally
 
-The [static.yml](.github/workflows/static.yml) workflow builds and deploys the site, but you can also build it locally:
+The [deploy-site.yml](.github/workflows/deploy-site.yml) workflow builds and deploys the site, but you can also build it locally:
 
 ```sh
 # download the generator
@@ -151,13 +152,13 @@ Note: `public/` is the build output and is gitignored. The build generates per-l
 
 ### Regenerate the translation template
 
-When you add or change translatable strings (`_("...")`) in the templates, regenerate the `.pot` files:
+When template strings, category comments, or generator-owned labels change, use a generator version that includes those changes and regenerate the `.pot` file:
 
 ```sh
-./pla-site-tool --extract-pot --pla-dir .
+pla-site-tool -p . extract-pot
 ```
 
-This scans all `.in` templates and writes `locales/pla-site.pot`.
+This extracts marked strings from the supported templates, category comments, and generator-owned labels into `locales/pla-site.pot`. See [Updating translations](#translations) for the merge and validation steps.
 
 Then merge the updated `.pot` into each language's `.po` file to pick up new/changed strings while preserving existing translations:
 

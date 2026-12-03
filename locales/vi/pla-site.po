@@ -363,7 +363,7 @@ msgstr "Cách bật một môi trường cách ly"
 
 #: cat_page.in:80 app_page.in:82 index.in:67 apps.in:77
 msgid "How to install?"
-msgstr "How to install?"
+msgstr "Cách cài đặt?"
 
 #: wiki.in:76
 msgid "How to remove the orphan launchers"
@@ -395,7 +395,7 @@ msgstr "Tôi ở đây chỉ để cho vui thôi!"
 
 #: cat_page.in:79 app_page.in:81 index.in:66 apps.in:76
 msgid "If this button doesn't work, see FAQ #1"
-msgstr "If this button doesn't work, see FAQ #1"
+msgstr "Nếu nút này không hoạt động, xem câu hỏi thường gặp số 1"
 
 #: cat_page.in:78 app_page.in:80 index.in:65 apps.in:75
 msgid "If this does not work, see FAQ#1"
@@ -435,7 +435,7 @@ msgstr "Cải thiện trang này"
 
 #: cat_page.in:77 app_page.in:79 index.in:64 apps.in:74
 msgid "Install"
-msgstr "Install"
+msgstr "Cài đặt"
 
 #: wiki.in:64
 msgid ""
@@ -636,7 +636,7 @@ msgstr "Ví dụ về cách ly"
 
 #: app_page.in:83
 msgid "Screenshots"
-msgstr "Screenshots"
+msgstr "Ảnh chụp màn hình"
 
 #: index.in:98 index.in:495 index.in:541 index.in:578
 msgid "Search Results"
@@ -684,7 +684,7 @@ msgstr "Các dự án phụ"
 
 #: app_page.in:84
 msgid "Sites"
-msgstr "Sites"
+msgstr "Trang web"
 
 #: cat_page.in:31 app_page.in:33 index.in:31
 msgid "Skip to main content"
@@ -692,7 +692,7 @@ msgstr "Bỏ qua đến nội dung chính"
 
 #: app_page.in:85
 msgid "Sources"
-msgstr "Sources"
+msgstr "Mã nguồn"
 
 #: wiki.in:114
 msgid "Spyware, malware and dangerous software"
@@ -1252,3 +1252,63 @@ msgstr ""
 #~ "href=\"https://github.com/ivan-hc/AM\">AM</a> và <a href=\"https://"
 #~ "github.com/ivan-hc/AppMan\">AppMan</a>, có thể dùng làm phương án dự "
 #~ "phòng trong trường hợp hệ thống chưa có sẵn"
+
+#: pla-site-tool:generated
+msgid "Screenshot $NUMBER"
+msgstr "Ảnh chụp màn hình $NUMBER"
+
+#: pla-site-tool:generated
+msgid "screenshot $NUMBER of $NAME"
+msgstr "ảnh chụp màn hình $NUMBER của $NAME"
+
+#: pla-site-tool:generated
+msgid "Previous"
+msgstr "Trước"
+
+#: pla-site-tool:generated
+msgid "Next"
+msgstr "Tiếp"
+
+#: pla-site-tool:generated
+msgid "Links"
+msgstr "Liên kết"
+
+#: pla-site-tool:generated
+msgid "Link"
+msgstr "Liên kết"
+
+#: pla-site-tool:generated
+msgid "Size"
+msgstr "Kích thước"
+
+#: pla-site-tool:generated
+msgid "Download Size"
+msgstr "Kích thước tải xuống"
+
+#: pla-site-tool:generated
+msgid "Installed Size"
+msgstr "Kích thước sau khi cài đặt"
+
+#: pla-site-tool:generated
+msgid "Requirements"
+msgstr "Yêu cầu"
+
+#: pla-site-tool:generated
+msgid "Size & Requirements"
+msgstr "Kích thước và yêu cầu"
+
+#: pla-site-tool:generated
+msgid "bytes"
+msgstr "byte"
+
+#: pla-site-tool:generated
+msgid "Goto $SUITE"
+msgstr "Đến $SUITE"
+
+#: pla-site-tool:generated
+msgid "Archived"
+msgstr "Đã lưu trữ"
+
+#: pla-site-tool:generated
+msgid "Obsolete since $YEAR"
+msgstr "Lỗi thời từ năm $YEAR"
