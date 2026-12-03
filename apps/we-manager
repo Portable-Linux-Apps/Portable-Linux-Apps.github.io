@@ -21,7 +21,7 @@ WE Manager downloads and updates the engine for you. Scene, video and web wallpa
 - glibc 2.35 or newer for the prebuilt engine
 - FUSE 2 to run the AppImage
 ===
-# SCREENSHOTS: WE_Manager_on_KDE_Plasma_with_a_running_wallpaper::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/desktop.webp The_wallpaper_library::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/library.webp Settings_of_one_wallpaper::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/details.webp Playlists::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/playlists.webp The_wallpaper_editor::https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/editor.webp
+# SCREENSHOTS: WE_Manager_on_KDE_Plasma_with_a_running_wallpaper::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/36569f68f0196249.avif The_wallpaper_library::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/1407f7376378b4d3.avif Settings_of_one_wallpaper::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/668c55a5bb793e39.avif Playlists::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/46bac87ebc6f1cde.avif The_wallpaper_editor::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/1794a4f44106be04.avif
 # SITES: https://github.com/WallpaperEngineLover/we_manager
 # BUTTONS: Steam_setup_guide::https://steamcommunity.com/sharedfiles/filedetails/?id=3812271981 Engine::https://github.com/WallpaperEngineLover/linux-wallpaperengine-kde
 # REQUIRES: libfuse2 Wallpaper_Engine_on_Steam OpenGL_3.3
