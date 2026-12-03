@@ -1,6 +1,60 @@
 # AI Art Engine
 ===
- AI art creation engine, professional short videos, game 3D assets, 2D assets, advertising creation tools...
+## 🌠 What Is AI Art Engine? (From Flat AI Renders to Editable Production Pipelines)
+
+Web-based AI generators hand you a **flat bitmap you cannot edit, re-letter, rig, or import into a game engine**. Raw node tools (like standalone ComfyUI) demand manual spaghetti wiring and lack **UI layer splitting, 2D/3D skeletal stages, game economy simulation, and multi-track NLE editing**.
+
+**AI Art Engine** is an open-source, local-first desktop studio (Windows / macOS / Linux) uniting **Wish-Driven Agent Control**, a **Strongly-Typed Multimodal DAG Canvas**, and **10+ Specialized Dive Workbenches**:
+
+```text
+Your Wish ─▶ Agent builds DAG workflow & drives 30+ Cloud/Local Models + Offline Vision ─▶ Dive into Studio Workbenches ─▶ Ship Editable Engineering Files
+```
+
+## 🔥 8 Flagship Engineering Capabilities
+
+### 1. 🎮 Game UI Layer Split & Atlas Compose → Native `TySh` PSD + Multi-Engine Code
+
+- **16-Class Game UI Decomposition (`image.layerSplit`)**: Combines cross-platform native offline OCR (Windows WinRT / macOS Vision / Linux Tesseract) with VLM layout-tree parsing to isolate 16 standard UI control types, sample text fill/stroke colors, inpaint clean **9-slice background plates**, and inspect hierarchy in a **3D Holographic Exploded View**.
+- **Deterministic UI Atlas Assembly (`ui.atlasCompose`)**: Wire existing UI sprites or shared component libraries to assemble full UI screens with **zero pixel hallucination**.
+- **Engine-Ready Exports**: One-click export to nested-group **`.psd` with native Photoshop `TySh` editable text layers**, plus **Unity UI Toolkit (`.uxml/.uss`), Unity UGUI (C#), Godot 4 (`.tscn`), and HTML5**.
+
+### 2. ⚖️ Machinations Game Economy & Balance Sandbox (59 Building Blocks + 120fps Curve-Drag Goal-Seek)
+
+- **100% Machinations System-Dynamics Alignment (`game.economy`)**: Full support for 10 node primitives (`Source`, `Pool`, `Converter`, `Drain`, `Gate`, `Trader`, `Register`, `Delay`, `Queue`, `End`), 8 state-edge modifiers, color filters, and `FIFO / LIFO / Shuffle` pool policies — plus **59 simulation-verified building blocks** (gacha soft/hard pity, armor mitigation, idle loops, RPG XP curves) with collision-free variable remapping.
+- **Lossless Simple ↔ Pro Macros & Zero-Code Playable Card Deck**: Collapse auxiliary sources/drains into clean macro properties and test mechanics immediately as an interactive **RPG HUD + clickable skill card prototype** (with AI auto-battler and seeded action macro replay).
+- **120fps Bezier Slope Curve-Drag Inverse Solver**: Drag target bullseyes or bend the `◆ Slope Control Point` directly on the chart — the solver synthesizes `k * pow(STEP, p)` dynamic rate formulas, runs Monte Carlo P10/P50/P90 confidence bands & 2D sensitivity matrices, and exports crisp PNG / vector SVG / **Unity C# & Godot GDScript** runtime scripts.
+
+### 3. 🎬 21-Genre 5-Stage AI Film Workbench · Forensic Video Remake · CapCut Draft Export
+
+- **5-Stage Episodic Pipeline (`film.workbench`)**: Ships with **21 proven short-drama / comic-drama genre blueprints (P01–P21)** orchestrating **① Breakdown (first-frame + timed motion beats) → ② 11-Point Continuity & Dialogue Ratio Audit → ③ Cast/Scene/Prop/`STYLE01` Anchor Sheets & Cross-Episode Voice Binding → ④ `@1`–`@4` Identity-Locked Batch Render, Vision QC Auto-Reshoot & TTS → ⑤ Release Cover/Title Pack & Full Episode `.mp4`**. Fingerprint caching ensures **editing one shot only re-renders that shot**.
+- **2-Node Forensic Video Breakdown & Remake (`semantic.analyze` → `semantic.rebuild`)**: 4-axis audio-visual forensics, 3-frame strip VLM perception, burned-subtitle clean-plate inpainting, DP optimal shot batching, lip-sync, and side-by-side `compare.mp4` output.
+- **CapCut-Grade 6-Tab Multi-Track Timeline (`output.timeline`)**: 120+ GPU/FFmpeg synced effects, transitions, LUT filters, DOTween dual-layer keyframe tweens, and TD-PSOLA singing/pitch synthesis — exporting final MP4s or microsecond-accurate **CapCut / JianyingPro multi-track drafts**.
+
+### 4. 🦴 2D AI Bone Alignment to Spine 2D & 4-Band Wavelet Portrait Studio
+
+- **2D Rigging Stage (`stage.2d`)**: Fuses anime Alpha-silhouette morphology with local `YOLOv8-Pose` keypoints for one-click **AI Bone Alignment & Part Cutting**, parent-child IK rigging, natural-language action presets (`idle`, `walk`, `attack`), sprite-sheet baking, and **Spine 2D (`skeleton.json` + `.atlas`)** export.
+- **Commercial Portrait Retouch (`image.portrait`) & 10-in-1 Image Workbench (`image.process`)**: 4-band à-trous wavelet skin retouching (preserving micro-pores and bone lighting), 7 camera/film color sciences (Canon, Fujifilm Classic Neg., Leica M, Hasselblad HNCS, Kodak Portra 400), Procrustes 68-pt identity lock, feathered region compositing, and 10-spec ID photo print layouts.
+
+### 5. 🎥 3D Director Stage × Live Blender MCP × World Labs 3D Gaussian Splatting
+
+- **3D Director Stage & Offscreen White-Box Previz (`director.stage`)**: 56-bone humanoid rig, **24 procedural motion clips**, 38 full-body/gaze presets, and Cinemachine camera tracks; renders per-shot `.webm` 3D white-box camera moves (`@2`) offscreen to lock downstream video camera trajectories.
+- **Walkable Spatial Worlds & End-to-End 3D Ops**: Generate walkable 3D Gaussian Splatting worlds via **World Labs Marble** and export 600k-tri textured `.glb` meshes; run cloud **auto-rigging, animation retargeting, smart mesh segmentation, retopology & PBR texturing** (Meshy / Tripo / Rodin / Luma / Lux3D); or model live in Blender via the zero-dependency `/mcp/blender` bridge.
+
+### 6. 🧠 In-Process Pi Agent 9.0 Runtime · Lazy MCP Toolsets · Native Sandbox Governance
+
+- **Zero-Subprocess In-Process Pi Agent (`src/main/agent/`)**: v9.0 embeds `@earendil-works/pi-agent-core` and `@earendil-works/pi-ai` directly inside the Electron main process with zero-loopback in-process MCP execution, **6-slot multi-project parallel execution**, specialized domain subagents, and lock-free atomic JSON session persistence (instant cross-provider model switching with zero write-lock conflicts, turn-level rewind/fork, and `.zip` export).
+- **`load_toolset` On-Demand Lazy MCP Engine (Permanently Solving the `<= 128` Tool Ceiling)**: Sessions start with ~24 baseline tools (12 native tools + 12 `studio_core` tools) and dynamically load **6 semantic Studio/Blender toolsets** plus multi-server external MCP tools (`ext:<serverId>`, keyword-scored top 32 tools) with zero-turn intent pre-warming and **LRU eviction (`MAX_ACTIVE_TOOLS = 96 < 128`)** — preserving LLM prompt prefix caches while guaranteeing zero `Invalid 'tools': array too long` errors regardless of how many external MCP servers are attached.
+- **Native Dual-Layer Governance & Live Sandbox Toggle**: `Craft / Plan / Ask` modes are enforced by both exposed toolset filtering and runtime `beforeToolCall` interception; paired with in-process `ask_user` confirmation cards, single-use fail-closed permission approval cards (`Allow Once / Always Allow per Project / Reject`), and a live toolbar toggle between **`🛡️ Restricted Mode` (`workspace-write`) ↔ `🔓 Full Access` (`danger-full-access`)** even mid-turn.
+
+### 7. 🔌 102 Bi-Directional Local MCP Tools & One-Command External Agent Setup
+
+- **100% Studio Capability Coverage over MCP**: On launch, the app serves **102 tools** (`93` on `/mcp` + `9` on `/mcp/blender`) over `127.0.0.1:43110` with persistent Bearer auth and JSONL audit logs — spanning multi-project workspaces, Git status/diff, runtime node introspection & `SmartPatch`, 3D Director control, Machinations curve solving, local offline OCR / YOLO / SAM 2.1 vision, NLE timeline editing, playable HTML5 game compilation, and 24h scheduled automations.
+- **One Command for External Agents**: Connect Claude Code, Codex, Cursor, or Windsurf via the zero-dependency `npx -y ai-art-engine-mcp` package, bundled stdio bridge, or Streamable HTTP.
+
+### 8. 🕹️ One-Prompt Playable HTML5 Games & Free GPU Offline Vision (ONNX + Native OCR)
+
+- **Smoke-Verified Playable Prototypes**: Compile self-contained **`single.html`** 2D/3D mini-games with procedural art and WebAudio SFX, automatically gated by headless Chromium smoke checks (zero console/page errors, simulated input, and canvas frame-diff validation).
+- **Bundled Local Vision Compute**: Isolated `utilityProcess` ONNX Runtime (`YOLOv8/11` detect/seg/pose, 468-pt FaceMesh, `SAM 2.1` interactive segmentation, `RMBG` matting) + native OS offline OCR (Windows WinRT / macOS Vision / Linux Tesseract) with automatic DirectML / CoreML / CUDA hardware acceleration.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Layer_Split_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp Settings_→_Model_Providers::https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp Film_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp
 # SITES: https://github.com/justin-sky/ai-art-engine

@@ -1,6 +1,28 @@
 # AI Station
 ===
- Desktop management client for Claude Code, Codex, Gemini CLI, OpenCode and Hermes: multi-tab session management, multi-account isolation and reusable code snippets.
+**Bring together a variety of AI programming tools into one development workbench. Give all AI programming CLI tools a unified home.**
+
+A desktop app that brings together command-line AI tools like Claude Code, Codex CLI, Gemini CLI, OpenCode, Hermes: multi-label terminals, session history back-tracing, Token cost estimates, code snippets—and all the data is left on your own computer.
+
+## Why choose AiStation?
+### 🧠 Multi-AI tools, one window
+
+Run Claude Code, Codex, Gemini, OpenCode, Hermes each tool a tab, do not interfere with each other, the mouse can switch. No more opening of a bunch of terminal windows, no need to memorize a bunch of startup commands.
+
+### 📜 Conversation history, second-level backtracking
+
+All AI conversations are automatically archived to a local database. One day, what project to change, what to talk about - a search will come out. One-click to resume any session, continuing from where it was last disconnected, without retelling the needs from scratch.
+How much Token cost, you can see.
+
+Token consumption and expenses are counted in real time per session. Day / week / month summary, project dimension comparison, who burns money at a glance. You don’t have to wait until the end of the month to get a break.
+
+### 🧩 Code snippet library
+
+Commonly used prompt, debug commands, scaffolding code, stored in the built-in fragment library. Drag into the terminal can be used, team sharing is not the case.
+
+### 🗂️ Project-level memory
+
+Each project has a separate AI contextual memory. Open Project A, and AI automatically remembers the project’s code style, technology stack, and considerations—without each re-introduction.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: https://github.com/kazam0180/Portable-Linux-Apps.github.io/releases/download/screenshots-captured/ai-station.png
 # SITES: https://github.com/tracy115-ops/ai-station-release

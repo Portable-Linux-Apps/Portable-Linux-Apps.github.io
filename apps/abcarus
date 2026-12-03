@@ -1,6 +1,15 @@
-# Abcarus
+# ABCarus
 ===
- ABCarus is a desktop application for working with music encoded in ABC notation.
+ABCarus is a desktop application for working with music encoded in ABC notation. It is designed for navigating, editing, rendering, and organizing large collections of `.abc` files. It treats each tune (from `X:` to the next `X:`) as an independent unit, which supports archival workflows and large libraries.
+
+## Highlights
+
+- Text-first ABC editing with tune-level navigation (`X:` blocks)
+- Fast rendering and playback for iterative editing
+- Focus/selection playback controls for targeted practice/debug
+- Print/PDF export for single tunes or full files
+- MusicXML import/export (bundled in release builds)
+- Error scanning and grouped diagnostics for large files
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Main_Screen::https://raw.githubusercontent.com/topchyan/abcarus/master/assets/screenshots/appstream-main.png
 # SITES: https://github.com/topchyan/abcarus
