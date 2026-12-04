@@ -1,6 +1,15 @@
 # hackerscad
 ===
  The hacker's CAD: parametric solid models written as code in a small scripting language with units, edited with the mouse too. OpenCascade solids, GTK 4 app, command line and MCP server for AI agents.
+
+- **Models as code**: a model is a `.hcad` text file, with units (`5.mm`, `30.deg`), easy to diff and keep in git
+- **Parameters**: values marked `@param` become fields in the window, and the 3D view follows as you change them
+- **Edit with the mouse**: constrained sketches, fillets, chamfers and holes made in the window are written back into the code
+- **Real solids**: exports STL, 3MF and STEP, and technical drawings as PDF, SVG and DXF
+- **Libraries included**: threads, gears, hinges, snap fits, joints, enclosures, flexures, molds and standard hardware
+- **Command line**: `hcad` checks, renders and exports models without the window
+- **For AI agents**: an MCP server lets an assistant write, check and render models, with or without the window open
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: The_code,_the_3D_view_and_the_parameters::https://github.com/trikko/hackerscad/raw/screenshots/screen-linux.webp A_pillow_block_with_its_parameters::https://github.com/trikko/hackerscad/raw/screenshots/pillow-block.webp A_constrained_sketch_with_its_dimensions::https://github.com/trikko/hackerscad/raw/screenshots/sketch.webp A_planter_with_its_name_cut_into_the_front::https://github.com/trikko/hackerscad/raw/screenshots/planter.webp
 # SITES: https://github.com/trikko/hackerscad
+# BUTTONS: Website::https://hackerscad.com Documentation::https://hackerscad.com/guides/
