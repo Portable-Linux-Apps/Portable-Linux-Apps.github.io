@@ -1,0 +1,6 @@
+# d2decomped
+===
+ D2Decomp is a cross-platform, open-source reimplementation of the Diablo II: Lord of Destruction game engine. It aims to reproduce the original game's behavior, using version 1.14d as its reference. The long-term goal is a drop-in replacement, with optional features beyond the original game.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/psi29a/d2decomped

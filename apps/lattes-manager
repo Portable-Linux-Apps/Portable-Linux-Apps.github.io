@@ -1,0 +1,6 @@
+# lattes-manager
+===
+ Desktop application for organizing your Lattes Curriculum and supporting documents for each item. Runs locally and offline (data is stored in your own folder, in an SQLite database).
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/nepem-ufsc/lattes_manager
