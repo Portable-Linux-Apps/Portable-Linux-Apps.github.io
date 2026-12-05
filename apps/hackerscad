@@ -10,6 +10,6 @@
 - **Command line**: `hcad` checks, renders and exports models without the window
 - **For AI agents**: an MCP server lets an assistant write, check and render models, with or without the window open
 ===
-# SCREENSHOTS: The_code,_the_3D_view_and_the_parameters::https://github.com/trikko/hackerscad/raw/screenshots/screen-linux.webp A_pillow_block_with_its_parameters::https://github.com/trikko/hackerscad/raw/screenshots/pillow-block.webp A_constrained_sketch_with_its_dimensions::https://github.com/trikko/hackerscad/raw/screenshots/sketch.webp A_planter_with_its_name_cut_into_the_front::https://github.com/trikko/hackerscad/raw/screenshots/planter.webp
+# SCREENSHOTS: The_code,_the_3D_view_and_the_parameters::https://pla-shots.mrcreamy112233.workers.dev/h/hackerscad/82ee83754d8b7035.avif A_pillow_block_with_its_parameters::https://pla-shots.mrcreamy112233.workers.dev/h/hackerscad/d61d546f3dba4fd8.avif A_constrained_sketch_with_its_dimensions::https://pla-shots.mrcreamy112233.workers.dev/h/hackerscad/e0298e9a6b8ca82a.avif A_planter_with_its_name_cut_into_the_front::https://pla-shots.mrcreamy112233.workers.dev/h/hackerscad/d29f433d252e1a35.avif
 # SITES: https://github.com/trikko/hackerscad
 # BUTTONS: Website::https://hackerscad.com Documentation::https://hackerscad.com/guides/
