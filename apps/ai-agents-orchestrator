@@ -1,6 +1,36 @@
 # AI Agents Orchestrator
 ===
- A tiny native dashboard that gives your Claude Code sessions a persistent memory, so your agent grows with you.
+> A long Claude Code session gets **compacted** — the decisions you made on day one are squeezed out, and the next conversation starts from nothing. Run several in parallel and you also lose track of which one is waiting on you.
+>
+> **AI Agents Orchestrator gives every session a memory it keeps** — a `notes.md` beside its code, a folder of knowledge notes the agent writes into as it learns, and a skill proposal whenever it learns a procedure. Nothing becomes active until you have seen the exact wording and said yes. And every session in one window: live status, the work in progress, and a terminal for each. Local-first, read-only on your session data, and silent on the network until you press **Sync** or **Close**.
+>
+> **New in 0.26:** Brutus updates a session's notes when you ask him to, and answers a request to archive, close, pause, sync or resume a session with a button that does nothing until you click it.
+
+## TL;DR — how you're meant to use it
+
+**Run your sessions inside the app.** Each one gets its own embedded terminal, so switching
+between a dozen of them is a click instead of a hunt through terminal windows — that's the
+whole point. Opening in your own terminal is supported, but it puts the juggling back.
+
+**The lifecycle, in one line:**
+
+```
+＋ New  →  Running  →  (terminal gone → still Running, "stale")  →  Closed  →  Archived
+```
+
+Nothing moves on its own — you close, you archive.
+
+| Action | What it does |
+|---|---|
+| **＋ New** | Creates the session's folder + its `notes.md`, registers it, launches it. **Start here** — you never need the terminal first. **Start in** takes any folder the session should open in, not only a git checkout, and is optional; leave it blank for the space root and git is never touched unless that folder sits inside a repo. |
+| **Resume** | Relaunches a session the app already manages. |
+| **First-run setup** | Names your spaces, categories and colours — plus the optional knowledge-notes folder, tracker URL and card density — then brings the Claude Code sessions already on this machine in, each to the space and category you pick, after a look at what it opened with and what it left off at. Runs itself once on a fresh install; **Settings → First-run setup** re-runs it. |
+| **Close session ✕** | Wraps it up with a summary → Closed. From a stale session, the **Close** button does the same headlessly, no terminal needed. |
+
+Two things that save pain: a session's **`notes.md` is its memory** (it survives compaction —
+`/save-session` checkpoints it, `/close-session` wraps it up), and **one session = one process**
+(resuming one that's already running forks the conversation, so take *Reveal window* when the
+app warns you).
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Hero::https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/hero.png Light_theme::https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/light.png Board::https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/board.png Settings::https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/settings.png
 # SITES: https://github.com/t-mercier/ai-agents-orchestrator
