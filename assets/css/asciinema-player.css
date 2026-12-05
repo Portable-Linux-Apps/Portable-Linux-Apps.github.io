@@ -715,7 +715,7 @@ span.ap-marker-container:hover span.ap-marker {
   stroke: var(--term-color-1);
 }
 /*
-  Based on Tango: https://en.wikipedia.org/wiki/Tango_Desktop_Project
+  Based on Tango: https://web.archive.org/web/20260417214608/https://en.wikipedia.org/wiki/Tango_Desktop_Project
  */
 .asciinema-player-theme-tango {
   --term-color-foreground: #cccccc;
