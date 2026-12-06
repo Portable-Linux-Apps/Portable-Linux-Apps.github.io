@@ -56,5 +56,5 @@ Your Wish ─▶ Agent builds DAG workflow & drives 30+ Cloud/Local Models + Off
 - **Smoke-Verified Playable Prototypes**: Compile self-contained **`single.html`** 2D/3D mini-games with procedural art and WebAudio SFX, automatically gated by headless Chromium smoke checks (zero console/page errors, simulated input, and canvas frame-diff validation).
 - **Bundled Local Vision Compute**: Isolated `utilityProcess` ONNX Runtime (`YOLOv8/11` detect/seg/pose, 468-pt FaceMesh, `SAM 2.1` interactive segmentation, `RMBG` matting) + native OS offline OCR (Windows WinRT / macOS Vision / Linux Tesseract) with automatic DirectML / CoreML / CUDA hardware acceleration.
 ===
-# SCREENSHOTS: Layer_Split_Workbench::https://pla-shots.mrcreamy112233.workers.dev/a/ai-art-engine/2f12d5d26d2b3f7f.avif Settings_→_Model_Providers::https://pla-shots.mrcreamy112233.workers.dev/a/ai-art-engine/af90325c870d6685.avif Film_Workbench::https://pla-shots.mrcreamy112233.workers.dev/a/ai-art-engine/4c18b11c067a41a9.avif
+# SCREENSHOTS: Layer_Split_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp Settings_→_Model_Providers::https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp Film_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp
 # SITES: https://github.com/justin-sky/ai-art-engine
