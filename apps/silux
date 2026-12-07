@@ -1,6 +1,36 @@
 # silux
 ===
- Hardware profiler for Linux: what CPU-Z, GPU-Z and HWMonitor do on Windows, in one native app. Spanish and English..
+Hardware profiler for Linux: what CPU-Z, GPU-Z and HWMonitor do on Windows, in one native app. Spanish and English.
+
+Silux shows what hardware a Linux PC has and what it is doing. When it can't read something, it tells you why.
+
+What it shows:
+
+- Processor: model, codename, cores and threads, clocks and instruction sets
+
+- Caches: each level, its size and ways, and which cores share it
+
+- Motherboard: model, BIOS or UEFI, chipset and PCIe devices
+
+- Memory: usage, and the modules with their speed
+
+- Graphics: usage, clocks, temperature, power, video codecs and the monitors connected
+
+- Storage: disks, partitions, temperature and SMART health
+
+- Network: interfaces, addresses and traffic
+
+- Sensors: every temperature, voltage and fan, with minimum, maximum and average, and a log to CSV
+
+- Tests: CPU (renders a scene, checks every frame and gives a score that compares between PCs), memory and disk
+
+- Report: the whole machine in one file to attach to a bug, with its name, addresses and serial numbers left out
+
+Almost everything is read without root. A few things, such as the memory modules, disk health or the CPU voltage, need administrator rights: Silux asks only when you click a padlock, and says first what it is going to read.
+
+It ships two AppImages: the normal one, and a compat one for older systems (glibc 2.30 or later) if the normal one says it won't run.
+
+Source, releases and documentation: https://github.com/rcv11x/silux
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Home,_a_summary_of_every_part::https://github.com/rcv11x/silux/raw/master/docs/capturas/inicio.webp The_CPU_test_while_it_renders::https://github.com/rcv11x/silux/raw/master/docs/capturas/prueba-cpu.webp Sensors::https://github.com/rcv11x/silux/raw/master/docs/capturas/sensores.webp
 # SITES: https://github.com/rcv11x/silux
