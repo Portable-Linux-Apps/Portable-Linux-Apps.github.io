@@ -1,0 +1,6 @@
+# flac-verifier
+===
+ Pure-Rust audio forensics engine detecting lossy/AI transcodes, fake Hi-Res & fake 24-bit FLACs — Tri-OS Tauri v2 Desktop, CLI & WebAssembly..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/frayskosher/flac-verifier
