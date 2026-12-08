@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/edanliahovetsky/bline-gui
+# SIZE: 303121600
+# REQUIRES: FUSE2 EGL1 GL1 Qt6EglFsKmsGbmSupport6 Qt6QuickShapesDesignHelpers6 Qt6WaylandCompositorIviapplication6 Qt6WaylandCompositorPresentationTime6 Qt6WaylandCompositorWLShell6 Qt6WaylandCompositorXdgShell6 X11-xcb1 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 Xtst6 asound2 atk-1.0 cairo-gobject2 cairo2 clntsh231 cups2 drm2 fbclient2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gssapi_krb52 gthread-2.0 gtk-3 harfbuzz mimerapi mysqlclient21 nspr4 nss3 nssutil3 odbc2 pango-1.0 pangocairo-1.0 pcsclite1 pq5 pulse smime3 speechd2 tiff5 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-dri3 xcb-glx xcb-randr xcb-sync1 xcb-xfixes xkbfile1 Host_Libraries

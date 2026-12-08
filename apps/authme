@@ -6,3 +6,5 @@ Simple cross-platform two-factor (2FA) authenticator app for desktop.
 # SITES: https://github.com/Levminer/authme
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 80427512
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

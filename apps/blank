@@ -6,3 +6,5 @@
 # SITES: https://github.com/FPurchess/blank
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 93800952
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

@@ -6,3 +6,5 @@
 # SITES: https://github.com/denizsafak/AutoSubSync
 # SOURCES: https://github.com/denizsafak/AutoSubSync
 # BUTTONS: 
+# SIZE: 182035648
+# REQUIRES: FUSE2 EGL1 GL1 drm2 wayland-client wayland-cursor wayland-egl1 Host_Libraries

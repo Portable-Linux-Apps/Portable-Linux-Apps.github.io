@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tekrantgaming/battlefield-1943-reborn
+# SIZE: 96766456
+# REQUIRES: X11-xcb1 wayland-client Host_Libraries

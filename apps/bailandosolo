@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hachimaki-dev/bailandosolo
+# SIZE: 160579866
+# REQUIRES: FUSE2 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi avcodec60 avdevice60 avfilter9 avformat60 avutil58 cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 postproc57 smime3 swresample4 swscale7 Host_Libraries

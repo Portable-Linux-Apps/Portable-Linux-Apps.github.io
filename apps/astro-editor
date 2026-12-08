@@ -6,3 +6,5 @@ Reads your Zod schemas and transforms frontmatter into smart forms. Get validati
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/astro-editor/1.avif
 # SITES: http://astroeditor.danny.is/
+# SIZE: 93059576
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

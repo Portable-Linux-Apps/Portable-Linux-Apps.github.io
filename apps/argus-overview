@@ -6,3 +6,5 @@ Professional multi-boxing tool for EVE Online on Linux.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/argus-overview/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/argus-overview/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/argus-overview/3.avif https://pla-shots.mrcreamy112233.workers.dev/a/argus-overview/4.avif https://pla-shots.mrcreamy112233.workers.dev/a/argus-overview/5.avif
 # SITES: https://github.com/Arete-Consortium/Argus_Overview
+# SIZE: 123049152
+# REQUIRES: FUSE2 EGL1 GL1 Qt63DCore6 Qt63DQuick6 Qt63DQuickScene2D6 Qt63DQuickScene3D6 Qt63DRender6 Qt6EglFsKmsGbmSupport6 Qt6Pdf6 Qt6PdfQuick6 Qt6Positioning6 Qt6Quick3DUtils6 Qt6QuickShapesDesignHelpers6 Qt6StateMachine6 Qt6StateMachineQml6 Qt6VirtualKeyboard6 Qt6VirtualKeyboardQml6 Qt6VirtualKeyboardSettings6 Qt6WaylandCompositorIviapplication6 Qt6WaylandCompositorPresentationTime6 Qt6WaylandCompositorWLShell6 Qt6WaylandCompositorXdgShell6 Qt6WebChannel6 Qt6WebEngineCore6 Qt6WebEngineWidgets6 clntsh231 drm2 mimerapi wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

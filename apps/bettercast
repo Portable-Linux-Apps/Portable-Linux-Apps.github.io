@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/stephenlovino/bettercast
+# SIZE: 72350200
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 drm2 fribidi harfbuzz xcb-glx Host_Libraries

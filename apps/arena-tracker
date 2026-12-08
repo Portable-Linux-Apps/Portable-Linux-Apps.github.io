@@ -6,3 +6,5 @@ Arena Tracker is a deck Tracker for Hearthstone with arena in focus. It has a fr
 # SITES: https://github.com/supertriodo/Arena-Tracker
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 14811112
+# REQUIRES: FUSE2 ICE6 SM6 X11-xcb1 glib-2.0 xcb-randr xcb-sync1 xcb-xfixes Host_Libraries

@@ -6,3 +6,5 @@ AppImage packaging project for BeurerScaleManager.
 # SITES: https://github.com/daald/beurerscalemanager-appimage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 8287424
+# REQUIRES: FUSE2 ICE6 SM6 usb-1.0 Host_Libraries

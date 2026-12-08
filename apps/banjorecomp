@@ -13,3 +13,5 @@ Features:
 # SITES: https://github.com/BanjoRecomp/BanjoRecomp
 # SOURCES: https://github.com/pkgforge-dev/banjorecomp-appimage
 # BUTTONS: 
+# SIZE: 40155390
+# REQUIRES: OpenGL Vulkan

@@ -6,3 +6,5 @@ Build your knowledge one log at a time
 # SITES: https://github.com/Beaver-Notes/Beaver-Notes
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 85846520
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

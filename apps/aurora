@@ -6,3 +6,5 @@ A utility to control RGB keyboard back-light and charging threshold for Asus TUF
 # SITES: https://github.com/legacyO7/Aurora
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 39847104
+# REQUIRES: FUSE2 wayland-cursor Host_Libraries

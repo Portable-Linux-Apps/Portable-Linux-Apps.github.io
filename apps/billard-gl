@@ -8,3 +8,5 @@
 # SITES: https://sourceforge.net/projects/billardgl
 # SOURCES: https://github.com/ivan-hc/billard-gl-appimage
 # BUTTONS: 
+# SIZE: 2226680
+# REQUIRES: GL1 GLU1 Host_Libraries

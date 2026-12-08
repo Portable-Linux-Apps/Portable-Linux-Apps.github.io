@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dupitydumb/audion
+# SIZE: 96033272
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

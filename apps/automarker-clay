@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/acrilique/automarker-clay
+# SIZE: 109466816
+# REQUIRES: FUSE2 SDL3 SDL3_image SDL3_ttf cjson1 Host_Libraries

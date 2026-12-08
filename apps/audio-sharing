@@ -9,3 +9,5 @@ For example, there are audio accessories that are not compatible with desktop co
 # SITES: https://github.com/pkgforge-dev/Audio-Sharing-AppImage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 53286101
+# REQUIRES: OpenGL

@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/openipc/aviateur
+# SIZE: 86567416
+# REQUIRES: X11-xcb1 drm2 fribidi harfbuzz usb-1.0 xcb-dri3 Host_Libraries

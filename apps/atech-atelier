@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/atechdotdev/atech-atelier
+# SIZE: 924387832
+# REQUIRES: /home/runner/work/FreeCAD/FreeCAD/package/rattler-build/.pixi/envs/default/lib/libsqlite3 Qt63DAnimation6 Qt63DCore6 Qt63DExtras6 Qt63DInput6 Qt63DLogic6 Qt63DRender6 Qt6Charts6 Qt6DataVisualization6 Qt6Graphs6 Qt6GraphsWidgets6 Qt6Multimedia6 Qt6MultimediaWidgets6 Qt6Quick3D6 Qt6SpatialAudio6 Host_Libraries

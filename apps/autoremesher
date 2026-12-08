@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/huxingyi/autoremesher
+# SIZE: 28808384
+# REQUIRES: FUSE2 EGL1 GL1 X11-xcb1 Host_Libraries

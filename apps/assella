@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/niwia/assella
+# SIZE: 146360824
+# REQUIRES: EGL1 GL1 Qt63DCore6 Qt63DQuick6 Qt63DQuickScene2D6 Qt63DRender6 Qt6Concurrent6 Qt6EglFSDeviceIntegration6 Qt6EglFsKmsGbmSupport6 Qt6EglFsKmsSupport6 Qt6Help6 Qt6Multimedia6 Qt6Pdf6 Qt6Positioning6 Qt6PrintSupport6 Qt6Qml6 Qt6QmlCompiler6 Qt6QmlMeta6 Qt6QmlModels6 Qt6QmlWorkerScript6 Qt6Quick6 Qt6Quick3D6 Qt6Quick3DAssetImport6 Qt6Quick3DAssetUtils6 Qt6Quick3DRuntimeRender6 Qt6Quick3DUtils6 Qt6QuickTimeline6 Qt6Scxml6 Qt6Sensors6 Qt6SerialPort6 Qt6ShaderTools6 Qt6Sql6 Qt6TextToSpeech6 Qt6WebChannel6 Qt6WebChannelQuick6 Qt6WebEngineCore6 Qt6WebEngineQuick6 Qt6WebView6 Qt6WebViewQuick6 X11-xcb1 atk-1.0 cups2 drm2 fribidi gbm1 gdk-3 gssapi_krb52 gthread-2.0 gtk-3 harfbuzz speechd2 wayland-client wayland-cursor wayland-egl1 xcb-glx xcb-randr xcb-sync1 xcb-xfixes Host_Libraries

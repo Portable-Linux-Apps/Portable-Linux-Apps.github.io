@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kamsiob/bearings
+# SIZE: 218302968
+# REQUIRES: EGL1 GL1 drm2 tiff5 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-dri3 Host_Libraries

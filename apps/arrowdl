@@ -6,3 +6,5 @@ A download manager for Windows, MacOS and Linux.
 
 # SCREENSHOTS: https://raw.githubusercontent.com/setvisible/ArrowDL/develop/screenshots/anim_01.gif https://raw.githubusercontent.com/setvisible/ArrowDL/develop/screenshots/anim_02.gif https://raw.githubusercontent.com/setvisible/ArrowDL/develop/screenshots/anim_youtube.gif https://pla-shots.mrcreamy112233.workers.dev/a/arrowdl/1.avif
 # SITES: https://www.arrow-dl.com
+# SIZE: 26206248
+# REQUIRES: FUSE2 GL1 glib-2.0 gobject-2.0 Host_Libraries

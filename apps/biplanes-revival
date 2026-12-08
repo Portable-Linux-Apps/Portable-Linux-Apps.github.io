@@ -6,3 +6,5 @@ An old cellphone arcade recreated for PC.
 # SITES: https://github.com/regular-dev/biplanes-revival
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 6783728
+# REQUIRES: asound2 jack wayland-client Host_Libraries

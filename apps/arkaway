@@ -6,3 +6,5 @@ Another Arkanoid clone and make with Pyxel.
 # SITES: https://github.com/son-link/arkaway
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 18728128
+# REQUIRES: OpenGL FUSE2

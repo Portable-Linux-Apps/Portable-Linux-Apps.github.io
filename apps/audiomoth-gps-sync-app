@@ -6,3 +6,5 @@ An Electron-based application to generate WAV files synchronised with GPS time f
 # SITES: https://github.com/OpenAcousticDevices/AudioMoth-GPS-Sync-App
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 132532880
+# REQUIRES: FUSE2 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 Host_Libraries

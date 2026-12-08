@@ -6,3 +6,5 @@ CLI tool to benchmark commands, written in `Fortran`.
 # SITES: https://github.com/Lateralus138/bench-cli
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 2147520
+# REQUIRES: FUSE2

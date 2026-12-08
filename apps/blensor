@@ -6,3 +6,5 @@ Free Open Source Simulation Package for Light Detection and Ranging (LIDAR/LADAR
 # SITES: https://www.blensor.org
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 165863112
+# REQUIRES: FUSE2 GL1 asound2 fribidi harfbuzz jack keyutils1 usb-1.0 Host_Libraries

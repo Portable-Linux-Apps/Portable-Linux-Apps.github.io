@@ -6,3 +6,5 @@ BeeRef Reference Image Viewer.
 # SITES: https://github.com/rbreu/beeref
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 120652992
+# REQUIRES: FUSE2 EGL1 GL1 Qt63DAnimation6 Qt63DCore6 Qt63DExtras6 Qt63DInput6 Qt63DLogic6 Qt63DQuick6 Qt63DQuickScene2D6 Qt63DRender6 Qt6EglFSDeviceIntegration6 Qt6EglFsKmsSupport6 Qt6QmlCompiler6 Qt6QmlLocalStorage6 Qt6QmlXmlListModel6 Qt6Quick3DHelpersImpl6 Qt6Quick3DParticleEffects6 Qt6Quick3DPhysics6 Qt6Quick3DPhysicsHelpers6 Qt6QuickEffects6 Qt6WebEngineCore6 Qt6WebEngineQuick6 Qt6WebView6 Qt6WebViewQuick6 X11-xcb1 cups2 drm2 fribidi gdk-3 gdk_pixbuf-2.0 gio-2.0 gstallocators-1.0 gstapp-1.0 gstaudio-1.0 gstbase-1.0 gstgl-1.0 gstpbutils-1.0 gstreamer-1.0 gstvideo-1.0 harfbuzz mimerapi mysqlclient21 odbc2 pcsclite1 pq5 pulse speechd2 thai xcb-glx Host_Libraries

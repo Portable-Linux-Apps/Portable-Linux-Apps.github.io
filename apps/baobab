@@ -7,3 +7,5 @@
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/b/baobab/1.avif
 # SITES: https://apps.gnome.org/Baobab
 # SOURCES: https://github.com/ivan-hc/GNOME3-appimages
+# SIZE: 3516920
+# REQUIRES: cairo2 gdk-3 gtk-3 pango-1.0 Host_Libraries

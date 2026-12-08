@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/srlegrand/aztek
+# SIZE: 124623352
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 glib-2.0 gthread-2.0 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-glx Host_Libraries

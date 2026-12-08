@@ -6,3 +6,5 @@ This is a story about the bird Birdy. Help him to find some crisps.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://codeberg.org/xolatgames/Birdy-wants-crisps
+# SIZE: 69036536
+# REQUIRES: SDL2-2.0 SDL2_image-2.0 SDL2_mixer-2.0 SDL2_ttf-2.0 box2d2 sqlite3 zip5 Host_Libraries

@@ -6,3 +6,5 @@ Bingo application in GTKAda
 # SITES: https://github.com/jfuica/bingada
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 17003712
+# REQUIRES: FUSE2 GL1 asound2 fribidi gio-2.0 glib-2.0 gobject-2.0 harfbuzz pango-1.0 pangocairo-1.0 pangoft2-1.0 Host_Libraries

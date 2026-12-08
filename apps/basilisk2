@@ -6,3 +6,5 @@ Builds the popular classic Macintosh emulators BasiliskII and SheepShaver from s
 # SITES: https://github.com/Korkman/macemu-appimage-builder
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 29174264
+# REQUIRES: fribidi harfbuzz Host_Libraries
