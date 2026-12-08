@@ -8,3 +8,5 @@ Double-click any `.AppImage` to open a macOS-style drag-and-drop window, just dr
 # SITES: https://github.com/kem-a/AppManager
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 45870211
+# REQUIRES: OpenGL

@@ -17,3 +17,5 @@ interface for fine-tuning every aspect of the emulated hardware.
 # SITES: https://github.com/pkgforge-dev/Amiberry-AppImage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 43457816
+# REQUIRES: OpenGL

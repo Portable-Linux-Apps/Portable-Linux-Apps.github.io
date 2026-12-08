@@ -6,3 +6,5 @@ AppImage Updater for Humans built with QML/C++ with Qt5  :heart:.
 # SITES: https://github.com/antony-jr/AppImageUpdater
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 39429312
+# REQUIRES: FUSE2 GL1 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 pango-1.0 pangocairo-1.0 Host_Libraries

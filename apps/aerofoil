@@ -13,3 +13,5 @@ Features:
 # SITES: https://github.com/elasota/Aerofoil
 # SOURCES: https://github.com/pkgforge-dev/Aerofoil-AppImage
 # BUTTONS: 
+# SIZE: 28861520
+# REQUIRES: OpenGL

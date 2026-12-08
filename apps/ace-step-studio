@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/timoncool/ace-step-studio
+# SIZE: 642132472
+# REQUIRES: EGL1 GL1 X11-xcb1 cublas12 cublas13 cuda1 cudart12 cudart13 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

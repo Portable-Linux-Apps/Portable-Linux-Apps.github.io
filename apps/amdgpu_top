@@ -6,3 +6,5 @@ Tool to display AMDGPU usage.
 # SITES: https://github.com/Umio-Yasuno/amdgpu_top
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 8991936
+# REQUIRES: FUSE2 drm2 drm_amdgpu1 Host_Libraries

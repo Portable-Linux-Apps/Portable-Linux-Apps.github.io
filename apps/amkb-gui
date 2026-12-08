@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/roethlar/amkb-gui
+# SIZE: 103938552
+# REQUIRES: EGL1 GL1 drm2 wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

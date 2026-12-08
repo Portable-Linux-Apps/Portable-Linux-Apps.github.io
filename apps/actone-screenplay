@@ -21,3 +21,5 @@ ActOne is an open-source Fountain screenplay editor for Windows and Linux, creat
 ===
 # SCREENSHOTS: Editor::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/1.avif Outline_Navigator::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/2.avif Multi-Script_Projects::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/3.avif X-Ray::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/4.avif UrAI_AI_Support::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/5.avif Exporting::https://pla-shots.mrcreamy112233.workers.dev/a/actone-screenplay/6.avif
 # SITES: https://github.com/beetlebot/actone-screenplay
+# SIZE: 134441464
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

@@ -6,3 +6,5 @@ Photo editing app for GNU/Linux
 # SITES: https://github.com/aphototool/A-Photo-Tool-Libre
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 46392512
+# REQUIRES: FUSE2 EGL1 GL1 GLX OpenGL X11-xcb1 Host_Libraries

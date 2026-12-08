@@ -43,3 +43,5 @@ AI UML Builder is a **powerful desktop application** that converts natural langu
 ===
 # SCREENSHOTS: https://raw.githubusercontent.com/dmitriyg0r/ai-uml-builder/main/demo.gif
 # SITES: https://github.com/dmitriyg0r/ai-uml-builder
+# SIZE: 83106296
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

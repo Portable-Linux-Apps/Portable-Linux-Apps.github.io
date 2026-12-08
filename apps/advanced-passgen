@@ -8,3 +8,5 @@ For a live version of the application, visit the website (from the buttons below
 # SITES: https://codedead.com/software/advanced-passgen https://advancedpassgen.codedead.com
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 80861688
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

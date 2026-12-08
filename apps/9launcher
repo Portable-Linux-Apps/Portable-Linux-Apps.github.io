@@ -13,3 +13,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/0/9launcher/1.avif
 # SITES: https://github.com/wearrrrr/9Launcher
+# SIZE: 43158008
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 wayland-client Host_Libraries

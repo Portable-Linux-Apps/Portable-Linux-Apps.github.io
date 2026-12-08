@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/quixomatic/airwave
+# SIZE: 105462264
+# REQUIRES: EGL1 GL1 drm2 gbm1 vulkan1 wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

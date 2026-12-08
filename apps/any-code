@@ -6,3 +6,5 @@ Any Code is a professional desktop application tailored for AI-driven code devel
 # SITES: https://github.com/anyme123/Any-code
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 86534648
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

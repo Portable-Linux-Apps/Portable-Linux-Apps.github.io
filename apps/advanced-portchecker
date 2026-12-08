@@ -4,3 +4,5 @@ Advanced PortChecker is a free and open-source application that can help you che
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/advanced-portchecker/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/advanced-portchecker/2.avif
 # SITES: https://github.com/codedead/advanced-portchecker
+# SIZE: 79559160
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

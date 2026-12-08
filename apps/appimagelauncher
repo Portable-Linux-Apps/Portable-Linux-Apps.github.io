@@ -8,3 +8,5 @@ AppImageLauncher is a helper application for Linux distributions  serving as a k
 # SITES: https://github.com/TheAssassin/AppImageLauncher
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 36563448
+# REQUIRES: GL1 fribidi harfbuzz Host_Libraries

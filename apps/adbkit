@@ -76,3 +76,5 @@ the host system to provide GTK4, WebKitGTK 6, and their runtime dependencies.
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/3.avif https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/4.avif https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/5.avif https://pla-shots.mrcreamy112233.workers.dev/a/adbkit/6.avif
 # SITES: https://github.com/drenzzz/adbkit
+# SIZE: 6420984
+# REQUIRES: gio-2.0 glib-2.0 gobject-2.0 gtk-41 javascriptcoregtk-6.01 soup-3.0 webkitgtk-6.04 Host_Libraries

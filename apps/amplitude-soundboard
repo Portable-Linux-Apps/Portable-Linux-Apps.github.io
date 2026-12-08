@@ -6,3 +6,5 @@ A sleek, cross-platform soundboard, available.
 # SITES: https://github.com/dan0v/AmplitudeSoundboard
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 20527608
+# REQUIRES: Xrandr2 Xt6 Xtst6 input10 lttng-ust wayland-client Host_Libraries

@@ -6,3 +6,5 @@ Alacritty is a modern terminal emulator that comes with sensible defaults, but a
 # SITES: https://alacritty.org
 # SOURCES: https://github.com/pkgforge-dev/alacritty-AppImage
 # BUTTONS: 
+# SIZE: 20123033
+# REQUIRES: OpenGL

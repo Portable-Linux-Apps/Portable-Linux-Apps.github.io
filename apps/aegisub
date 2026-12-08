@@ -6,3 +6,5 @@ A cross-platform advanced subtitle editor. This fork collects new features and c
 # SITES: https://github.com/arch1t3cht/Aegisub
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 58488352
+# REQUIRES: GL1 SM6 X11-xcb1 asound2 fribidi harfbuzz wayland-client Host_Libraries

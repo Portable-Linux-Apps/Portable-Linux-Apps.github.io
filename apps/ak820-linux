@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hcristosm/ak820-linux
+# SIZE: 80628216
+# REQUIRES: EGL1 GL1 drm2 glib-2.0 gthread-2.0 wayland-client wayland-cursor wayland-egl1 Host_Libraries

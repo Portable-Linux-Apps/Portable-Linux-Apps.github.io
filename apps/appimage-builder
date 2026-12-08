@@ -6,3 +6,5 @@ GNU/Linux packaging solution using the AppImage format
 # SITES: https://github.com/AppImageCrafters/appimage-builder
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 56038592
+# REQUIRES: FUSE2

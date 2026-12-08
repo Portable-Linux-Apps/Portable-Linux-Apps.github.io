@@ -13,3 +13,5 @@ Features:
 # SITES: https://github.com/dalerank/Akhenaten
 # SOURCES: https://github.com/pkgforge-dev/Akhenaten-AppImage
 # BUTTONS: 
+# SIZE: 36077714
+# REQUIRES: OpenGL Vulkan

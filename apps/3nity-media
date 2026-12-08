@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/NDXDeveloper/3nity-media
+# SIZE: 47637696
+# REQUIRES: FUSE2 OpenCL1 SvtAv1Enc1 aom3 avdevice60 avfilter9 cairo2 chromaprint1 codec212 dav1d7 drm2 gme gobject-2.0 gsm1 jxl7 jxl_threads7 mp3lame openjp27 openmpt opus postproc57 rabbitmq4 rav1e rist4 rsvg-22 shine3 snappy1 soxr speex1 srt-gnutls15 ssh-gcrypt4 theoradec1 theoraenc1 twolame udfread va-drm2 va-x112 va2 vdpau1 vorbis vorbisenc2 vpl2 vpx9 webp7 webpmux3 x264164 x265199 xml22 xvidcore4 zmq5 zvbi Host_Libraries

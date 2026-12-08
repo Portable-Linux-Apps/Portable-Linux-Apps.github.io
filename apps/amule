@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://github.com/amule-org/amule
+# SIZE: 62278136
+# REQUIRES: SM6 fribidi harfbuzz wayland-client Host_Libraries

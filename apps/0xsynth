@@ -18,3 +18,5 @@ Multi-engine synthesizer (subtractive/FM/wavetable) — CLAP/VST3 plugin + stand
 ===
 # SCREENSHOTS: Dark_Recording_Settings::https://pla-shots.mrcreamy112233.workers.dev/0/0xsynth/0.avif Light_User_Presets::https://pla-shots.mrcreamy112233.workers.dev/0/0xsynth/1.avif Midnight_FM::https://pla-shots.mrcreamy112233.workers.dev/0/0xsynth/2.avif Vaporwave_Wavetable::https://pla-shots.mrcreamy112233.workers.dev/0/0xsynth/3.avif
 # SITES: https://github.com/averagenative/0xsynth
+# SIZE: 1242304
+# REQUIRES: FUSE2 OpenGL SDL2-2.0 Host_Libraries

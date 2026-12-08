@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vaibhavpandeyvpz/apkstudio
+# SIZE: 32127480
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 Host_Libraries

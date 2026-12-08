@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ai-toolbox/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/ai-toolbox/2.avif
 # SITES: https://github.com/coulsontl/ai-toolbox
+# SIZE: 107739640
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

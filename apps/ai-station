@@ -26,3 +26,5 @@ Each project has a separate AI contextual memory. Open Project A, and AI automat
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ai-station/e8d33a2c64bf629c.avif
 # SITES: https://github.com/tracy115-ops/ai-station-release
+# SIZE: 85293560
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

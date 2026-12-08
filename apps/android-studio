@@ -8,3 +8,5 @@ Android Studio as AppImages, by zyrouge.
 # SITES: https://github.com/zyrouge/android-studio-appimages
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 1415293432
+# REQUIRES: c dl log m stdc++ Host_Libraries
