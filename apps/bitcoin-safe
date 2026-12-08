@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/andreasgriffin/bitcoin-safe
+# SIZE: 238299640
+# REQUIRES: EGL1 GL1 Qt63DCore6 Qt63DRender6 Qt6EglFsKmsGbmSupport6 Qt6EglFsKmsSupport6 Qt6Qml6 Qt6QmlCompiler6 Qt6Quick6 Qt6Scxml6 drm2 fribidi gbm1 harfbuzz pango-1.0 pangocairo-1.0 pangoft2-1.0 pcsclite1 pulse Host_Libraries

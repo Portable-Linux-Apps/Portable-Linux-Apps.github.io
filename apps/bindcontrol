@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/emersonrp/bindcontrol
+# SIZE: 195361272
+# REQUIRES: EGL1 GL1 SM6 Xcursor1 Xfixes3 Xrandr2 Xss1 Xtst6 Xxf86vm1 asound2 cairo-gobject2 cairo2 decor-0 drm2 gbm1 gdk-3 gssapi_krb52 gstreamer-1.0 gstvideo-1.0 gtk-3 javascriptcoregtk-4.1 lber2 ldap2 nghttp214 pango-1.0 pangocairo-1.0 pangoft2-1.0 pcre2-32 psl5 pulse rtmp1 samplerate ssh4 wayland-client wayland-cursor wayland-egl1 webkit2gtk-4.1 Host_Libraries

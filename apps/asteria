@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alamahant/Asteria
+# SIZE: 214095040
+# REQUIRES: FUSE2 EGL1 GL1 GLX OpenGL X11-xcb1 Host_Libraries

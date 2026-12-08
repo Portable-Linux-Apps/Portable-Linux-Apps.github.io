@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/styelz/astro_dwarf
+# SIZE: 373631480
+# REQUIRES: EGL1 GL1 drm2 gbm1 wayland-client wayland-cursor wayland-egl1 xcb-dri3 Host_Libraries

@@ -6,3 +6,5 @@ A font editor for creating fonts in TTF, EOT, SVG and BIRDFONT format.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://birdfont.org
+# SIZE: 50042048
+# REQUIRES: FUSE2 EGL1 GL1 gio-2.0 glib-2.0 gobject-2.0 harfbuzz pango-1.0 pangocairo-1.0 pangoft2-1.0 Host_Libraries

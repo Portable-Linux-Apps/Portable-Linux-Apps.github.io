@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lidag523/bili-danmaku
+# SIZE: 59013624
+# REQUIRES: EGL1 GL1 atk-1.0 cairo-gobject2 cairo2 drm2 gdk-3 gdk_pixbuf-2.0 gtk-3 harfbuzz pango-1.0 pangocairo-1.0 wayland-client wayland-cursor wayland-egl1 Host_Libraries

@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ramisotti13-eng/basecamp-linux
+# SIZE: 408427000
+# REQUIRES: EGL1 GL1 atk-1.0 cups2 drm2 gbm1 gdk-3 gtk-3 tiff5 wayland-client wayland-cursor wayland-egl1 xcb-dri3 Host_Libraries

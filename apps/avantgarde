@@ -6,3 +6,5 @@ Avalonia XAML Preview for Linux and Windows.
 # SITES: https://github.com/kuiperzone/AvantGarde
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 48855544
+# REQUIRES: lttng-ust Host_Libraries

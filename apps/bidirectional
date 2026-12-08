@@ -6,3 +6,5 @@ Write Arabic text on apps that don't support the bidirectional text.
 # SITES: https://github.com/samirdjelal/bidirectional
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 73680064
+# REQUIRES: FUSE2 EGL1 GL1 GLX OpenGL drm2 fribidi gbm1 harfbuzz thai Host_Libraries

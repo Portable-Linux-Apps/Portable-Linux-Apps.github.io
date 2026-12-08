@@ -6,3 +6,5 @@ BitBox cryptocurrency hardware wallet desktop app with Bitcoin, Segwit,  Bech32 
 # SITES: https://bitbox.swiss/app/
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 210666688
+# REQUIRES: FUSE2 EGL1 GL1 X11-xcb1 asound2 drm2 gbm1 wayland-client Host_Libraries

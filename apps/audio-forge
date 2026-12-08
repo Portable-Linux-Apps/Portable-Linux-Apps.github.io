@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fueledbyredbull/audio-forge
+# SIZE: 142952952
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 glib-2.0 gssapi_krb52 gthread-2.0 pipewire-0.3 pulse wayland-client wayland-cursor wayland-egl1 Host_Libraries

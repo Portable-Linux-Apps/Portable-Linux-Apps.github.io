@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/helldez/bigmoeonedge
+# SIZE: 25188856
+# REQUIRES: ayatana-appindicator31 gdk-3 glib-2.0 gobject-2.0 gtk-3 javascriptcoregtk-4.1 vulkan1 webkit2gtk-4.1 Host_Libraries

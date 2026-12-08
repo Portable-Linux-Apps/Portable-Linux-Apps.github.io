@@ -6,3 +6,5 @@ FF7 Save Game Editor.
 # SITES: https://github.com/sithlord48/blackchocobo
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 37247480
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 Host_Libraries

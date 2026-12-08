@@ -6,3 +6,5 @@ Plays bezique against the AI
 # SITES: https://github.com/Sriep/Bezique
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 30489432
+# REQUIRES: FUSE2 GL1 ICE6 SM6 drm2 glib-2.0 Host_Libraries

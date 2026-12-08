@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nileshchakraborty/astraplay
+# SIZE: 150272504
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 asound2 drm2 gbm1 vulkan1 wayland-client xcb-dri3 Host_Libraries

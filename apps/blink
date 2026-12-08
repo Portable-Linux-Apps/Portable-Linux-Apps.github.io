@@ -6,3 +6,5 @@ GUI of live indexed grep for source code. Fuzzy suggestion in auto  complete. Fi
 # SITES: https://github.com/ychclone/blink
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 41861160
+# REQUIRES: FUSE2 EGL1 GL1 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 pango-1.0 pangocairo-1.0 pangoft2-1.0 Host_Libraries

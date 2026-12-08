@@ -6,3 +6,5 @@ AppImage for the ares emulator
 # SITES: https://github.com/bmsuseluda/ares-emu-appimage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 83034769
+# REQUIRES: OpenGL

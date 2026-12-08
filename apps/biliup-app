@@ -6,3 +6,5 @@ Bilibili uploader, supports Windows, Linux, macOS.
 # SITES: https://github.com/ForgQi/biliup-app
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 94422208
+# REQUIRES: FUSE2 EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

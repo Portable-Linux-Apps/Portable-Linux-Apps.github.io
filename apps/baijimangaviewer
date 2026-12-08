@@ -6,3 +6,5 @@ A modern manga viewer inspired by Quivi that uses Material Design
 # SITES: https://github.com/shizkun/manga-viewer
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 72181793
+# REQUIRES: FUSE2 X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cups2 dbus-glib-12 gdk-x11-2.0 gtk-x11-2.0 nspr4 nss3 nssutil3 smime3 Host_Libraries

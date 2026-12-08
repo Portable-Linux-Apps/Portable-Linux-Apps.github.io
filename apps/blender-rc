@@ -8,3 +8,5 @@ Blender is a free and open-source 3D computer graphics software toolset used  fo
 # SITES: https://www.blender.org
 # SOURCES: https://github.com/ivan-hc/Blender-appimage
 # BUTTONS: 
+# SIZE: 478460408
+# REQUIRES: GL1 ICE6 SM6 Xfixes3 Xi6 Host_Libraries

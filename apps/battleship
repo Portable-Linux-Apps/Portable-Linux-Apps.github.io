@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jrickey/battleship
+# SIZE: 16513528
+# REQUIRES: OpenGL X11-xcb1 asound2 drm2 gbm1 wayland-client Host_Libraries

@@ -10,3 +10,5 @@ Armagetron Advanced is a "Tron" clone in 3D.
 # SITES: http://www.armagetronad.org
 # SOURCES: https://github.com/ArmagetronAd/armagetronad
 # BUTTONS: 
+# SIZE: 3420136
+# REQUIRES: FUSE2 GL1 Host_Libraries

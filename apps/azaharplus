@@ -6,3 +6,5 @@ A fork of the Azahar 3DS emulator with extra features an open-source 3DS emulato
 # SITES: https://github.com/AzaharPlus/AzaharPlus
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 192464572
+# REQUIRES: OpenGL Vulkan

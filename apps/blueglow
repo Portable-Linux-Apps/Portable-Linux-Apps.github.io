@@ -6,3 +6,5 @@ A simple system tray application to watch github notifications
 # SITES: https://github.com/antony-jr/blue-glow
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 37479616
+# REQUIRES: FUSE2 GL1 glib-2.0 harfbuzz Host_Libraries

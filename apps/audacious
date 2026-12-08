@@ -15,3 +15,5 @@ lyrics for your music, display a VU meter, and more.
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://audacious-media-player.org
 # SOURCES: https://github.com/pkgforge-dev/Audacious-AppImage
+# SIZE: 63849744
+# REQUIRES: OpenGL

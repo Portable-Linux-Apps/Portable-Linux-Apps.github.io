@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/batorrent-app/batorrent
+# SIZE: 78051832
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 drm2 gbm1 wayland-client Host_Libraries
