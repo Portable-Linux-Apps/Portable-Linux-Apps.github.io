@@ -58,3 +58,5 @@ Your Wish ─▶ Agent builds DAG workflow & drives 30+ Cloud/Local Models + Off
 ===
 # SCREENSHOTS: Layer_Split_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp Settings_→_Model_Providers::https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp Film_Workbench::https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp
 # SITES: https://github.com/justin-sky/ai-art-engine
+# SIZE: 489416793
+# REQUIRES: FUSE2 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cups2 gbm1 gtk-3 nspr4 nss3 nssutil3 smime3 Host_Libraries

@@ -6,3 +6,5 @@ Use a gamepad to control a variety of programs
 # SITES: https://github.com/AntiMicroX/antimicrox
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 62420160
+# REQUIRES: FUSE2 EGL1 GLX OpenGL harfbuzz Host_Libraries

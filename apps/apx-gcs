@@ -8,3 +8,5 @@ APX Ground Control
 # SITES: https://github.com/uavos/apx-gcs
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 84843000
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 drm2 Host_Libraries

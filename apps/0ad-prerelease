@@ -8,3 +8,5 @@
 # SITES: https://play0ad.com
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 1820944888
+# REQUIRES: GL1 SM6 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

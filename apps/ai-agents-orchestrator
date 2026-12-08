@@ -34,3 +34,5 @@ app warns you).
 ===
 # SCREENSHOTS: Hero::https://pla-shots.mrcreamy112233.workers.dev/a/ai-agents-orchestrator/271f87ac670e749f.avif Light_theme::https://pla-shots.mrcreamy112233.workers.dev/a/ai-agents-orchestrator/1c1e384cecce2d90.avif Board::https://pla-shots.mrcreamy112233.workers.dev/a/ai-agents-orchestrator/ccb41eaf95feb5ae.avif Settings::https://pla-shots.mrcreamy112233.workers.dev/a/ai-agents-orchestrator/b7c6bfea1cff9513.avif
 # SITES: https://github.com/t-mercier/ai-agents-orchestrator
+# SIZE: 84322808
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

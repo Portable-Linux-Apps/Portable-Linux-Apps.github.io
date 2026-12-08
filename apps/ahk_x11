@@ -28,3 +28,5 @@ AHK_X11 can be used completely without a terminal. You can however if you want u
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ahk_x11/1.avif
 # SITES: https://github.com/phil294/AHK_X11
+# SIZE: 36185280
+# REQUIRES: FUSE2 fribidi harfbuzz Host_Libraries

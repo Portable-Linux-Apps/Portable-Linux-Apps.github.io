@@ -6,3 +6,5 @@ Ansel is an open-source photo-editing software for digital artists, designed to 
 # SITES: https://github.com/aurelienpierreeng/ansel
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 265267704
+# REQUIRES: fribidi gomp1 harfbuzz wayland-client Host_Libraries

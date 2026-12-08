@@ -6,3 +6,5 @@ A standalone Linux desktop app for managing WireGuard VPN connections. Pick any 
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/aether/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/aether/2.avif
 # SITES: https://github.com/alisawari/aether
+# SIZE: 82053624
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

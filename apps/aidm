@@ -6,3 +6,5 @@ AppImage Desktop Maker
 # SITES: https://github.com/Alexsussa/AIDM
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 153019584
+# REQUIRES: OpenGL FUSE2

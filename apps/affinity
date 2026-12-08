@@ -8,3 +8,5 @@ Affinity is a suite of professional graphic design, photo editing, and desktop p
 # SITES: https://www.affinity.studio/
 # SOURCES: https://github.com/ryzendew/Linux-Affinity-Installer
 # BUTTONS: 
+# SIZE: 1634613752
+# REQUIRES: asound2 avcodec63 avformat63 avutil61 glib-2.0 gobject-2.0 gphoto26 gphoto2_port12 gssapi_krb52 gstaudio-1.0 gstbase-1.0 gstreamer-1.0 gsttag-1.0 gstvideo-1.0 k5crypto3 krb53 pcap1 pcsclite1 pulse sane1 usb-1.0 wayland-client wayland-egl1 xkbregistry Host_Libraries

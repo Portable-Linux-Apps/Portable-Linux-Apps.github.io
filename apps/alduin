@@ -6,3 +6,5 @@ Alduin is an RSS, Atom and JSON feed aggregator available on Windows and Linux. 
 # SITES: https://alduinapp.github.io/
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 87020736
+# REQUIRES: FUSE2 EGL1 GL1 drm2 fribidi gbm1 harfbuzz thai Host_Libraries

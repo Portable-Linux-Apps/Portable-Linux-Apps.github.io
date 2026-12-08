@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dyndynjyxa/aio-coding-hub
+# SIZE: 92469752
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz Host_Libraries

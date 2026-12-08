@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/miaotouy/aio-hub
+# SIZE: 252966080
+# REQUIRES: FUSE2 EGL1 GL1 X11-xcb1 drm2 epoxy fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

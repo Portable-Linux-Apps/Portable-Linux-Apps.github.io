@@ -17,3 +17,5 @@ Command any drone from any browser. ADOS Mission Control is a full ground contro
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/3.avif https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/4.avif https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/5.avif https://pla-shots.mrcreamy112233.workers.dev/a/adosmissioncontrol/6.avif
 # SITES: https://github.com/altnautica/adosmissioncontrol
+# SIZE: 398143495
+# REQUIRES: FUSE2 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 Host_Libraries

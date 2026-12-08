@@ -6,3 +6,5 @@ Tiny animated characters that walk your taskbar, climb your windows, chase your 
 ===
 # SCREENSHOTS: Dashboard::https://pla-shots.mrcreamy112233.workers.dev/a/ai-desktop-pet/886e9ab2b29f4d22.avif Demo::https://raw.githubusercontent.com/AkshitIreddy/AI-Desktop-Pet/refs/heads/master/media/desktop-demo.gif
 # SITES: https://github.com/akshitireddy/ai-desktop-pet
+# SIZE: 84400632
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

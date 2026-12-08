@@ -6,3 +6,5 @@
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ant-renamer-qt/1881a13a7b634a83.avif https://pla-shots.mrcreamy112233.workers.dev/a/ant-renamer-qt/d86660c6e10f1591.avif https://pla-shots.mrcreamy112233.workers.dev/a/ant-renamer-qt/c612d0e51760a136.avif https://pla-shots.mrcreamy112233.workers.dev/a/ant-renamer-qt/a6372831b75a68a8.avif https://pla-shots.mrcreamy112233.workers.dev/a/ant-renamer-qt/d5a4546141207093.avif
 # SITES: https://github.com/morfredus/ant-renamer-qt https://morfredus.fr/ant-renamer-qt-en/
+# SIZE: 29604344
+# REQUIRES: EGL1 GL1 GLX OpenGL X11-xcb1 Host_Libraries

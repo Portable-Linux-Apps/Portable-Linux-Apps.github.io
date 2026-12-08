@@ -6,3 +6,5 @@ A modern and lightweight Kubernetes desktop client to help  you operate workload
 # SITES: https://aptakube.com/
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 85817848
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

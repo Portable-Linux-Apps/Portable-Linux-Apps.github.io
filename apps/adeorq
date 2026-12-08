@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/adeorq/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/adeorq/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/adeorq/4.avif
 # SITES: https://github.com/mun1to/adeorq-releases
+# SIZE: 90823160
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

@@ -6,3 +6,5 @@ A modern API workspace that works both online and offlinecombining API documenta
 # SITES: https://github.com/trueleaf/apiflow
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 95345144
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

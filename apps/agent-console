@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agent-console/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-console/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-console/3.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-console/4.avif
 # SITES: https://github.com/cyl-castillo/agent-console https://agent-console.dev/
+# SIZE: 99019256
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz Host_Libraries

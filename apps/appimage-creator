@@ -6,3 +6,5 @@ AppImage Creator is a graphical tool for easily generating AppImage packages on 
 # SITES: https://github.com/Hiko-Seijuro-23/AppImage-creator
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 24863936
+# REQUIRES: FUSE2 appstream4 gio-2.0 glib-2.0 gobject-2.0 Host_Libraries

@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/anytogether/anyps5-desktop
+# SIZE: 28006904
+# REQUIRES: Xcomposite1 Xdamage1 Xfixes3 Xrandr2 atk-1.0 cairo-gobject2 cairo2 drm2 epoxy gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 harfbuzz pango-1.0 pangocairo-1.0 pulse-simple pulse Host_Libraries

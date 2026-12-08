@@ -6,3 +6,5 @@ APK Editor Studio is a powerful yet easy to use APK reverse-engineering tool wri
 # SITES: https://qwertycube.com/apk-editor-studio
 # SOURCES: https://github.com/kefir500/apk-editor-studio
 # BUTTONS: 
+# SIZE: 57091264
+# REQUIRES: FUSE2 GL1 harfbuzz usb-1.0 Host_Libraries

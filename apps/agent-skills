@@ -35,3 +35,5 @@ Browse, install, sync, and edit skills across 16 agents from a single interface.
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agent-skills/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-skills/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-skills/3.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-skills/4.avif https://pla-shots.mrcreamy112233.workers.dev/a/agent-skills/5.avif
 # SITES: https://github.com/chrlsio/agent-skills
+# SIZE: 88885752
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

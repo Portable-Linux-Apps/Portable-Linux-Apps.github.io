@@ -6,3 +6,5 @@
 # SITES: https://github.com/86Box/86Box
 # SOURCES: https://github.com/pkgforge-dev/86box-AppImage-Enhanced
 # BUTTONS: 
+# SIZE: 93985272
+# REQUIRES: asound2 Host_Libraries

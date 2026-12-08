@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/aes-lacrima/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/aes-lacrima/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/aes-lacrima/3.avif
 # SITES: https://github.com/aruantec/aes_lacrima
+# SIZE: 181037560
+# REQUIRES: EGL1 GL1 Xcomposite1 Xdamage1 Xfixes3 pipewire-0.3 Host_Libraries

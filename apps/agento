@@ -5,3 +5,5 @@ Agento reads the session files Claude Code already writes to your disk and turns
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agento/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/agento/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/agento/3.avif
 # SITES: https://github.com/shaharia-lab/agento
+# SIZE: 86850040
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

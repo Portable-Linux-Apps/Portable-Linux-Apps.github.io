@@ -10,3 +10,5 @@ AnyDesk - Remote desktop application.
 # SITES: https://anydesk.com
 # SOURCES: https://github.com/ivan-hc/Anydesk-appimage
 # BUTTONS: 
+# SIZE: 17794411
+# REQUIRES: X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xi6 Xinerama1 Xrandr2 Xtst6 atk-1.0 cairo-gobject2 cairo2 epoxy evdev2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 pango-1.0 pangocairo-1.0 pangoft2-1.0 polkit-gobject-1 wayland-client xkbfile1 Host_Libraries

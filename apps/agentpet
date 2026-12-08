@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agentpet/1.avif
 # SITES: https://github.com/ntd4996/agentpet
+# SIZE: 85535224
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

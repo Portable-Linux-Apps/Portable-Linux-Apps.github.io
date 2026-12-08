@@ -11,3 +11,5 @@ This is an unofficial standalone AppImage projector of Adobe Flash Player, not a
 # SITES: https://github.com/pkgforge-dev/Adobe-Flash-Player-AppImage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 37742064
+# REQUIRES: OpenGL

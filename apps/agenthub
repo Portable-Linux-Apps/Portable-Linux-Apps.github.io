@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agenthub/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/agenthub/2.avif
 # SITES: https://github.com/nicechencs/agenthub
+# SIZE: 91679224
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

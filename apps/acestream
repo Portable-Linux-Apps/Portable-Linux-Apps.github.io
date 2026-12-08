@@ -6,3 +6,5 @@
 # SITES: https://github.com/bro2020/acestream-appimage
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 156484800
+# REQUIRES: FUSE2 ass9 postproc55 tcl8.6 tk8.6 Host_Libraries

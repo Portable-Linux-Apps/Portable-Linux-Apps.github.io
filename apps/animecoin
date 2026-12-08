@@ -6,3 +6,5 @@ Animecoin is a free open source peer-to-peer electronic cash system that is comp
 # SITES: https://github.com/Animecointeam/Animecoin
 # SOURCES: 
 # BUTTONS: 
+# SIZE: 51744808
+# REQUIRES: FUSE2 GL1 Qt5Test5 glib-2.0 harfbuzz Host_Libraries

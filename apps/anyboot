@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lidiaoo/anyboot
+# SIZE: 116595192
+# REQUIRES: EGL1 GL1 drm2 gbm1 wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

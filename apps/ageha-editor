@@ -17,3 +17,5 @@ Markdown editor built using Tauri. It is lightweight and can be used without the
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ageha-editor/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/ageha-editor/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/ageha-editor/3.avif
 # SITES: https://github.com/itsuki-maru/ageha-editor
+# SIZE: 92783808
+# REQUIRES: FUSE2 EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz Host_Libraries

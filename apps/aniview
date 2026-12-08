@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ebrahimhakimuddin/aniview
+# SIZE: 221080056
+# REQUIRES: EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz jack pipewire-0.3 pulse usb-1.0 va-drm2 va-wayland2 va-x112 va2 vdpau1 vulkan1 wayland-client wayland-cursor wayland-egl1 wayland-server Host_Libraries

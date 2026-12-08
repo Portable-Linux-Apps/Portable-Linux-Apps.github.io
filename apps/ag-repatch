@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ag-repatch/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/ag-repatch/2.avif
 # SITES: https://github.com/etosheartem/ag-repatch
+# SIZE: 78797304
+# REQUIRES: EGL1 GL1 drm2 wayland-client wayland-cursor wayland-egl1 Host_Libraries

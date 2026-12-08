@@ -8,3 +8,5 @@ Real-time guitar effects processor and amp simulator. Standalone app + CLAP/VST3
 ===
 # SCREENSHOTS: Main_View::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/1.avif Preset_Browser::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/2.avif amp_selector::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/3.avif Looper_Panel::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/4.avif Theme_Selector::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/5.avif Rack_Effects::https://pla-shots.mrcreamy112233.workers.dev/0/0xfx/6.avif
 # SITES: https://github.com/averagenative/0xfx
+# SIZE: 20556280
+# REQUIRES: GL1 SDL2-2.0 asound2 Host_Libraries

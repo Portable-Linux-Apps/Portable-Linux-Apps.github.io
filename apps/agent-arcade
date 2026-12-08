@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agent-arcade/1.avif
 # SITES: https://github.com/danwahlin/agent-arcade
+# SIZE: 163899896
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

@@ -16,3 +16,5 @@ Side dock for Claude, Codex, Cursor and Antigravity usage, plus Obsidian prompts
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ai-dock/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/ai-dock/2.avif https://pla-shots.mrcreamy112233.workers.dev/a/ai-dock/3.avif
 # SITES: https://github.com/nyckdragon/ai-dock
+# SIZE: 90184184
+# REQUIRES: EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client Host_Libraries

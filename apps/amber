@@ -4,3 +4,5 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/baptisterajaut/amber
+# SIZE: 122673656
+# REQUIRES: EGL1 GL1 Qt6OpenGL6 X11-xcb1 asound2 drm2 fribidi harfbuzz va-drm2 va-x112 va2 wayland-client wayland-egl1 Host_Libraries
