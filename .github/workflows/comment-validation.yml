@@ -1,0 +1,85 @@
+name: Comment validation result
+
+# Runs from the default branch after "Validate app files" finishes, so it has
+# the repository secrets even for fork PRs. It never checks out or runs PR code.
+on:
+  workflow_run:
+    workflows: ["Validate app files"]
+    types: [completed]
+
+permissions:
+  actions: read
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    if: github.event.workflow_run.event == 'pull_request'
+    steps:
+      - name: Check app credentials are configured
+        id: creds
+        env:
+          PLA_APP_ID: ${{ secrets.PLA_APP_ID }}
+        run: |
+          if [ -n "$PLA_APP_ID" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::PLA_APP_ID is not set; skipping the PR comment."
+          fi
+
+      - name: Download result
+        if: steps.creds.outputs.available == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: validation-result
+          path: out
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Create pla-integration token
+        if: steps.creds.outputs.available == 'true'
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.PLA_APP_ID }}
+          private-key: ${{ secrets.PLA_APP_KEY }}
+          permission-pull-requests: write
+
+      - name: Post, update or resolve comment
+        if: steps.creds.outputs.available == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          GH_REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          # The artifact is untrusted (it comes from the PR's workflow run).
+          pr=$(head -n1 out/pr-number)
+          case "$pr" in ''|*[!0-9]*) echo "bad PR number"; exit 1;; esac
+
+          status=$(head -n1 out/status)
+          case "$status" in pass|fail) ;; *) echo "bad status"; exit 1;; esac
+
+          sha=$(gh api "repos/$GH_REPO/pulls/$pr" --jq .head.sha)
+          if [ "$sha" != "$HEAD_SHA" ]; then
+            echo "PR $pr head is $sha, not $HEAD_SHA; a newer run will comment."
+            exit 0
+          fi
+
+          marker='<!-- pla-app-validation -->'
+          id=$(gh api "repos/$GH_REPO/issues/$pr/comments" --paginate \
+                 --jq "[.[] | select(.user.type==\"Bot\" and (.body|startswith(\"$marker\")))][0].id // empty")
+
+          if [ "$status" = fail ]; then
+            { echo "$marker"; cat out/comment.md; } > body.md
+          else
+            [ -n "$id" ] || { echo "Passed and no earlier comment; nothing to post."; exit 0; }
+            printf '%s\n### App file validation passed\n\nThe latest commit passes validation.\n' "$marker" > body.md
+          fi
+
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GH_REPO/issues/comments/$id" -F body=@body.md >/dev/null
+            echo "updated comment $id"
+          else
+            gh api -X POST "repos/$GH_REPO/issues/$pr/comments" -F body=@body.md >/dev/null
+            echo "created comment"
+          fi

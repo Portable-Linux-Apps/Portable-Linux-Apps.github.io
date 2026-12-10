@@ -1,13 +1,14 @@
 name: Validate app files
 
+# Runs on pull_request, so fork PRs get a read-only token and no secrets.
+# The result is handed to comment-validation.yml through an artifact.
 on:
-  pull_request_target:
+  pull_request:
     paths:
       - 'apps/**'
 
 permissions:
   contents: read
-  pull-requests: write
 
 jobs:
   validate:
@@ -19,83 +20,61 @@ jobs:
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
 
       - name: Mark workspace as safe
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
-      - name: Get modified app files
-        id: changed
+      - name: Validate modified app files
         shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          FILES=$(git diff --name-only --diff-filter=ACMR origin/main...HEAD -- 'apps/*' | grep -v '\.template$' || true)
-          echo "files<<EOF" >> $GITHUB_OUTPUT
-          echo "$FILES" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+          mkdir -p out
+          echo "$PR_NUMBER" > out/pr-number
 
-      - name: Validate files
-        if: steps.changed.outputs.files != ''
-        id: validate
-        shell: bash
-        run: |
-          INPUT_ARGS=""
-          while IFS= read -r file; do
-            [ -z "$file" ] && continue
-            INPUT_ARGS="$INPUT_ARGS -i $file"
-          done <<< "${{ steps.changed.outputs.files }}"
+          mapfile -t files < <(git diff --name-only --diff-filter=ACMR "$BASE_SHA" HEAD -- 'apps/*' | grep -v '\.template$' || true)
 
-          echo "Running: ./pla-site-tool $INPUT_ARGS validate-apps"
-          set +e
-          STDERR=$(pla-site-tool $INPUT_ARGS validate-apps 2>&1)
-          EXIT_CODE=$?
-          set -e
-
-          echo "$STDERR"
-
-          if [ $EXIT_CODE -ne 0 ]; then
-            echo "STDERR<<EOF" >> $GITHUB_OUTPUT
-            echo "$STDERR" >> $GITHUB_OUTPUT
-            echo "EOF" >> $GITHUB_OUTPUT
-            echo "has_failed=true" >> $GITHUB_OUTPUT
-          else
-            echo "has_failed=false" >> $GITHUB_OUTPUT
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "pass" > out/status
+            echo "No app files to validate."
+            exit 0
           fi
 
-      - name: Comment on PR
-        if: steps.validate.outputs.has_failed == 'true'
-        uses: actions/github-script@v9
+          args=()
+          for f in "${files[@]}"; do args+=(-i "$f"); done
+
+          echo "Running: pla-site-tool ${args[*]} validate-apps"
+          set +e
+          output=$(pla-site-tool "${args[@]}" validate-apps 2>&1)
+          code=$?
+          set -e
+          echo "$output"
+
+          if [ "$code" -eq 0 ]; then
+            echo "pass" > out/status
+          else
+            echo "fail" > out/status
+            {
+              echo '### App file validation failed'
+              echo
+              echo "$output"
+              echo
+              echo 'Please check the file format against [`apps/.template`](https://github.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/blob/main/apps/.template) and fix any syntax errors.'
+            } > out/comment.md
+          fi
+
+      - name: Upload result
+        uses: actions/upload-artifact@v7
         with:
-          script: |
-            const stderr = `${{ steps.validate.outputs.stderr }}`.trim();
-            const body = `### App file validation failed\n\n${stderr}\n\nPlease check the file format against [\`apps/.template\`](https://github.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/blob/main/apps/.template) and fix any syntax errors.`;
-
-            const { data: comments } = await github.rest.issues.listComments({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: context.issue.number,
-            });
-
-            const botComment = comments.find(c => c.user.type === 'Bot' && c.body.includes('App file validation failed'));
-
-            if (botComment) {
-              await github.rest.issues.updateComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                comment_id: botComment.id,
-                body,
-              });
-            } else {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: context.issue.number,
-                body,
-              });
-            }
+          name: validation-result
+          path: out/
+          retention-days: 3
 
       - name: Fail if validation errors
-        if: steps.validate.outputs.has_failed == 'true'
+        shell: bash
         run: |
-          echo "Validation failed for the files listed in the PR comment."
-          exit 1
+          if [ "$(cat out/status)" = fail ]; then
+            echo "Validation failed for the files listed in the PR comment."
+            exit 1
+          fi
