@@ -1,0 +1,6 @@
+# minincm
+===
+ Qingyin MiniNCM - unofficial NetEase Cloud Music client, available on Android, Linux and Windows. The Rust core is responsible for protocols, identities, encryption, decryption, and playback. Flutter runs three terminals in one UI (adaptive three-level layout); it supports search within the playlist, unified long-press/right-click song menu on the secondary page, and frequent listening on other people's homepages. MIT is open source and is for study and research only. ..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/xiaquwan1001/netease-mini-player

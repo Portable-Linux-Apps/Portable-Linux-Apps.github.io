@@ -1,0 +1,6 @@
+# gridlock
+===
+ Native Linux IDE built for parallel and distributed computing. C/C++/Fortran, MPI, OpenMP, multi-rank debugging, deadlock detection, scientific visualization, binary analysis, and Lua extensibility. Powered by C++23, Qt6, GDB/MI3, and LLDB-DAP..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/bnorthern42/gridlock

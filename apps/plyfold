@@ -1,0 +1,6 @@
+# plyfold
+===
+ A desktop app that runs coding agent CLIs (Claude Code, Codex, OpenCode, Gemini CLI) side by side over ACP, with several API keys per CLI and a git worktree per session..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/tettu0530/plyfold

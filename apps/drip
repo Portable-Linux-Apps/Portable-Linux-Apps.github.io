@@ -1,0 +1,6 @@
+# drip
+===
+ A wine drip that finds and installs missing runtimes (WebView2, Visual C++, .NET, DirectX…) for Windows programs under Wine and Proton..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/lastlos/drip

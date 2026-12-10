@@ -1,0 +1,6 @@
+# dectalk-rs
+===
+ DECtalk 4.60 (the NWS_US build used by NOAA Weather Radio) as native Rust. Sample-for-sample identical to the original Windows dectalk.dll, with no DLL, no Wine and no emulator.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/wagwan-piffting-blud/dectalk-rs
