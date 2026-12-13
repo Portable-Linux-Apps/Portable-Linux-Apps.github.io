@@ -12,3 +12,6 @@ Ente is a service that provides a fully open source, end-to-end encrypted platfo
 # SITES: https://ente.io/auth
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38795768
+# REQUIRES: *atk-1.0 *cairo-gobject2 *cairo2 *epoxy *gcrypt20 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 Host_Libraries

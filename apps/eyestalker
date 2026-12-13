@@ -6,3 +6,6 @@ Robust video-based eye tracking using recursive estimation of pupil characterist
 # SITES: https://github.com/tbrouns/eyestalker
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49953016
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *drm2 *glib-2.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/f4jtv/exam1-desktop
+# KIND: AppImage
+# SIZE: 68536824
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

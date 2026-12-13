@@ -6,3 +6,6 @@ Fingrom, open-source platform-agnostic financial accounting application.
 # SITES: https://github.com/lyskouski/app-finance
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 71367160
+# REQUIRES: *wayland-egl1 Host_Libraries

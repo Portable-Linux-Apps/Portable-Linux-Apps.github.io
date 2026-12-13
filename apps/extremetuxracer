@@ -11,3 +11,6 @@ time is up.
 # SITES: https://sourceforge.net/projects/extremetuxracer
 # SOURCES: https://github.com/pkgforge-dev/extremetuxracer-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61364995
+# REQUIRES: OpenGL

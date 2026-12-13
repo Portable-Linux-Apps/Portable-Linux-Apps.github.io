@@ -6,3 +6,6 @@ The AppImage of lnp-forge built LinuxDwarfPack.
 # SITES: https://github.com/McArcady/lnp-forge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 89650368
+# REQUIRES: FUSE2 *GLU1 *Qt5Core5 *Qt5Gui5 *Qt5Network5 *Qt5Qml5 *Qt5Widgets5 *SDL-1.2 *SDL_image-1.2 *SDL_ttf-2.0 *asound2 *gdk-3 *glib-2.0 *gobject-2.0 *gtk-3 *gtk-x11-2.0 *javascriptcoregtk-4.018 *webkit2gtk-4.037 Host_Libraries

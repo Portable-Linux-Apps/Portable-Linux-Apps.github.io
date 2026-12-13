@@ -6,3 +6,6 @@ EmulationStation Desktop Edition.
 # SITES: https://es-de.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 124827104
+# REQUIRES: *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries

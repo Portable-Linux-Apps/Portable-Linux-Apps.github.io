@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ergohaven/entropy
+# KIND: AppImage
+# SIZE: 19865576
+# REQUIRES: FUSE2 Host_Libraries

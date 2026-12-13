@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nc1107/echo-messenger
+# KIND: AppImage
+# SIZE: 110295544
+# REQUIRES: *EGL1 *GL1 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *asound2 *atk-1.0 *ayatana-appindicator31 *ayatana-ido3-0.4 *ayatana-indicator37 *cairo-gobject2 *cairo2 *dbusmenu-glib4 *decor-0 *drm2 *fribidi *gbm1 *gcrypt20 *gdk-3 *gdk_pixbuf-2.0 *gfortran5 *gio-2.0 *glib-2.0 *gnutls30 *gobject-2.0 *gomp1 *gpg-error *gssapi_krb52 *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 *gtk-3 *harfbuzz *ncursesw6 *pango-1.0 *pangocairo-1.0 *pipewire-0.3 *pulse *secret-1 *slang2 *usb-1.0 *va-drm2 *va-wayland2 *va-x112 *va2 *vdpau1 *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 *xcb-xfixes *xml22 Host_Libraries

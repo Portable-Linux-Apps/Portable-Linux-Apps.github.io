@@ -6,3 +6,6 @@ A fast compositor for X11.
 # SITES: https://github.com/tycho-kirchner/fastcompmgr
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 52424 57796
+# REQUIRES: *Xcomposite1 *Xdamage1 *Xfixes3 Host_Libraries

@@ -6,3 +6,6 @@ Native version of Elk, a nimble Mastodon web.
 # SITES: https://github.com/elk-zone/elk-native
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 80508096
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

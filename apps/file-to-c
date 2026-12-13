@@ -6,3 +6,6 @@ Tool for generating a C header (i.e. a .h containing an array variable) from a s
 # SITES: https://github.com/Wallby/file-to-c
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 197824
+# REQUIRES: FUSE2

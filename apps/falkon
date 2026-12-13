@@ -10,3 +10,5 @@ Falkon is a new and very fast Qt web browser. It aims to be a lightweight web br
 # SITES: https://github.com/ivan-hc/falkon-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 285075960

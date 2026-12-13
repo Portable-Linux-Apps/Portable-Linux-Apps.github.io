@@ -6,3 +6,6 @@
 # SITES: https://github.com/digital-grease/fauxx-desktop
 # SOURCES: https://github.com/digital-grease/fauxx-desktop
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13195768
+# REQUIRES: OpenGL Vulkan

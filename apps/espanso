@@ -6,3 +6,6 @@ Cross-platform Text Expander written in Rust
 # SITES: https://github.com/espanso/espanso
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20317376
+# REQUIRES: FUSE2 *SM6 *fribidi *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gpg-error *harfbuzz *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

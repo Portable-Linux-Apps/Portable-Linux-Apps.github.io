@@ -16,3 +16,6 @@ Features
 # SITES: https://github.com/pkgforge-dev/Eyedropper-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31939926
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/saulob/el-chavo-kart-recompiled
+# KIND: AppImage
+# SIZE: 40626496
+# REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A nifty little utility for pinning commands, applications or links to the system
 # SITES: https://github.com/AlexandruIstrate/ExeQt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33658952
+# REQUIRES: FUSE2 *GL1 *drm2 *glib-2.0 Host_Libraries

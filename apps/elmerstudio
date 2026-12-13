@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/altelmer/elmerstudio
+# KIND: AppImage
+# SIZE: 266250744
+# REQUIRES: *EGL1 *GL1 *OpenGL *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

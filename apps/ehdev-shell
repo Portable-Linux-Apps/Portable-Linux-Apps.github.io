@@ -6,3 +6,6 @@ An electron based developing tool for feds.
 # SITES: https://github.com/EHDFE/ehdev-shell
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94829479
+# REQUIRES: FUSE2 *X11-xcb1 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *asound2 *atk-1.0 *cups2 *dbus-glib-12 *gdk-3 *gtk-3 *nspr4 *nss3 *nssutil3 *png12 *smime3 Host_Libraries

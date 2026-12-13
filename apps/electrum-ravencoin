@@ -6,3 +6,6 @@ Electrum Ravencoin Wallet Client Forked from the Electrum Bitcoin base client
 # SITES: https://github.com/Electrum-RVN-SIG/electrum-ravencoin
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60449984
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt53DCore5 *Qt53DRender5 *Qt5Concurrent5 *Qt5EglFSDeviceIntegration5 *Qt5EglFsKmsSupport5 *Qt5Qml5 *Qt5QmlModels5 *Qt5Quick5 *Qt5Quick3DAssetImport5 *Qt5Quick3DRender5 *Qt5Quick3DUtils5 *Qt5Sensors5 *Qt5WebSockets5 *Xcomposite1 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *com_err2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gpg-error *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *pango-1.0 *pangocairo-1.0 *pulse-mainloop-glib *pulse *usb-1.0 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx Host_Libraries

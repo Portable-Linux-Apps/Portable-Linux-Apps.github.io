@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kerrdec97/exfat-ripper
+# KIND: AppImage
+# SIZE: 542004416
+# REQUIRES: OpenGL FUSE2

@@ -8,3 +8,5 @@ FileZilla®, the free FTP solution. The FileZilla Client not only supports FTP, 
 # SITES: https://filezilla-project.org
 # SOURCES: https://github.com/ivan-hc/FileZilla-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86895096

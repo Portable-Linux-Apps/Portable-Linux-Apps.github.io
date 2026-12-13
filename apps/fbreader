@@ -6,3 +6,6 @@ Your Favourite eBook Reader
 # SITES: https://fbreader.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54032888
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *speechd2 Host_Libraries

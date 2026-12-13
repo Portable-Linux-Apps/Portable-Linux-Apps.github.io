@@ -6,3 +6,6 @@ View, annotate and store measurements of the eNose sensor.
 # SITES: https://github.com/Tilagiho/eNoseAnnotator
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 133791784
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

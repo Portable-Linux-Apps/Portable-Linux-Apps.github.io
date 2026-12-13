@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/o-murphy/ebalistyka
+# KIND: AppImage
+# SIZE: 45144568
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

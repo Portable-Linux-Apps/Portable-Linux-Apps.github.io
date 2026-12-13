@@ -6,3 +6,6 @@ This fork of Prism Launcher adds integrated support for Ely.by accounts.
 # SITES: https://github.com/ElyPrismLauncher/ElyPrismLauncher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 107651384
+# REQUIRES: Host_Libraries

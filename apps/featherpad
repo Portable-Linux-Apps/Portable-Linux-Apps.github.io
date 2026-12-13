@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/tsujan/FeatherPad
 # SOURCES: https://github.com/pkgforge-dev/FeatherPad-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27834535
+# REQUIRES: OpenGL

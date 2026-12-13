@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ingvarconsulting/efd_unpacker
+# KIND: AppImage
+# SIZE: 63284416
+# REQUIRES: OpenGL FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/storytold/filmcraft
+# KIND: AppImage
+# SIZE: 141179384
+# REQUIRES: *asound2 Host_Libraries

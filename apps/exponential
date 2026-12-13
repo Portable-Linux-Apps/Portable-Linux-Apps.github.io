@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/niach/exponential
+# KIND: AppImage
+# SIZE: 85584376
+# REQUIRES: OpenGL Vulkan

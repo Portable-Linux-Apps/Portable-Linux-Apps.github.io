@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/enz1m/enzim-coder
+# KIND: AppImage
+# SIZE: 65053888
+# REQUIRES: OpenGL FUSE2

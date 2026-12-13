@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/adrienm7/ergopti
+# KIND: AppImage
+# SIZE: 33966584
+# REQUIRES: *ffi8 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 Host_Libraries

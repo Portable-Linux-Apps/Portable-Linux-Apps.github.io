@@ -6,3 +6,6 @@ A user-friendly FFmpeg GUI.
 # SITES: https://github.com/edneyosf/Edconv
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56895992
+# REQUIRES: Host_Libraries

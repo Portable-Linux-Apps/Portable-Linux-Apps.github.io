@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/derek-rein/exr-converter
+# KIND: AppImage
+# SIZE: 227232248
+# REQUIRES: *GL1 *OpenCL1 *cuda1 Host_Libraries

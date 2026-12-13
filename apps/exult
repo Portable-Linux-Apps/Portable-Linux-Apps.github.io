@@ -24,3 +24,6 @@ specific directory to play; please refer to the Exult documentation for more inf
 # SITES: https://github.com/pkgforge-dev/Exult-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31501200
+# REQUIRES: OpenGL

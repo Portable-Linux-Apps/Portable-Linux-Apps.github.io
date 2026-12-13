@@ -6,3 +6,6 @@ Virtual keyboard-like emoji palette for Linux - AppImage version
 # SITES: https://github.com/OzymandiasTheGreat/emoji-keyboard
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 74892480
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

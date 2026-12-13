@@ -6,3 +6,6 @@ Dusklight brings a classic adventure to PC and mobile platforms with a variety o
 # SITES: https://github.com/twilitrealm/dusklight
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43837944
+# REQUIRES: OpenGL Vulkan

@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.epsxe.com
 # SOURCES: https://github.com/pkgforge-dev/ePSXe-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39246234
+# REQUIRES: OpenGL

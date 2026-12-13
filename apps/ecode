@@ -6,3 +6,6 @@ Lightweight multi-platform code editor designed for modern hardware with  a focu
 # SITES: https://github.com/SpartanJ/ecode
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31140344
+# REQUIRES: *GL1 *dw1 Host_Libraries

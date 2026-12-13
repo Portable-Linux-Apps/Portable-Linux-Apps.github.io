@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alexmedela/file-explorer
+# KIND: AppImage
+# SIZE: 19962360
+# REQUIRES: *harfbuzz Host_Libraries

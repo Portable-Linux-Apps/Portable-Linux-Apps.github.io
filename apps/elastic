@@ -17,3 +17,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Elastic-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32194783
+# REQUIRES: OpenGL

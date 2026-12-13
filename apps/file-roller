@@ -8,3 +8,6 @@
 # SITES: https://gitlab.gnome.org/GNOME/file-roller
 # SOURCES: https://github.com/ivan-hc/GNOME3-appimages
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23325176
+# REQUIRES: *cairo2 *gdk-3 *gtk-3 *pango-1.0 Host_Libraries

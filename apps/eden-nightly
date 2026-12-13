@@ -6,3 +6,6 @@ An experimental open-source emulator for Nintendo Switch (yuzu fork, nightly bui
 # SITES: https://git.eden-emu.dev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 68337119
+# REQUIRES: OpenGL Vulkan
