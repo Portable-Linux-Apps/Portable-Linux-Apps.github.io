@@ -6,3 +6,6 @@ A GTK+ GUI Application written in Python that simplifies compressing PDF files w
 # SITES: https://github.com/hkdb/Densify
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39262712
+# REQUIRES: *wayland-client *wayland-egl1 Host_Libraries

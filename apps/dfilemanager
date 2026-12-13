@@ -6,3 +6,6 @@ Browse files
 # SITES: https://github.com/probonopd/dfilemanager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25923624
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

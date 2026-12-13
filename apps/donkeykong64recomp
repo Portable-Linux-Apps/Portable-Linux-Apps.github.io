@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/donkeykong64recomp-appimage
+# KIND: AppImage
+# SIZE: 46712341
+# REQUIRES: OpenGL Vulkan

@@ -6,3 +6,6 @@ Diablo build for modern operating systems.
 # SITES: https://github.com/diasurgical/devilutionX
 # SOURCES: https://github.com/pkgforge-dev/DevilutionX-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14158328
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

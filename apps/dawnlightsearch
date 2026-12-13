@@ -6,3 +6,6 @@ Dawnlight Search Engine
 # SITES: https://github.com/chg-hou/DawnlightSearch
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32587752
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *gpg-error *harfbuzz Host_Libraries

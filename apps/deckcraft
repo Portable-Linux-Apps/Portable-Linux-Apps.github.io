@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/storytold/deckcraft
+# KIND: AppImage
+# SIZE: 127244792
+# REQUIRES: *asound2 Host_Libraries

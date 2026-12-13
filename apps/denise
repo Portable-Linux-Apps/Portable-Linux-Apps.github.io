@@ -13,3 +13,6 @@ Features:
 # SITES: https://sourceforge.net/projects/deniseemu/
 # SOURCES: https://github.com/pkgforge-dev/denise-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 45449604
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pipeknight/drig-race-driver
+# KIND: AppImage
+# SIZE: 46680568
+# REQUIRES: *asound2 *wayland-client Host_Libraries

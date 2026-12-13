@@ -6,3 +6,6 @@ A RAM search made specifically to search, monitor and edit the Dolphin emulator'
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/d/dolphin-memory-engine/1.avif
 # SITES: https://github.com/aldelaro5/dolphin-memory-engine
+# KIND: AppImage
+# SIZE: 27974136
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

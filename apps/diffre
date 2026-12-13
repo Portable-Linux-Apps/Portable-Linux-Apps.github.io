@@ -6,3 +6,6 @@
 # SITES: https://github.com/printfapp/diffre
 # SOURCES: https://github.com/printfapp/diffre
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 88287736
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

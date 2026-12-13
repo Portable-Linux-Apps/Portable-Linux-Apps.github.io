@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/schellingb/dosbox-pure
 # SOURCES: https://github.com/pkgforge-dev/dosbox-pure-unleashed-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17918882
+# REQUIRES: OpenGL

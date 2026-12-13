@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/julianjc84/draytek-ssl-vpn-client-linux
+# KIND: AppImage
+# SIZE: 38840824
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

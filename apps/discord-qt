@@ -6,3 +6,6 @@ Discord client powered by Node.JS and Qt Widgets.
 # SITES: https://github.com/ruslang02/discord-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73575816
+# REQUIRES: FUSE2 *EGL1 *GL1 *glib-2.0 *gpg-error Host_Libraries

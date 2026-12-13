@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/platypus45/domestique
+# KIND: AppImage
+# SIZE: 264550904
+# REQUIRES: *EGL1 *GL1 *drm2 *gbm1 *wayland-server *xcb-dri3 Host_Libraries

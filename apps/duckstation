@@ -6,3 +6,6 @@ DuckStation - PlayStation 1, aka PSX Emulator.
 # SITES: https://www.duckstation.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 96907552
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *drm2 *gpg-error Host_Libraries

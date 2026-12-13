@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luigifcruz/cyberether
+# KIND: AppImage
+# SIZE: 212105720
+# REQUIRES: *cuda1 *vulkan1 Host_Libraries

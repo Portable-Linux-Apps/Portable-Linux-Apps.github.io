@@ -24,3 +24,6 @@ This is an unofficial community AppImage repackaging, not affiliated with or end
 # SITES: https://discord.com
 # SOURCES: https://github.com/pkgforge-dev/Discord-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 226739336
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/debba/discophile
+# KIND: AppImage
+# SIZE: 19757560
+# REQUIRES: *gpg-error Host_Libraries

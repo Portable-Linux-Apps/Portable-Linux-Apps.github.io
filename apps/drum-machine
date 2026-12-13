@@ -29,3 +29,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Drum-Machine-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 99297459
+# REQUIRES: OpenGL

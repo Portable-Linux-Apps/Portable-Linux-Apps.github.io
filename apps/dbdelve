@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shayanabbas1/dbdelve
+# KIND: AppImage
+# SIZE: 60246520
+# REQUIRES: *odbc2 Host_Libraries

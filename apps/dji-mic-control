@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shadowbitbasher/dji-mic-control
+# KIND: AppImage
+# SIZE: 108915192
+# REQUIRES: *EGL1 *GLX *X11-xcb1 *canberra-gtk3 *canberra *colord2 *com_err2 *cups2 *drm2 *fribidi *gbm1 *gpg-error *gthread-2.0 *harfbuzz *ibus-1.05 *ltdl7 *tdb1 *unity-gtk3-parser *vorbisfile3 *wmf-0.27 *wmflite-0.27 Host_Libraries

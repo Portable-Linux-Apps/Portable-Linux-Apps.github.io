@@ -12,3 +12,6 @@ DOSBox-X emulates a legacy IBM PC and DOS environment, and has many emulation op
 # SITES: https://github.com/pkgforge-dev/DOSBox-X-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 75586650
+# REQUIRES: OpenGL

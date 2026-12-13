@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/asdshuaishuai/deepdesign-studio
+# KIND: AppImage
+# SIZE: 73771512
+# REQUIRES: *EGL1 *GL1 *SvtAv1Enc1 *X11-xcb1 *absl_synchronization20220623 *aom3 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *dav1d6 *drm2 *epoxy *ffi8 *gbm1 *gcrypt20 *gdk-3 *gdk_pixbuf-2.0 *gpg-error *gssapi_krb52 *gstbase-1.0 *gstreamer-1.0 *gtk-3 *harfbuzz-icu *harfbuzz *icudata74 *icui18n74 *icuuc74 *jpeg62 *jxl7 *lcms22 *nghttp214 *orc-0.4 *pango-1.0 *pangocairo-1.0 *psl5 *rav1e *sharpyuv *tasn16 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *webp7 *webpdemux2 *webpmux3 *xml22 Host_Libraries

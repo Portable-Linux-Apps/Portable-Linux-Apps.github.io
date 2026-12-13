@@ -6,3 +6,6 @@ DeepTags is a markdown notes manager with support for nested tags.
 # SITES: https://github.com/SZinedine/DeepTags
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29209792
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

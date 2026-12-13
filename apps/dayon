@@ -6,3 +6,6 @@ Dayon! - A cross-platform remote desktop assistance solution for your family and
 # SITES: https://github.com/RetGal/Dayon
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36616696
+# REQUIRES: Host_Libraries

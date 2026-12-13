@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/atsb/Doom64EX-Plus
 # SOURCES: https://github.com/pkgforge-dev/DOOM64EXUltra-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23658395
+# REQUIRES: OpenGL

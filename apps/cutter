@@ -6,3 +6,6 @@ Cutter is a free and open-source reverse engineering platform powered by rizin. 
 # SITES: https://github.com/rizinorg/cutter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 144423416
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz *ncursesw6 *nsl2 *panelw6 *tirpc3 Host_Libraries

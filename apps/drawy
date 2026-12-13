@@ -6,3 +6,6 @@ Your handy, infinite, brainstorming tool.
 # SITES: https://github.com/Prayag2/drawy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30718456
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

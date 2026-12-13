@@ -6,3 +6,6 @@ Small drag-and-drop file source for the command line.
 # SITES: https://github.com/fernzi/dragdrop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26756288
+# REQUIRES: FUSE2 *EGL1 *GL1 *gpg-error Host_Libraries

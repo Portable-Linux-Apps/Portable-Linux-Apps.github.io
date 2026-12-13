@@ -6,3 +6,6 @@ Darktable is an open source photography workflow  application and raw developer.
 # SITES: https://github.com/darktable-org/darktable
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 178346488
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

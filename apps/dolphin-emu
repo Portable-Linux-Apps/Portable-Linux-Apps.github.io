@@ -6,3 +6,6 @@ Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube
 # SITES: https://dolphin-emu.org/
 # SOURCES: https://github.com/dolphin-emu/dolphin https://github.com/pkgforge-dev/Dolphin-emu-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61580823
+# REQUIRES: OpenGL

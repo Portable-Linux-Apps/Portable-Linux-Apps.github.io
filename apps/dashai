@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dashaisoftware/dashai
+# KIND: AppImage
+# SIZE: 1221577208
+# REQUIRES: *GL1 *ICE6 *SM6 *glib-2.0 *gomp1 *gthread-2.0 *quadmath *tbb12 Host_Libraries

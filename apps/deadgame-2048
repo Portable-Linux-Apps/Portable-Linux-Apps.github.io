@@ -6,3 +6,6 @@ An open-source GUI prototyping tool that is available for ALL platforms.
 # SITES: https://github.com/TKNgu/DeadGame-2048
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1248648
+# REQUIRES: FUSE2 *GL1 *Xrandr2 Host_Libraries

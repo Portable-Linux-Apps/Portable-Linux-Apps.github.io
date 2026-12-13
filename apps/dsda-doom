@@ -6,3 +6,6 @@ This is a successor of prboom+ with extra tooling for demo recording and playbac
 # SITES: https://github.com/kraflab/dsda-doom
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19765752
+# REQUIRES: *GL1 *OpenGL *asound2 *jack *pipewire-0.3 Host_Libraries

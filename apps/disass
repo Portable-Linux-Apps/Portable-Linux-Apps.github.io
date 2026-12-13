@@ -6,3 +6,6 @@ A simple disassembly tool.
 # SITES: https://github.com/Satharus/Disass
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31403976
+# REQUIRES: FUSE2 *EGL1 *GL1 *glib-2.0 *gpg-error Host_Libraries

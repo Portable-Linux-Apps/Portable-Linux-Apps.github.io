@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/openipc/dashboard
+# KIND: AppImage
+# SIZE: 114039288
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *dw1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gssapi_krb52 *gstallocators-1.0 *gstgl-1.0 *gthread-2.0 *gtk-3 *mysqlclient21 *odbc2 *pango-1.0 *pangocairo-1.0 *pq5 *pulse *unwind8 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

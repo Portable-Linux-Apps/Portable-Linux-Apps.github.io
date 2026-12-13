@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wivi514/dead_rising_2_case_west_xenon_recomp
+# KIND: AppImage
+# SIZE: 30493176
+# REQUIRES: *vulkan1 Host_Libraries

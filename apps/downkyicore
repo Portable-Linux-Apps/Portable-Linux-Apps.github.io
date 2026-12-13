@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/crazysmile-phd/downkyicore
+# KIND: AppImage
+# SIZE: 72382968
+# REQUIRES: *lttng-ust *va-drm2 *va2 Host_Libraries

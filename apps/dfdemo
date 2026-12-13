@@ -6,3 +6,6 @@ A thin Tcl/Tk GUI around the df POSIX command.
 # SITES: https://github.com/julien-montmartin/statcl-df-demo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6856424
+# REQUIRES: FUSE2 *Xft2 *Xss1 Host_Libraries
