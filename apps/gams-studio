@@ -6,3 +6,6 @@ GAMS Studio is the official development environment of the General Algebraic Mod
 # SITES: https://github.com/GAMS-dev/studio
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 159947256
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gbm1 *gpg-error *nss3 *nssutil3 *xcb-dri3 Host_Libraries

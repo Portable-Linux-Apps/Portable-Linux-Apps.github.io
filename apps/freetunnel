@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dimmmmmmmer/freetunnel
+# KIND: AppImage
+# SIZE: 176744952
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error Host_Libraries

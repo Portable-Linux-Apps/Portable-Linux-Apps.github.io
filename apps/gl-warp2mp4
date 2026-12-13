@@ -6,3 +6,6 @@ GL_warp2mp4 is an utility to pre-warp a movie similar to TGAWarp
 # SITES: https://github.com/hn-88/GL_warp2mp4
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 50249768
+# REQUIRES: FUSE2 *GL1 *com_err2 *glib-2.0 *gobject-2.0 *gpg-error *p11-kit Host_Libraries

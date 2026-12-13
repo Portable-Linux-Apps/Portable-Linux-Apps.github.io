@@ -6,3 +6,6 @@ GemRB is a portable open-source implementation of Bioware's Infinity Engine.
 # SITES: https://sourceforge.net/p/gemrb
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29211128
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *jack *wayland-client Host_Libraries

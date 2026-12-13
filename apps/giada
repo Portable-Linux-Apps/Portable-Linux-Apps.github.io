@@ -6,3 +6,6 @@ Giada is an open source, minimalistic and hardcore music production tool. Design
 # SITES: https://www.giadamusic.com/
 # SOURCES: https://github.com/monocasual/giada
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21255360
+# REQUIRES: FUSE2 *gpg-error *jack Host_Libraries

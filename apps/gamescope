@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/ValveSoftware/gamescope
 # SOURCES: https://github.com/pkgforge-dev/gamescope-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43584442
+# REQUIRES: Vulkan

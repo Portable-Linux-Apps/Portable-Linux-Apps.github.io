@@ -13,3 +13,5 @@ flashrom is a universal utility designed to identify, read, write, verify, and e
 # SITES: https://flashrom.org/index.html
 # SOURCES: https://github.com/pkgforge-dev/flashrom-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6783137

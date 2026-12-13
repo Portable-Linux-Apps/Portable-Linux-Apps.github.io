@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/drhelius/Geargrafx
 # SOURCES: https://github.com/pkgforge-dev/Geargrafx-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20182264
+# REQUIRES: OpenGL

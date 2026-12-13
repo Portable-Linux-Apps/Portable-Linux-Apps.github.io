@@ -6,3 +6,6 @@ User-friendly Stop-Motion Animation Software
 # SITES: http://www.animashooter.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53167296
+# REQUIRES: FUSE2 *ICE6 *SM6 Host_Libraries

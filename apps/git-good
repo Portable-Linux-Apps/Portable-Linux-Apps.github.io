@@ -6,3 +6,6 @@ Just a simple git client using electron and nodegit, focus on lightweight  and p
 # SITES: https://github.com/weedz/git-good
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 90599866
+# REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *crypto11 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 *ssl11 *xshmfence1 Host_Libraries

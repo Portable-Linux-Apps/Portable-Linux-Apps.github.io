@@ -6,3 +6,6 @@ fre:ac is a free audio converter and CD ripper with support for various popular 
 # SITES: https://www.freac.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21644480
+# REQUIRES: FUSE2 *cairo2 *gdk-3 *glib-2.0 *gobject-2.0 *gtk-3 *ogg *pango-1.0 *pangocairo-1.0 *vorbis Host_Libraries

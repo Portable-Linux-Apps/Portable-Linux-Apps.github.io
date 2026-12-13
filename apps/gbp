@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/redmoon1945/gbp
+# KIND: AppImage
+# SIZE: 28162552
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *gobject-2.0 *gpg-error *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *wayland-client Host_Libraries

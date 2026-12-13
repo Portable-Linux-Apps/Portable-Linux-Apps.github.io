@@ -14,3 +14,6 @@ GIMP (GNU Image Manipulation Program) is a cross-platform image editor.
 # SITES: https://www.gimp.org
 # SOURCES: https://github.com/ivan-hc/GIMP-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 234727928
+# REQUIRES: *GLX *GLdispatch *SPIRV-Tools-opt *SPIRV-Tools *dbusmenu-glib4 *devmapper102 *dovi3 *fftw33 *glslang-default-resource-limits15 *samplerate *shaderc_shared1 *soup-3.0 *systemd-shared-257.4-1 *tcl8.6 *tk8.6 *tss2-sys1 *unibreak6 *v4lconvert *vulkan1 *yuv Host_Libraries

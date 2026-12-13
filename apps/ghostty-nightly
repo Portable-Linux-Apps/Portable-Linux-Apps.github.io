@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/ghostty-org/ghostty
 # SOURCES: https://github.com/pkgforge-dev/ghostty-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49522174
+# REQUIRES: OpenGL

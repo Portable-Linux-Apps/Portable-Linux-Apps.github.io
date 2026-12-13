@@ -6,3 +6,6 @@ Advanced V2Ray/Xray GUI Client for Linux.
 # SITES: https://github.com/almezali/g-v2ray
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18801856
+# REQUIRES: FUSE2 Host_Libraries

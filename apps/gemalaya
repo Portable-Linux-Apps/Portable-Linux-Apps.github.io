@@ -6,3 +6,6 @@ A keyboard-driven Gemini browser written in QML.
 # SITES: https://gemalaya.gitlab.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 141944000
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt63DAnimation6 *Qt63DCore6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6Pdf6 *Qt6PdfQuick6 *Qt6Positioning6 *Qt6Quick3DUtils6 *Qt6QuickControls2FluentWinUI3StyleImpl6 *Qt6StateMachine6 *Qt6StateMachineQml6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardSettings6 *Qt6WaylandCompositorIviapplication6 *Qt6WaylandCompositorPresentationTime6 *Qt6WaylandCompositorWLShell6 *Qt6WaylandCompositorXdgShell6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *X11-xcb1 *Xrandr2 *asound2 *atk-1.0 *atomic1 *cairo-gobject2 *cairo2 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstgl-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gthread-2.0 *gtk-3 *mimerapi *mysqlclient21 *odbc2 *pango-1.0 *pangocairo-1.0 *popt *pq5 *pulse *tcl8.5 *tk8.5 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx *xcb-sync1 Host_Libraries

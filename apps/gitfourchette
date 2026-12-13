@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/g/gitfourchette/1.avif
 # SITES: https://github.com/jorio/gitfourchette https://gitfourchette.org
+# KIND: AppImage
+# SIZE: 56441336
+# REQUIRES: *EGL1 *GL1 *Qt63DCore6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6EglFsKmsSupport6 *Qt6ShaderTools6 *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gthread-2.0 *gtk-3 *harfbuzz *ncursesw5 *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

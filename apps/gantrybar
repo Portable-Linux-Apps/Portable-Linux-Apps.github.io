@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/parametryczny/gantrybar
+# KIND: AppImage
+# SIZE: 164334072
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client Host_Libraries

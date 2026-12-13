@@ -6,3 +6,6 @@ A cross-platform open-source modular general editor written in Zig.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://fizzyed.it/
+# KIND: AppImage
+# SIZE: 24167616
+# REQUIRES: OpenGL FUSE2

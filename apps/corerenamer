@@ -6,3 +6,6 @@ A batch file renamer for CuboCore Application Suite.
 # SITES: https://gitlab.com/cubocore
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28065768
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *gpg-error *harfbuzz Host_Libraries

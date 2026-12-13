@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/starkka15/gamevault
+# KIND: AppImage
+# SIZE: 13288640
+# REQUIRES: FUSE2 *asound2 *ffi8 *gomp1 *pulse-simple *pulse Host_Libraries

@@ -6,3 +6,6 @@ Cross-platform Thermal Camera Viewer
 # SITES: https://github.com/groupgets/GetThermal
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39951752
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *usb-1.0 Host_Libraries

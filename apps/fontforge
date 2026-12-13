@@ -6,3 +6,6 @@ Free (libre) font editor for Windows, Mac OS X and GNU+Linux.
 # SITES: https://github.com/fontforge/fontforge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 59283960
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

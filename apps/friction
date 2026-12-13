@@ -6,3 +6,6 @@ Friction Graphics, a flexible, user expandable 2D animation software for Linux a
 # SITES: https://github.com/friction2d/friction
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31035712
+# REQUIRES: *GL1 *ICE6 *SM6 *X11-xcb1 *glib-2.0 *pulse-mainloop-glib *pulse Host_Libraries

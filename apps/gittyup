@@ -6,3 +6,6 @@ Gittyup is a graphical Git client designed to help you understand and manage you
 # SITES: https://github.com/Murmele/Gittyup
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48832824
+# REQUIRES: OpenGL

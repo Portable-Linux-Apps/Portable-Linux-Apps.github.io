@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/drhelius/Gearcoleco
 # SOURCES: https://github.com/pkgforge-dev/Gearcoleco-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20583235
+# REQUIRES: OpenGL

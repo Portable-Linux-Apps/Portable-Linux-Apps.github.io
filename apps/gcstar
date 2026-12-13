@@ -11,3 +11,6 @@ it to. You may also search and filter your collections by many criteria.
 # SITES: https://github.com/pkgforge-dev/GCstar-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 58645226
+# REQUIRES: OpenGL

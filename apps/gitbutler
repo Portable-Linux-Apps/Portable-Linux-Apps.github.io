@@ -6,3 +6,6 @@ The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelt
 # SITES: https://gitbutler.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 129523442
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ Prism Launcher fork with support for alternative auth servers.
 # SITES: https://github.com/unmojang/FjordLauncher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 100544824
+# REQUIRES: Host_Libraries

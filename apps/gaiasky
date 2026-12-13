@@ -8,3 +8,6 @@ Gaia Sky is a real-time, 3D, astronomy visualisation software for desktop  and V
 # SITES: https://gaiasky.space
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 186688704
+# REQUIRES: FUSE2 Host_Libraries

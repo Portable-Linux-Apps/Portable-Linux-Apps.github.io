@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fnosp/flynarwhal
+# KIND: AppImage
+# SIZE: 139262456
+# REQUIRES: *EGL1 *GL1 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *epoxy *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

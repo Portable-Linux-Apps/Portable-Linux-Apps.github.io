@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cyrilpeng/flowscroll
+# KIND: AppImage
+# SIZE: 61822144
+# REQUIRES: FUSE2 Host_Libraries

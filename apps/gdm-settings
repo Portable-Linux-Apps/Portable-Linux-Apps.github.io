@@ -6,3 +6,6 @@ A settings app for GNOME's Login Manager, GDM.
 # SITES: https://github.com/gdm-settings/gdm-settings
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 68752576
+# REQUIRES: FUSE2

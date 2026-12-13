@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alihaydarsucu/focuspath
+# KIND: AppImage
+# SIZE: 28572152
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/sm64pc/sm64ex
 # SOURCES: https://github.com/pkgforge-dev/Ghostship-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34657791
+# REQUIRES: OpenGL Vulkan

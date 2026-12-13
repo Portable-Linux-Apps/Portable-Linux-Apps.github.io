@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fulgur-app/fulgur
+# KIND: AppImage
+# SIZE: 31906296
+# REQUIRES: *gpg-error Host_Libraries

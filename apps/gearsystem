@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/drhelius/Gearsystem
 # SOURCES: https://github.com/pkgforge-dev/Gearsystem-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19255649
+# REQUIRES: OpenGL

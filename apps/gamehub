@@ -6,3 +6,6 @@ GameHub is a unified library for all your games. It allows you to store your gam
 # SITES: https://tkashkin.tk
 # SOURCES: https://github.com/tkashkin/GameHub
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52084104
+# REQUIRES: FUSE2 *gdk-3 Host_Libraries
