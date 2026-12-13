@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/steamdeckconsoleapps/netflix-tv-linux
+# KIND: AppImage
+# SIZE: 147085816
+# REQUIRES: *GL1 *GLESv22 *X11-xcb1 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 *xcb-xfixes Host_Libraries

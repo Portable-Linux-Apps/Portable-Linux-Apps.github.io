@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zexyen/scarborough
+# KIND: AppImage
+# SIZE: 131582456
+# REQUIRES: *game *vulkan1 Host_Libraries

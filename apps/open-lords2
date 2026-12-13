@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/brettins/open-lords2
+# KIND: AppImage
+# SIZE: 5425656
+# REQUIRES: *asound2 Host_Libraries

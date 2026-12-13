@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/seapodeerman/hitsounds-rs
+# KIND: AppImage
+# SIZE: 54184440
+# REQUIRES: *asound2 Host_Libraries

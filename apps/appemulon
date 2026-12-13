@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/switchcompagnie/appemulon
+# KIND: AppImage
+# SIZE: 24525304
+# REQUIRES: *asound2 Host_Libraries

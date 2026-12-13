@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nikh93/jamfoundry
+# KIND: AppImage
+# SIZE: 181045752
+# REQUIRES: *GL1 *Xcursor1 *Xrandr2 *asound2 Host_Libraries
