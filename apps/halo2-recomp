@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dalves408/halo2-recomp
+# KIND: AppImage
+# SIZE: 14510584
+# REQUIRES: *Xcursor1 *Xfixes3 *Xi6 *Xrandr2 *asound2 *drm2 *gbm1 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tablex-org/tablex
+# KIND: AppImage
+# SIZE: 40335864
+# REQUIRES: OpenGL Vulkan
