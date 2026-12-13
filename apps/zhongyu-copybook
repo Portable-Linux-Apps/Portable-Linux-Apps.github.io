@@ -1,0 +1,6 @@
+# zhongyu-copybook
+===
+ Zhong Yu Copybook Generator: A copybook creation tool that switches between Chinese and English copybooks with one click. English has a built-in Hengshui font, and Chinese supports rice grid/field grid/huigong grid/composition paper, tracing, and copying modes. Titles, fields, and page numbers can be customized, and direct printing and exporting to PDF are supported. ..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/pollybird/zhongyu_copybook

@@ -1,0 +1,6 @@
+# vutronmusic
+===
+ A good-looking third-party NetEase cloud player; it can support other online music services through self-written plug-ins; it supports streaming music, such as navidrome, jellyfin, and emby; it supports local music playback, offline playlists, word-for-word lyrics, desktop lyrics, Touch Bar lyrics, Mac status bar lyrics display, Linux-gnome and Linux-kde desktop status bar lyrics display; it supports downshifting, custom themes, etc. Supports Windows, macOS, Linux :electron:..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/stark81/vutronmusic

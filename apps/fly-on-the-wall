@@ -1,0 +1,6 @@
+# fly-on-the-wall
+===
+ Private, on-device meeting notes: records mic + system audio (no bot in the call), transcribes and diarizes locally, cites every AI-written line. Tauri + Rust + React..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/swarnavspujari/fly-on-the-wall
