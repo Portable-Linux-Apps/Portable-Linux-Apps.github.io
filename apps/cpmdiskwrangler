@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/drdpj/cpmdiskwrangler
+# KIND: AppImage
+# SIZE: 27265528
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

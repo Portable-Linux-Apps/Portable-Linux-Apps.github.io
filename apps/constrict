@@ -25,3 +25,5 @@ compression speeds are only as fast as your hardware allows.
 # SITES: https://github.com/pkgforge-dev/constrict-appimage
 # SOURCES: https://github.com/pkgforge-dev/constrict-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94248382

@@ -6,3 +6,6 @@ Allows syncing of Code Expert projects to a local file system.
 # SITES: https://github.com/CodeExpertETH/CodeExpertSync
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 75195584
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

@@ -16,3 +16,6 @@ CRITERIA-1D is an agro-hydrological model that simulates one-dimensional water f
 # SITES: https://github.com/ARPA-SIMC/CRITERIA1D
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27956416
+# REQUIRES: FUSE2

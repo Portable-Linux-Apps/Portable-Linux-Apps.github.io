@@ -6,3 +6,6 @@ Qt-based, lightweight and cross-platform code editor specially designed for comp
 # SITES: https://github.com/cpeditor/cpeditor/releases
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 62736888
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

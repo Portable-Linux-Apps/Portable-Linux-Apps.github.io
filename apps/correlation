@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/isurwars/correlation
+# KIND: AppImage
+# SIZE: 45279736
+# REQUIRES: *com_err2 Host_Libraries

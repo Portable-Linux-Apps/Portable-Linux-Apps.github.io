@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yeicor/colmap-openmvs-app
+# KIND: AppImage
+# SIZE: 87734776
+# REQUIRES: *epoxy Host_Libraries

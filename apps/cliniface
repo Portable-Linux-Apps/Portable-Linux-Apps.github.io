@@ -6,3 +6,6 @@
 # SITES: https://cliniface.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 133910568
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gpg-error *p11-kit *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

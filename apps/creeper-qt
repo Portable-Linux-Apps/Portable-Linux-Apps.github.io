@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/creeper5820/creeper-qt
+# KIND: AppImage
+# SIZE: 54264120
+# REQUIRES: *EGL1 *GLX *GLdispatch *com_err2 *gio-2.0 *glib-2.0 *gobject-2.0 *harfbuzz *p11-kit Host_Libraries

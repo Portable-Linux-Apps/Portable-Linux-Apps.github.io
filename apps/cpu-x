@@ -6,3 +6,6 @@ CPU-X is a Free software that gathers information on CPU, motherboard and more.
 # SITES: https://github.com/TheTumultuousUnicornOfDarkness/CPU-X
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27891168
+# REQUIRES: OpenGL Vulkan

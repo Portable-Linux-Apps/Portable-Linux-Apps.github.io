@@ -6,3 +6,6 @@ An application that generates color palettes similar to ColorBrewer but algorith
 # SITES: https://github.com/YaShock/color-generator
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6086696
+# REQUIRES: FUSE2 *SM6 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

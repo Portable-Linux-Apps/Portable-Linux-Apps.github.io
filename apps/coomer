@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yuzujr/coomer
+# KIND: AppImage
+# SIZE: 2873848
+# REQUIRES: *EGL1 *GL1 *gpg-error *wayland-client Host_Libraries

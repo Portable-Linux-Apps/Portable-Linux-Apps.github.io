@@ -8,3 +8,6 @@ Daemon for "coolercontrol", to monitor your cooling devices.
 # SITES: https://gitlab.com/coolercontrol
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48805056
+# REQUIRES: FUSE2

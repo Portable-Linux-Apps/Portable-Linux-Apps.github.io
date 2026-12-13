@@ -6,3 +6,6 @@ Air Traffic Surveillance DataBase
 # SITES: https://github.com/hpuhr/COMPASS
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 245701112
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *osgAnimation162 *osgPresentation162 *osgUI162 *osgVolume162 *osgWidget162 *wayland-client *zip5 Host_Libraries

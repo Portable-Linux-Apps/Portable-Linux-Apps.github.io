@@ -6,3 +6,6 @@ Create native iOS, Android, Windows Phone and Desktop applications in Java. Writ
 # SITES: https://github.com/crossmob/CrossMobile
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54849576
+# REQUIRES: FUSE2 Host_Libraries

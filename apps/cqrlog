@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ok2cqr/cqrlog
+# KIND: AppImage
+# SIZE: 64424440
+# REQUIRES: *GL1 *com_err2 *gpg-error *harfbuzz Host_Libraries

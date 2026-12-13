@@ -6,3 +6,6 @@
 # SITES: https://github.com/JasonWei512/code-radio-cli
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 14613040 14637859
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jabrailkhalil/clickntranslate
+# KIND: AppImage
+# SIZE: 342627520
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5Bodymovin5 *Qt5Gamepad5 *Qt5Pdf5 *Qt5WebEngine5 *Qt5WebEngineCore5 *drm2 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstpbutils-1.0 *gstvideo-1.0 *pulse-mainloop-glib *pulse *speechd2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -6,3 +6,6 @@ Use the command line the old way
 # SITES: https://github.com/Swordfish90/cool-retro-term
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 76294648
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

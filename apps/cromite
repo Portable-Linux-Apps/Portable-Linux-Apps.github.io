@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/uazo/cromite
 # SOURCES: https://github.com/pkgforge-dev/Cromite-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 196393684
+# REQUIRES: OpenGL Vulkan

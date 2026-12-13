@@ -6,3 +6,6 @@ Graphical interface to decrypt videos taken by Cryptocam.
 # SITES: https://gitlab.com/cryptocam/cryptocam-companion
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 130274496
+# REQUIRES: OpenGL FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gutzerk/code_chroma
+# KIND: AppImage
+# SIZE: 79653368
+# REQUIRES: *lttng-ust Host_Libraries

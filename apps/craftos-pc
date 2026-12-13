@@ -6,3 +6,6 @@ Advanced ComputerCraft emulator written in C++ (AppImage binary).
 # SITES: https://www.craftos-pc.cc/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12547264
+# REQUIRES: FUSE2 *craftos2-luajit/src/libluajit-craftos *Xcursor1 *Xi6 *Xinerama1 *Xrandr2 *Xss1 *Xxf86vm1 *pulse-simple *pulse Host_Libraries

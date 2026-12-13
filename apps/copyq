@@ -6,3 +6,6 @@ Unofficial, an advanced clipboard manager with powerful editing and scripting fe
 # SITES: https://github.com/hluk/copyq
 # SOURCES: https://github.com/pkgforge-dev/CopyQ-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46053880
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ Custom Runtime Image Creator
 # SITES: https://github.com/trixon/cric
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60758520
+# REQUIRES: Host_Libraries

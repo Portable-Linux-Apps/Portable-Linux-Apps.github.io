@@ -6,3 +6,6 @@ Download and Convert Online Videos
 # SITES: https://clipgrab.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 95805128
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

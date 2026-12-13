@@ -6,3 +6,6 @@ The aim of this project is to create an Advance Wars Clone with a lot of additio
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/c/commander-wars/1.avif
 # SITES: https://github.com/Robosturm/Commander_Wars/releases
+# KIND: AppImage
+# SIZE: 189159928
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

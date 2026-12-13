@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shitz/clutch
+# KIND: AppImage
+# SIZE: 25369080
+# REQUIRES: *fribidi *gpg-error *harfbuzz Host_Libraries

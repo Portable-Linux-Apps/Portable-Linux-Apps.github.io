@@ -6,3 +6,6 @@ An innovative, convenient and secure crypto app.
 # SITES: https://github.com/CREDITSCOM/cscrypto
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23764968
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

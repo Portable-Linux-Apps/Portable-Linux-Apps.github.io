@@ -20,3 +20,6 @@ then copy those into a reachable directory and give it a try.
 # SITES: https://github.com/pkgforge-dev/Commander-Genius-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27856391
+# REQUIRES: OpenGL
