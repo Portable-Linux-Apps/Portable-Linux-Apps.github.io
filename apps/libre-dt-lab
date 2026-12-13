@@ -138,5 +138,5 @@ This allows **safe coexistence** with darktable on the same image library:
 ### Separate configuration directory
 Configuration and cache are stored in `~/.config/libre-dt-lab/` and `~/.cache/libre-dt-lab/`, completely separate from darktable.
 ===
-# SCREENSHOTS: English_Screenshot::https://raw.githubusercontent.com/Christian-Bouhon/libre-dt-lab/refs/heads/main/data/pixmaps/screenshot_en.png French_Screenshot::https://raw.githubusercontent.com/Christian-Bouhon/libre-dt-lab/refs/heads/main/data/pixmaps/screenshot_fr.png
+# SCREENSHOTS: English_Screenshot::https://pla-shots.mrcreamy112233.workers.dev/l/libre-dt-lab/6e7fec4627d2d7c2.avif French_Screenshot::https://pla-shots.mrcreamy112233.workers.dev/l/libre-dt-lab/e901ddcc0e8cf950.avif
 # SITES: https://github.com/christian-bouhon/libre-dt-lab
