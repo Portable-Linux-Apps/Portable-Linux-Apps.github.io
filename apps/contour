@@ -6,3 +6,6 @@ Modern C++ Terminal Emulator
 # SITES: https://github.com/contour-terminal/contour
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 330679488
+# REQUIRES: FUSE2 Host_Libraries

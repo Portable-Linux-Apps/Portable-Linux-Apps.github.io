@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/csoundqt/csoundqt
+# KIND: AppImage
+# SIZE: 147261944
+# REQUIRES: *EGL1 *GL1 *Qt6WlShellIntegration6 *X11-xcb1 *asound2 *com_err2 *gpg-error *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

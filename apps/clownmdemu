@@ -6,3 +6,6 @@ Reference standalone frontend for clownmdemu.
 # SITES: https://github.com/Clownacy/clownmdemu-frontend
 # SOURCES: https://github.com/pkgforge-dev/ClownMDEmu-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6474232
+# REQUIRES: Host_Libraries

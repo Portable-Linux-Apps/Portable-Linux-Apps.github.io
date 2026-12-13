@@ -6,3 +6,6 @@ The wildest racing game since man invented the wheel!
 # SITES: https://github.com/jorio/CroMagRally
 # SOURCES: https://github.com/pkgforge-dev/CroMagRally-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 132543680
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

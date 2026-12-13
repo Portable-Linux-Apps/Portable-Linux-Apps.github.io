@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/aytzey/codetopromptgenerator
+# KIND: AppImage
+# SIZE: 255739072
+# REQUIRES: FUSE2 *c.musl-x86_641 Host_Libraries

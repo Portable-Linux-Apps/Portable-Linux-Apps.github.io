@@ -20,3 +20,6 @@ Conky is a free, light-weight system monitor for X, that displays  any kind of i
 # SITES: https://github.com/brndnmtthws/conky
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36653560
+# REQUIRES: *ICE6 *SM6 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

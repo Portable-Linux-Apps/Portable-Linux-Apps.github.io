@@ -6,3 +6,6 @@ Common Tools for Program Development.
 # SITES: https://ctool.dev/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 88093888
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

@@ -13,3 +13,6 @@ SHA-256, SHA-512, SHA-1, Blake3, CRC32 and Adler32 hashes.
 # SITES: https://github.com/pkgforge-dev/Collision-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26091752
+# REQUIRES: OpenGL

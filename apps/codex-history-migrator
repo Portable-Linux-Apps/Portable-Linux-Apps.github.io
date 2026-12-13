@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/qiufengawa/codex-history-migrator
+# KIND: AppImage
+# SIZE: 6599872
+# REQUIRES: FUSE2 Host_Libraries

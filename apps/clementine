@@ -44,3 +44,6 @@ Clementine is a multiplatform music player. It is inspired by Amarok 1.4, focusi
 # SITES: https://github.com/pkgforge-dev/Clementine-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 97170881
+# REQUIRES: OpenGL

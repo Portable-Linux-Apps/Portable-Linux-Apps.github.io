@@ -6,3 +6,6 @@ Access to files located in various cloud services
 # SITES: https://github.com/lemourin/libcloudstorage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 164937448
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *Xinerama1 *Xrandr2 *Xss1 *asound2 *avahi-client3 *avahi-common3 *drm2 *gdk-3 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *pulse *xcb-composite *xcb-glx *xcb-randr *xcb-xfixes *xcb-xv Host_Libraries

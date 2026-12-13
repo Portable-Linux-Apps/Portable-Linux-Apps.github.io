@@ -7,3 +7,6 @@ Cross-platform desktop integrated application with consistent UI,Learning tool  
 ===
 # SCREENSHOTS: Dashboard::https://pla-shots.mrcreamy112233.workers.dev/c/container-desktop/abe9dd7abafe3d08.avif Container_Actions::https://pla-shots.mrcreamy112233.workers.dev/c/container-desktop/ba4758d175726d87.avif https://pla-shots.mrcreamy112233.workers.dev/c/container-desktop/346e810e798cff6d.avif https://pla-shots.mrcreamy112233.workers.dev/c/container-desktop/c6a14c77355ce139.avif Connection_Manager::https://pla-shots.mrcreamy112233.workers.dev/c/container-desktop/d0b611dc06c90975.avif
 # SITES: https://github.com/iongion/container-desktop
+# KIND: AppImage
+# SIZE: 86546936
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

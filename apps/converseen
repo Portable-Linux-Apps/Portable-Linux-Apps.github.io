@@ -6,3 +6,6 @@ Converseen is a batch image converter and resizer
 # SITES: https://github.com/Faster3ck/Converseen
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 83723590
+# REQUIRES: OpenGL

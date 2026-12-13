@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hoangqnguyen/cross-explore
+# KIND: AppImage
+# SIZE: 22833656
+# REQUIRES: *gpg-error Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dvdstelt/composa
+# KIND: AppImage
+# SIZE: 85731832
+# REQUIRES: *lttng-ust Host_Libraries

@@ -10,3 +10,6 @@ CRITERIA 1D is a one-dimensional agro-hydrological model. It includes soil  wate
 # SITES: https://github.com/ARPA-SIMC/CRITERIA1D
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86308032
+# REQUIRES: FUSE2 *GL1 *com_err2 Host_Libraries

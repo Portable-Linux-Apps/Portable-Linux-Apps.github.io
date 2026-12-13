@@ -6,3 +6,6 @@ Creality Print is a slicer dedicated to FDM printers.
 # SITES: https://www.creality.com/pages/download
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 194951672
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *SM6 *Xft2 *atk-1.0 *atomic1 *cairo-gobject2 *cairo2 *deflate *fribidi *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gstbase-1.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *harfbuzz *javascriptcoregtk-4.1 *nspr4 *nss3 *soup-3.0 *thai *tiff6 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *webkit2gtk-4.1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ukmsz/comp-releases
+# KIND: AppImage
+# SIZE: 2099821048
+# REQUIRES: *EGL1 *GLX *OpenGL *cuda1 Host_Libraries

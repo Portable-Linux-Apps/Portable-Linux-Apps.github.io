@@ -8,3 +8,6 @@ Visual Studio Code (vscode): Editor for building and debugging modern  web and c
 # SITES: https://code.visualstudio.com/
 # SOURCES: 
 # BUTTONS: 
+# KIND: Portable Bundle
+# SIZE: 362813239 997091376
+# REQUIRES: *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 *xkbfile1 Host_Libraries

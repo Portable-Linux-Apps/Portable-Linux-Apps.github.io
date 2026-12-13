@@ -6,3 +6,6 @@ Fun Bash hybrid function/script to generate a random colorful "Static"/"Matrix" 
 # SITES: https://github.com/Lateralus138/colorstatic-bash
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 373952
+# REQUIRES: FUSE2

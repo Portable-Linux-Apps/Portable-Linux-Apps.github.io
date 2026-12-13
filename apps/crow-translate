@@ -6,3 +6,6 @@ A simple and lightweight translator that allows you to translate and speak text 
 # SITES: https://invent.kde.org/office/crow-translate
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 156670456
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *xcb-dri3 Host_Libraries

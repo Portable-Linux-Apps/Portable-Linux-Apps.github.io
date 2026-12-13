@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yell0wsuit/ctrdx-editor
+# KIND: AppImage
+# SIZE: 47413752
+# REQUIRES: *lttng-ust Host_Libraries

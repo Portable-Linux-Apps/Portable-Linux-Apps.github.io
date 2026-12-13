@@ -6,3 +6,6 @@ A multi-platform app for writing metadata to digital comics.
 # SITES: https://github.com/comictagger/comictagger
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 114600440
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
