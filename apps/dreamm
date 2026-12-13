@@ -13,3 +13,6 @@ Features:
 # SITES: https://dreamm.aarongiles.com/
 # SOURCES: https://github.com/pkgforge-dev/dreamm-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46197539
+# REQUIRES: OpenGL

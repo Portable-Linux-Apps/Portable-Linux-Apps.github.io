@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bandpassrecords/daw-project-manager
+# KIND: AppImage
+# SIZE: 18565624
+# REQUIRES: *atk-1.0 *ayatana-appindicator31 *ayatana-ido3-0.4 *ayatana-indicator37 *cairo-gobject2 *cairo2 *dbusmenu-glib4 *epoxy *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *secret-1 Host_Libraries

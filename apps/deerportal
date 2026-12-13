@@ -6,3 +6,6 @@ Full of the diamonds  :gem: board game driven by a :deer: Deer :deer: god and cl
 # SITES: https://github.com/deerportal/deerportal
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12855800
+# REQUIRES: *FLAC12 *Xcursor1 *Xi6 *Xrandr2 *ogg *vorbis *vorbisenc2 *vorbisfile3 Host_Libraries

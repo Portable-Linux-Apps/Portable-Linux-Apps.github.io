@@ -13,3 +13,6 @@ Features:
 # SITES: https://gitlab.com/eang/diffpdf
 # SOURCES: https://github.com/pkgforge-dev/diffpdf-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36610106
+# REQUIRES: OpenGL

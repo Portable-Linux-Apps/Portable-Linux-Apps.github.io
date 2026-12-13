@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Link4Electronics/dethrace
 # SOURCES: https://github.com/pkgforge-dev/dethrace-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25148758
+# REQUIRES: OpenGL

@@ -13,3 +13,5 @@ graphical apps (X11/Wayland), and audio.
 # SCREENSHOTS: Showcase::https://pla-shots.mrcreamy112233.workers.dev/d/distrobox/d5d9cf524da83803.avif
 # SITES: https://github.com/89luca89/distrobox https://distrobox.it
 # SOURCES: https://github.com/pkgforge-dev/distrobox-AppImage
+# KIND: AppImage
+# SIZE: 27069056

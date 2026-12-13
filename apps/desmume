@@ -6,3 +6,6 @@ DeSmuME is a Nintendo DS emulator.
 # SITES: https://github.com/pkgforge-dev/DeSmuME-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23072115
+# REQUIRES: OpenGL

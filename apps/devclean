@@ -6,3 +6,6 @@ A CLI and Desktop GUI app to clean dev dependencies (node_modules, cache) and mo
 # SITES: https://github.com/HuakunShen/devclean
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 126563520
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

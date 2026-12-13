@@ -6,3 +6,6 @@ A static recompilation/native port of the game Dinosaur Planet.
 # SITES: https://github.com/DinosaurPlanetRecomp/dino-recomp
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19134968
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A simple Dhammapada verse viewer for the Linux desktop.
 # SITES: https://github.com/miroku-devel/dhammapada
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12196344
+# REQUIRES: *fribidi *wayland-client Host_Libraries

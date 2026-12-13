@@ -6,3 +6,6 @@ A portable and modern pixelart editor, written from scratch.
 # SITES: https://github.com/LibreSprite/Dotto
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32109760
+# REQUIRES: OpenGL FUSE2

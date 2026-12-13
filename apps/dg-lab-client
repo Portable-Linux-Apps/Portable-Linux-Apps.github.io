@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/crimsonseraph/dg-lab-client
+# KIND: AppImage
+# SIZE: 41609720
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gthread-2.0 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

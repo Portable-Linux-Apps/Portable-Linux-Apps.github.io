@@ -12,3 +12,6 @@ Offline-first brainstorming and whiteboard app.
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/d/drawx/9e655ee46ac78269.avif https://pla-shots.mrcreamy112233.workers.dev/d/drawx/c9ac4f25dca95235.avif
 # SITES: https://github.com/pratyay360/drawx
+# KIND: AppImage
+# SIZE: 89725432
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

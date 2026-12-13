@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jvankatwijk/drm-receiver
+# KIND: AppImage
+# SIZE: 37239288
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gpg-error *jack Host_Libraries

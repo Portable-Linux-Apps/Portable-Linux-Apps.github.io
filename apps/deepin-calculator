@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/deepin-calculator-appimage
+# KIND: AppImage
+# SIZE: 34997905
+# REQUIRES: OpenGL

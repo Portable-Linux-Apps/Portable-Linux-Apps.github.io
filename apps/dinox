@@ -4,3 +4,6 @@ DinoX - Modern XMPP Chat Client with Video Calls, Voice Messages & OMEMO Encrypt
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/d/dinox/1.avif https://pla-shots.mrcreamy112233.workers.dev/d/dinox/2.avif https://pla-shots.mrcreamy112233.workers.dev/d/dinox/3.avif
 # SITES: https://git.dinox.im/dinoxim/dinox https://dinox.im
+# KIND: AppImage
+# SIZE: 196246008
+# REQUIRES: *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *com_err2 *drm2 *fribidi *harfbuzz *wayland-client *wayland-egl1 Host_Libraries

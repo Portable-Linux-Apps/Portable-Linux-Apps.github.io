@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/filippostanghellini/docfinder
+# KIND: AppImage
+# SIZE: 603052536
+# REQUIRES: *EGL1 *GL1 *drm2 *gbm1 *wayland-cursor Host_Libraries

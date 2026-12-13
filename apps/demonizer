@@ -6,3 +6,6 @@ Demonic corruption fantasy shmup
 # SITES: https://github.com/IoriBranford/demonizer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14474232
+# REQUIRES: OpenGL FUSE2

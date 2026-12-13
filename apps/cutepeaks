@@ -6,3 +6,6 @@ A simple sanger trace file viewer
 # SITES: https://github.com/labsquare/CutePeaks
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 24380608
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *harfbuzz Host_Libraries

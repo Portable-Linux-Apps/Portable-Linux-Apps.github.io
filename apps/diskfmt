@@ -6,3 +6,6 @@ A disk formatting utility for linux that is similar to the windows format utilit
 # SITES: https://github.com/MoAlyousef/diskfmt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6583488
+# REQUIRES: FUSE2 *fribidi *harfbuzz Host_Libraries

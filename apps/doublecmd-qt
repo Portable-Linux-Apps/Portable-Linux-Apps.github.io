@@ -8,3 +8,6 @@ Double Commander is a free cross platform open source file manager with two pane
 # SITES: https://doublecmd.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17237960
+# REQUIRES: *Qt5Core5 *Qt5Gui5 *Qt5PrintSupport5 *Qt5Widgets5 *Qt5X11Extras5 *glib-2.0 *gobject-2.0 Host_Libraries

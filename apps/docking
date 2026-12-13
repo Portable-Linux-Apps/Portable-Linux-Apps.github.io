@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/edumucelli/docking
+# KIND: AppImage
+# SIZE: 119833792
+# REQUIRES: FUSE2 Host_Libraries

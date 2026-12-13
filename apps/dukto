@@ -6,3 +6,6 @@ Easy and multi-platform file transfer tool
 # SITES: https://github.com/cpuuntery/dukto
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13234216
+# REQUIRES: FUSE2 *ICE6 *QtDBus4 *SM6 *Xi6 *Xt6 *glib-2.0 *gobject-2.0 *jpeg8 *mng2 *tiff5 Host_Libraries

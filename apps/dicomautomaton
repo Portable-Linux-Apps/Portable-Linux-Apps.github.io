@@ -6,3 +6,6 @@ Tools for working with medical physics data
 # SITES: https://github.com/hdclark/DICOMautomaton
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42443968
+# REQUIRES: FUSE2 *GL1 *GLX *ICE6 *OpenGL *SM6 *asound2 *com_err2 *gpg-error *p11-kit Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luginf/di-111-synth
+# KIND: AppImage
+# SIZE: 8366584
+# REQUIRES: *asound2 Host_Libraries

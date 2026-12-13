@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/murat65536/dcat
+# KIND: AppImage
+# SIZE: 45091320
+# REQUIRES: *com_err2 *fribidi *harfbuzz Host_Libraries

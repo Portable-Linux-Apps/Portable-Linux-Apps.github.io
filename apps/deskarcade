@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bokhodirurinboev/deskarcade
+# KIND: AppImage
+# SIZE: 41875960
+# REQUIRES: *lttng-ust Host_Libraries

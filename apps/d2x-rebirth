@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/dxx-rebirth/dxx-rebirth
 # SOURCES: https://github.com/pkgforge-dev/d2x-rebirth-AppImage https://github.com/pkgforge-dev/D2X-Rebirth-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42693654
+# REQUIRES: OpenGL

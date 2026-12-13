@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arondaron/dataset-generator
+# KIND: AppImage
+# SIZE: 143172800
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

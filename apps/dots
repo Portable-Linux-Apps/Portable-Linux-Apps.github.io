@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nor0x/dots
+# KIND: AppImage
+# SIZE: 65219064
+# REQUIRES: *lttng-ust Host_Libraries

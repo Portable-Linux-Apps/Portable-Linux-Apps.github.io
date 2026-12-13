@@ -6,3 +6,6 @@
 # SITES: https://dealer-s-choice.github.io/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 9124344
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

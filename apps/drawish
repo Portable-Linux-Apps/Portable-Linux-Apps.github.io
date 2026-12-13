@@ -6,3 +6,6 @@ Simple, yet complete drawing program.
 # SITES: https://github.com/nikkNizz/Drawish
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30988792
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6Designer6 *Qt6EglFsKmsGbmSupport6 *Qt6Network6 *Qt6OpenGLWidgets6 *Qt6Positioning6 *Qt6Qml6 *Qt6QmlCompiler6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6QuickWidgets6 *Qt6WaylandClient6 *Qt6WaylandEglClientHwIntegration6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *Qt6WlShellIntegration6 *Qt6Xml6 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gthread-2.0 *gtk-3 *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -6,3 +6,6 @@ A genetics variant filtering tools
 # SITES: https://github.com/labsquare/CuteVariant-cpp
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34211912
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *harfbuzz Host_Libraries

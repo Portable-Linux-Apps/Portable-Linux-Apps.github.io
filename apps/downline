@@ -6,3 +6,6 @@ A cross-platform video and audio downloader for YouTube, Vimeo, Dailymotion...
 # SITES: https://github.com/stefnotch/downline
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73172160
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

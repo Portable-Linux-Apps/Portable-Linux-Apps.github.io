@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/loimathos/dubinstante
+# KIND: AppImage
+# SIZE: 78539256
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *harfbuzz Host_Libraries

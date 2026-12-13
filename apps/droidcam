@@ -6,3 +6,6 @@ A DroidCam AppImage for the Steam Deck/SteamOS 3.0
 # SITES: https://github.com/popsUlfr/droidcam-steam-deck-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17183936
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries
