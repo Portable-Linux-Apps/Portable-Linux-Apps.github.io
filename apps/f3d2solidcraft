@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cristiancarterm/f3d2solidcraft
+# KIND: AppImage
+# SIZE: 178006520
+# REQUIRES: *EGL1 *GL1 *Qt63DCore6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6Multimedia6 *Qt6Pdf6 *Qt6PdfQuick6 *Qt6Positioning6 *Qt6Quick3DUtils6 *Qt6StateMachine6 *Qt6StateMachineQml6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *Qt6VirtualKeyboardSettings6 *Qt6WaylandCompositorIviapplication6 *Qt6WaylandCompositorPresentationTime6 *Qt6WaylandCompositorWLShell6 *Qt6WaylandCompositorXdgShell6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *X11-xcb1 *clntsh231 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *mimerapi *wayland-client Host_Libraries

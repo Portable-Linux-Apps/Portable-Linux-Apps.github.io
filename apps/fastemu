@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fzn0x/fastemu
+# KIND: AppImage
+# SIZE: 15583736
+# REQUIRES: *asound2 Host_Libraries

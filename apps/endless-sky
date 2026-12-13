@@ -6,3 +6,6 @@ Endless Sky - Space exploration and combat game.
 # SITES: https://endless-sky.github.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 364618040
+# REQUIRES: *GL1 *OpenGL Host_Libraries

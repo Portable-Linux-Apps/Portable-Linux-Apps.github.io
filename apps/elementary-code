@@ -6,3 +6,6 @@ AppImage version of Elementary OS "Code" (unofficial) from Maksym Titenko
 # SITES: https://github.com/titenko/elementary-code
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36857024
+# REQUIRES: FUSE2 *atk-1.0 *cairo2 *com_err2 *fribidi *gdk-3 *gdk_pixbuf-2.0 *gpg-error *gtk-3 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

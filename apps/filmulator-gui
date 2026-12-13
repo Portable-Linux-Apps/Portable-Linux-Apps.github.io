@@ -6,3 +6,6 @@ A Qt Quick GUI adaptation of Filmulator, a film emulator with all of the positiv
 # SITES: https://github.com/CarVac/filmulator-gui
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25893368
+# REQUIRES: *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *drm2 *gbm1 *gpg-error Host_Libraries

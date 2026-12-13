@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hakusystems/easyextractunitypackage
+# KIND: AppImage
+# SIZE: 61950456
+# REQUIRES: *lttng-ust Host_Libraries

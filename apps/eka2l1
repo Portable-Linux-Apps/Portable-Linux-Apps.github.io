@@ -6,3 +6,6 @@ A Symbian OS/N-Gage emulator
 # SITES: https://github.com/EKA2L1/EKA2L1
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 117180920
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *harfbuzz *wayland-client Host_Libraries

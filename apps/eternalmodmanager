@@ -6,3 +6,6 @@ A cross platform mod manager for DOOM Eternal.
 # SITES: https://github.com/PowerBall253/EternalModManager-Avalonia
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33510592
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries

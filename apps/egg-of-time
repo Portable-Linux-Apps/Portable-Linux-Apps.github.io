@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/power-pudu/egg-of-time
+# KIND: AppImage
+# SIZE: 119904760
+# REQUIRES: *curl4 Host_Libraries

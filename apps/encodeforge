@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sirstig/encodeforge
+# KIND: AppImage
+# SIZE: 209199080
+# REQUIRES: FUSE2 Host_Libraries

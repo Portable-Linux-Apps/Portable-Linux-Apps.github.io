@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alanwanco/easycommandrunner
+# KIND: AppImage
+# SIZE: 25700856
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

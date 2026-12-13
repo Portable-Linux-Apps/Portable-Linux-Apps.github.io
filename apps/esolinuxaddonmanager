@@ -6,3 +6,6 @@ Elder Scrolls Online addon downloader, for Linux!
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://codeberg.org/akselmo/ESOLinuxAddonManager
+# KIND: AppImage
+# SIZE: 40146112
+# REQUIRES: FUSE2

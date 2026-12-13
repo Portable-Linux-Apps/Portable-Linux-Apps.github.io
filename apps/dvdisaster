@@ -6,3 +6,6 @@ Additional error protection for CD/DVD media
 # SITES: https://github.com/speed47/dvdisaster
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28084728
+# REQUIRES: *gpg-error *harfbuzz *wayland-client Host_Libraries

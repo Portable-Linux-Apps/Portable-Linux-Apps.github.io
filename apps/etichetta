@@ -6,3 +6,6 @@ A YOLO annotator, for human beings.
 # SITES: https://github.com/trikko/etichetta
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48695800
+# REQUIRES: Host_Libraries

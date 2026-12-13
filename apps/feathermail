@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/prodocik/feathermail
+# KIND: AppImage
+# SIZE: 45988344
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client *webkitgtk-6.04 Host_Libraries

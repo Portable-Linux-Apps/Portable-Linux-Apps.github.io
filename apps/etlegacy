@@ -19,3 +19,6 @@ which was released in 2010 under the terms of the GPLv3
 # SITES: https://github.com/pkgforge-dev/ETLegacy-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 269017671
+# REQUIRES: OpenGL

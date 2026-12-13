@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mabec-games/f-zero-glinux
+# KIND: AppImage
+# SIZE: 32979448
+# REQUIRES: *X11-xcb1 *asound2 *com_err2 *gpg-error *usb-1.0 *wayland-client Host_Libraries

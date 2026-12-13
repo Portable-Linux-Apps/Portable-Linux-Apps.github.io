@@ -6,3 +6,6 @@ Client for EiskaltDC++ core.
 # SITES: https://sourceforge.net/p/eiskaltdcpp
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15278120
+# REQUIRES: FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/marinohardin/eliteforce-macos-marino
+# KIND: AppImage
+# SIZE: 18139640
+# REQUIRES: *glib-2.0 Host_Libraries

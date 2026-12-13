@@ -6,3 +6,6 @@ Electron Utils for every day usage as a dev.
 # SITES: https://github.com/SamTV12345/DevRustPilot
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 78918848
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

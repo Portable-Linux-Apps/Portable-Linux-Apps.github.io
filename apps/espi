@@ -6,3 +6,6 @@ Software recreation of the SP-1200 drum machine
 # SITES: https://low-hiss.com/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 164375032
+# REQUIRES: *asound2 Host_Libraries

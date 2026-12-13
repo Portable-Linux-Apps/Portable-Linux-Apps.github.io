@@ -6,3 +6,6 @@ Minimalist secure text editor and binary encryptor that implements RFC 4880 Open
 # SITES: https://github.com/evpo/EncryptPad
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32160248
+# REQUIRES: *EGL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *gpg-error *harfbuzz *wayland-client Host_Libraries

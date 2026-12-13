@@ -6,3 +6,6 @@ Agent-based modeling
 # SITES: https://github.com/evoplex/evoplex
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28106120
+# REQUIRES: FUSE2 *GL1 *drm2 *glib-2.0 Host_Libraries

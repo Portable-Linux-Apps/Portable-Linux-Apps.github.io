@@ -6,3 +6,6 @@ GUI for minipro CLI.
 # SITES: https://github.com/Jartza/fireminipro
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26360312
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz *usb-1.0 Host_Libraries

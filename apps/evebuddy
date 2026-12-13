@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/erikkalkoken/evebuddy
+# KIND: AppImage
+# SIZE: 29657592
+# REQUIRES: *GL1 *wayland-client Host_Libraries

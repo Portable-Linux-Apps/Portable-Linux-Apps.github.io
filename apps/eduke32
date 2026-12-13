@@ -22,3 +22,6 @@ of new levels and is free to use for non-commercial purposes.
 # SITES: https://github.com/pkgforge-dev/EDuke32-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31504648
+# REQUIRES: OpenGL

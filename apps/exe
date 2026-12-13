@@ -6,3 +6,6 @@ A Elearning XHTML/HTML5 editor.
 # SITES: http://exelearning.net/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 101807296
+# REQUIRES: FUSE2

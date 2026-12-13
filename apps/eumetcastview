@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hvanruys/eumetcastview
+# KIND: AppImage
+# SIZE: 204600512
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error Host_Libraries

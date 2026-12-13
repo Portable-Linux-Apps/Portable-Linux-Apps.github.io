@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/element-hq/element-desktop
 # SOURCES: https://github.com/pkgforge-dev/Element-Desktop-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 180184807
+# REQUIRES: OpenGL Vulkan

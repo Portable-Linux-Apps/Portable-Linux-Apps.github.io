@@ -6,3 +6,6 @@
 # SITES: https://esearch-app.netlify.app/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 381275079
+# REQUIRES: FUSE2 *KF5Auth5 *KF5AuthCore5 *KF5Bookmarks5 *KF5Codecs5 *KF5Completion5 *KF5ConfigCore5 *KF5ConfigGui5 *KF5ConfigWidgets5 *KF5CoreAddons5 *KF5ItemViews5 *KF5JobWidgets5 *KF5KIOCore5 *KF5KIOFileWidgets5 *KF5KIOGui5 *KF5KIONTLM5 *KF5KIOWidgets5 *KF5Service5 *KF5Solid5 *KF5WidgetsAddons5 *KF5WindowSystem5 *KF5XmlGui5 *Qt5Concurrent5 *Qt5Core5 *Qt5DBus5 *Qt5Gui5 *Qt5Network5 *Qt5Widgets5 *Qt5Xml5 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atkmm-1.61 *atspi *cairo-gobject2 *cairo2 *cairomm-1.01 *cups2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gdkmm-3.01 *gio-2.0 *giomm-2.41 *glib-2.0 *glibmm-2.41 *gobject-2.0 *gtk-3 *gtkmm-3.01 *harfbuzz *nspr4 *nss3 *nssutil3 *pango-1.0 *pangocairo-1.0 *pangomm-1.41 *sigc-2.0 *smime3 Host_Libraries

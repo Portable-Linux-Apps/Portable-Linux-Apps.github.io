@@ -7,3 +7,6 @@
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://gitlab.gnome.org/GNOME/eog
 # SOURCES: https://github.com/ivan-hc/GNOME3-appimages
+# KIND: AppImage
+# SIZE: 51079672
+# REQUIRES: *cairo2 *gcrypt20 *gdk-3 *gtk-3 *pango-1.0 *pangocairo-1.0 Host_Libraries

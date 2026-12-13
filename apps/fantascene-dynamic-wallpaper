@@ -6,3 +6,6 @@ Dynamic wallpaper software for Linux.
 # SITES: https://github.com/dependon/fantascene-dynamic-wallpaper
 # SOURCES: https://sourceforge.net/projects/fantascene-dynamic-wallpaper
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 160085184
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *jack *p11-kit *usb-1.0 Host_Libraries

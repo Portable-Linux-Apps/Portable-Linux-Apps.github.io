@@ -6,3 +6,6 @@ Eternal Lands is a free 3D fantasy MMORPG (massively multiplayer online role pla
 # SITES: http://www.eternal-lands.com/
 # SOURCES: https://github.com/raduprv/Eternal-Lands
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 219940032
+# REQUIRES: FUSE2 *GL1 Host_Libraries

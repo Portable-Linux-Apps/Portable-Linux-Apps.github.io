@@ -6,3 +6,6 @@ Fast tracking of multiple objects
 # SITES: https://github.com/FastTrackOrg/FastTrack
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 124695744
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gmodule-2.0 *gpg-error *harfbuzz *usb-1.0 Host_Libraries

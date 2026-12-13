@@ -6,3 +6,6 @@ Bitcoin BSV wallet, fork of ElectrumSV.
 # SITES: https://github.com/TruthMachine/ElectrumSVP
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 370239992
+# REQUIRES: *EGL1 *GLX *GLdispatch *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5Bodymovin5 *Qt5Gamepad5 *Qt5Pdf5 *Qt5WebEngine5 *Qt5WebEngineCore5 *Xcomposite1 *asound2 *cups2 *drm2 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gthread-2.0 *input10 *mtdev1 *ncursesw5 *odbc2 *panelw5 *pq5 *pulse-mainloop-glib *pulse *readline7 *speechd2 *tcl8.6 *tinfo5 *tk8.6 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

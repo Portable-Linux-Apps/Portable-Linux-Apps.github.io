@@ -18,3 +18,6 @@ Features:
 # SITES: https://apps.kde.org
 # SOURCES: https://github.com/pkgforge-dev/filelight-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54368839
+# REQUIRES: OpenGL
