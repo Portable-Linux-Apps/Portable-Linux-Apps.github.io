@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wleeaf/cheat-engine-linux
+# KIND: AppImage
+# SIZE: 37575160
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

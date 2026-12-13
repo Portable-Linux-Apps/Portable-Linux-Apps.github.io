@@ -6,3 +6,6 @@ Converts your crate into an AppImage
 # SITES: https://github.com/StratusFearMe21/cargo-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1340608
+# REQUIRES: FUSE2

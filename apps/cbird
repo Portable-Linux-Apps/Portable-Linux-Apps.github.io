@@ -6,3 +6,6 @@ Command-line program for Content-Based Image Retrieval of images and videos. Inc
 # SITES: https://github.com/scrubbbbs/cbird
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61195456
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *asound2 *fribidi *gpg-error *harfbuzz *va-drm2 *va-x112 *va2 *wayland-client Host_Libraries

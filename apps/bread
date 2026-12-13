@@ -6,3 +6,6 @@ Bread is a command line utility similar to "AM" or AppMan able to install, updat
 # SITES: pegvin.github.io/bread
 # SOURCES: https://github.com/pegvin/bread
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30241984
+# REQUIRES: FUSE2

@@ -6,3 +6,6 @@ A (slightly, but aspirationally) finished SBARDEF editor. Mostly.
 # SITES: https://github.com/lizzieshinkicker/Cacoco
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 7129592
+# REQUIRES: Host_Libraries

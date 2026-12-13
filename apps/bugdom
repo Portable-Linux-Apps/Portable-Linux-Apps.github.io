@@ -6,3 +6,6 @@ This is Pangea Software's Bugdom updated to run on modern operating systems.
 # SITES: https://pangeasoft.net/bug/
 # SOURCES: https://github.com/jorio/Bugdom
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53044416
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

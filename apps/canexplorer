@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/akj7/canexplorer
+# KIND: AppImage
+# SIZE: 162966008
+# REQUIRES: *EGL1 *GL1 *drm2 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -6,3 +6,6 @@ Pangea Software’s Bugdom 2 for modern systems 🦗.
 # SITES: https://github.com/jorio/Bugdom2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 135115968
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

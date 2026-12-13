@@ -8,3 +8,6 @@ Watch any series from Burning Series using this app.
 # SITES: https://github.com/DATL4G/BurningSeries-Android
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 210101440
+# REQUIRES: FUSE2 Host_Libraries

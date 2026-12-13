@@ -11,3 +11,6 @@ ClamUI is a modern Linux desktop application that provides a user-friendly graph
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/c/clamui/1.avif
 # SITES: https://github.com/linx-systems/clamui
+# KIND: AppImage
+# SIZE: 98605560
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

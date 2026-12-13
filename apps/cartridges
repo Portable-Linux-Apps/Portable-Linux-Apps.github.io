@@ -13,3 +13,6 @@ Features:
 # SITES: https://codeberg.org/kramo/cartridges
 # SOURCES: https://github.com/pkgforge-dev/Cartridges-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44233607
+# REQUIRES: OpenGL

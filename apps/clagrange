@@ -6,3 +6,6 @@ Lagrange is a cross-platform client for browsing Geminispace (CLI Version).
 # SITES: https://github.com/skyjake/lagrange
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 7214272
+# REQUIRES: FUSE2

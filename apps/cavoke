@@ -6,3 +6,6 @@ Cavoke: A Platform for creating and hosting multiplayer  turn-based board games.
 # SITES: https://github.com/cavoke-project/cavoke
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 76170432
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *com_err2 *drm2 *gbm1 *gpg-error Host_Libraries

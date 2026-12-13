@@ -8,3 +8,6 @@ Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a  p
 # SITES: https://github.com/cemu-project/Cemu
 # SOURCES: https://github.com/pkgforge-dev/Cemu-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61423960
+# REQUIRES: *EGL1 *GLX *ICE6 *OpenGL *SM6 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

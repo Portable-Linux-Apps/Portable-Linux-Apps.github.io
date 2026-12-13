@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/djyt/cannonball
 # SOURCES: https://github.com/pkgforge-dev/Cannonball-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17942736
+# REQUIRES: OpenGL

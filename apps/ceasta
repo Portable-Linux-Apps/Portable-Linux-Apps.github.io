@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ngwg/ceasta
+# KIND: AppImage
+# SIZE: 3041784
+# REQUIRES: *OpenGL Host_Libraries

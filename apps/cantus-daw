@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luis314159/cantus-daw
+# KIND: AppImage
+# SIZE: 172378616
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nsaintot/cdj3k-emu
+# KIND: AppImage
+# SIZE: 83429880
+# REQUIRES: *pipewire-0.3 Host_Libraries

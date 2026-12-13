@@ -8,3 +8,6 @@ Version 1.6.4
 # SITES: https://celestiaproject.space/ https://celestiaproject.space/appimg.html
 # SOURCES: https://download.opensuse.org/repositories/home:/munix9:/celestia:/1.6/AppImage/
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52299816
+# REQUIRES: *GL1 *GLdispatch *Xfixes3 *Xi6 *asound2 *avahi-client3 *avahi-common3 *cairo2 *elf1 *gcrypt20 *gdk-x11-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gssapi_krb52 *gtk-x11-2.0 *p11-kit *pango-1.0 *pangocairo-1.0 *pixman-1 Host_Libraries

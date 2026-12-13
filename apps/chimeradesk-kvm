@@ -8,3 +8,6 @@ Simple, fast and flexible DIY Remote Desktop software.
 # SITES: https://github.com/morrolinux/ChimeraDesk
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27829440
+# REQUIRES: FUSE2

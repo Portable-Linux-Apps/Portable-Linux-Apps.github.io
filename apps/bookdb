@@ -6,3 +6,6 @@
 # SITES: https://github.com/cadwal/BookDB
 # SOURCES: https://github.com/cadwal/BookDB
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73558520
+# REQUIRES: *lttng-ust Host_Libraries

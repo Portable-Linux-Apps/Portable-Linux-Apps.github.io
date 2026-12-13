@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zagortenay333/chronomi
+# KIND: AppImage
+# SIZE: 14817784
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *harfbuzz *pipewire-0.3 *wayland-client Host_Libraries

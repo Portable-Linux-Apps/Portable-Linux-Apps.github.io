@@ -6,3 +6,6 @@ Calm down and draw something, in Lisp.
 # SITES: https://github.com/VitoVan/calm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22918336
+# REQUIRES: OpenGL FUSE2

@@ -6,3 +6,6 @@ A hierarchical note taking application, featuring rich  text and syntax highligh
 # SITES: https://www.giuspen.net/cherrytree/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 105196024
+# REQUIRES: *ICE6 *SM6 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

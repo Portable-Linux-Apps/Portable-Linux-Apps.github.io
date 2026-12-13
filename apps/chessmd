@@ -6,3 +6,6 @@ Open source chess training software. Play against bots, analyze with engines, ex
 # SITES: https://github.com/ChessMD/ChessMD
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 160299119
+# REQUIRES: *com_err2 *drm2 *gpg-error Host_Libraries
