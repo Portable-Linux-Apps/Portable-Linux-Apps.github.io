@@ -6,3 +6,6 @@ Visualizes the coffee roasting process
 # SITES: https://github.com/artisan-roaster-scope/artisan
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 206652608
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt6EglFSDeviceIntegration6 *Qt6OpenGL6 *X11-xcb1 *com_err2 *drm2 *fribidi *gio-2.0 *glib-2.0 *gpg-error *harfbuzz *usb-1.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

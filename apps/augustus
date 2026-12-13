@@ -6,3 +6,6 @@ An open source re-implementation of the game Caesar III.
 # SITES: https://github.com/keriew/augustus
 # SOURCES: https://github.com/pkgforge-dev/Augustus-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21001408
+# REQUIRES: FUSE2 *asound2 *drm2 *gbm1 *gpg-error *jack Host_Libraries

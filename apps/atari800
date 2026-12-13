@@ -6,3 +6,6 @@ Atari 8-bit computer and 5200 console emulator.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://atari800.github.io/
+# KIND: AppImage
+# SIZE: 19397112
+# REQUIRES: *drm2 *gbm1 Host_Libraries

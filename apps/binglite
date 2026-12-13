@@ -6,3 +6,6 @@ A lightweight new Bing (AI chat) desktop application based on Tauri.
 # SITES: https://github.com/I-Info/BingLite
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 74953920
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

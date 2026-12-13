@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kvoltmer/audionaut
+# KIND: AppImage
+# SIZE: 15395320
+# REQUIRES: *asound2 *com_err2 Host_Libraries

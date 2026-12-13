@@ -6,3 +6,6 @@ An advanced molecular editor designed for cross-platform use in  computational c
 # SITES: https://two.avogadro.cc/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 112665792
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

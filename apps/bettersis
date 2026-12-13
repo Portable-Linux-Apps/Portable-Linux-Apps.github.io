@@ -6,3 +6,6 @@ The modern shell for SIS (the circuit simulator and optimizer)
 # SITES: https://github.com/mario33881/betterSIS
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52647104
+# REQUIRES: FUSE2 *GL1 *com_err2 *glib-2.0 *p11-kit Host_Libraries

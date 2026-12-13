@@ -6,3 +6,6 @@ Drag and drop files directly out of the terminal.
 # SITES: https://github.com/vimpostor/blobdrop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37143744
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error Host_Libraries

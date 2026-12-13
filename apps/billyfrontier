@@ -6,3 +6,6 @@ Pangea Software’s Billy Frontier for modern systems.
 # SITES: https://github.com/jorio/BillyFrontier
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86906048
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

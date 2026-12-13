@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fgilde/audiola
+# KIND: AppImage
+# SIZE: 81315008
+# REQUIRES: FUSE2 *lttng-ust Host_Libraries

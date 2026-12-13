@@ -6,3 +6,6 @@ Clone of Mercurial Repo.
 # SITES: https://github.com/mantralunar/blastem
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5731520
+# REQUIRES: FUSE2 *GL1 Host_Libraries
