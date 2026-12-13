@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ezjones/org-mode-zero
+# KIND: AppImage
+# SIZE: 36080120
+# REQUIRES: OpenGL Vulkan

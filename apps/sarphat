@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/saturngod/sarphat
+# KIND: AppImage
+# SIZE: 25283064
+# REQUIRES: *asound2 *gomp1 Host_Libraries

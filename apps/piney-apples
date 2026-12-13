@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/toyz/piney_apples
+# KIND: AppImage
+# SIZE: 22002168
+# REQUIRES: *asound2 Host_Libraries

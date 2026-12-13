@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/qingjian-team/qingjian
+# KIND: AppImage
+# SIZE: 126847480
+# REQUIRES: *Fcitx5Config6 *Fcitx5Core7 *Fcitx5Utils2 Host_Libraries
