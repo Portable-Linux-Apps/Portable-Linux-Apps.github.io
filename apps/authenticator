@@ -22,3 +22,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Authenticator-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 57578217
+# REQUIRES: OpenGL

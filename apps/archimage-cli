@@ -20,3 +20,5 @@ ArchImage is the bundling of Arch Linux packages into an AppImage using JuNest.
 # SITES: https://github.com/ivan-hc/ArchImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: Script
+# SIZE: 10786 19686

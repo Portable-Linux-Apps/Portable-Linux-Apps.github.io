@@ -6,3 +6,6 @@ Biying Wallpaper for Linux
 # SITES: https://github.com/iovxw/biying
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44376104
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gpg-error Host_Libraries

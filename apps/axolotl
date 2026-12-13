@@ -6,3 +6,6 @@ A Signal compatible cross plattform client written in Go and Vuejs.
 # SITES: https://github.com/nanu-c/axolotl
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 99615936
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

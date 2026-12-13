@@ -6,3 +6,6 @@ Photo organization application with support for peer-to-peer based synchronizati
 # SITES: https://aspect.bildhuus.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 181099000
+# REQUIRES: OpenGL

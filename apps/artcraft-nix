@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ipeglin/artcraft-nix
+# KIND: AppImage
+# SIZE: 28400120
+# REQUIRES: Host_Libraries

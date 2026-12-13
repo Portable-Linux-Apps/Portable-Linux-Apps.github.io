@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/suitux/backspn
+# KIND: AppImage
+# SIZE: 27646456
+# REQUIRES: *asound2 Host_Libraries

@@ -6,3 +6,6 @@ Graphical user interface for managing your Linux applications. Supports AppImage
 # SITES: https://github.com/vinifmor/bauh
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 82937024
+# REQUIRES: FUSE2 Host_Libraries

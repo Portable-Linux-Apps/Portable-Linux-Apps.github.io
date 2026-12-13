@@ -6,3 +6,6 @@ Berserker@Quake2 game engine, ported to SDL2 library.
 # SITES: https://github.com/tx00100xt/BerserkerQuake2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6830584
+# REQUIRES: *GL1 *asound2 *gpg-error *wayland-client Host_Libraries

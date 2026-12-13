@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bit-admin/autoslides-extractor
+# KIND: AppImage
+# SIZE: 93522424
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

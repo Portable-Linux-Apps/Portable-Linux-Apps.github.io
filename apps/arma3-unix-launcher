@@ -6,3 +6,6 @@ ArmA 3 Launcher for Linux and Mac.
 # SITES: https://github.com/muttleyxd/arma3-unix-launcher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35005760
+# REQUIRES: FUSE2 *EGL1 *GL1 *atk-1.0 *cairo-gobject2 *cairo2 *com_err2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *gobject-2.0 *gpg-error *gtk-3 *p11-kit *pango-1.0 *pangocairo-1.0 Host_Libraries

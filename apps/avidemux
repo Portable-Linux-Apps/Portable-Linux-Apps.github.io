@@ -6,3 +6,6 @@ Avidemux - Multiplatform Video Editor.
 # SITES: https://github.com/mean00/avidemux2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44945384
+# REQUIRES: FUSE2 *GL1 *Xfixes3 *drm2 *glib-2.0 *harfbuzz Host_Libraries
