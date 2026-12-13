@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agent-switchboard/1.avif
 # SITES: https://github.com/y4nkk/agent-switchboard
+# KIND: AppImage
+# SIZE: 121342456
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

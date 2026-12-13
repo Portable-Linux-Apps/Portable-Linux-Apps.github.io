@@ -6,3 +6,5 @@ Appimagetool is used to generate an AppImage from an existing AppDir.
 # SITES: https://github.com/AppImage/appimagetool
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15133176

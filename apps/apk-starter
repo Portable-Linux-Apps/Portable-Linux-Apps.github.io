@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jimbambuli/apk-starter
+# KIND: AppImage
+# SIZE: 211954168
+# REQUIRES: *EGL *EGL1 *GL1 *GLESv2 *GLESv3 *X11-xcb1 *amidi *android_runtime *asound2 *binder_ndk *c *camera2ndk *dl *dl_android *drm2 *elf1 *ffi8 *gbm1 *gpg-error *harfbuzz-subset *harfbuzz *jnigraphics *m *mediandk *nativewindow *neuralnetworks *p11-kit *pipewire-0.3 *pulse *va-drm2 *va-x112 *va2 *vdpau1 *vulkan *vulkan1 *wayland-client *wayland-server *webviewchromium_plat_support Host_Libraries

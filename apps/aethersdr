@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/aethersdr/1.avif
 # SITES: https://github.com/aethersdr/aethersdr
+# KIND: AppImage
+# SIZE: 156523000
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *jack *wayland-client *wayland-egl1 Host_Libraries

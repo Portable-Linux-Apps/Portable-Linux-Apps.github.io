@@ -6,3 +6,6 @@ AdsChef manages your classified ads
 # SITES: https://anzeigenchef.roundcubes.de
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43674392
+# REQUIRES: FUSE2 *GL1 *asound2 *com_err2 *glib-2.0 *gobject-2.0 *gpg-error *gssapi_krb52 *idn11 *p11-kit *pcre1 Host_Libraries

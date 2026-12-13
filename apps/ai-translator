@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/uncleandy/ai-translator
+# KIND: AppImage
+# SIZE: 43018744
+# REQUIRES: *asound2 *pipewire-0.3 Host_Libraries

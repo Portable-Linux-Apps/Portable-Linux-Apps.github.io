@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dfinitski/ater-ugly_fork
+# KIND: AppImage
+# SIZE: 176601592
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *jack *wayland-client *wayland-egl1 Host_Libraries

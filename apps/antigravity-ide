@@ -13,3 +13,6 @@ Features:
 # SITES: https://antigravity.google/download
 # SOURCES: https://github.com/pkgforge-dev/antigravity-ide-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 184774350
+# REQUIRES: OpenGL Vulkan

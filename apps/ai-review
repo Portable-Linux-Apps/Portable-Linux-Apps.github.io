@@ -17,3 +17,6 @@ AI code review tool with diff UI, inline comments, and prompt generation.
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/ai-review/1.avif https://pla-shots.mrcreamy112233.workers.dev/a/ai-review/2.avif
 # SITES: https://github.com/mrmans0n/ai-review
+# KIND: AppImage
+# SIZE: 81934840
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

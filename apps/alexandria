@@ -6,3 +6,6 @@ A minimalistic cross-platform eBook reader built with Tauri,  Epub.js and Typesc
 # SITES: https://github.com/btpf/Alexandria
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 100484288
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

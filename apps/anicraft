@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/storytold/anicraft
+# KIND: AppImage
+# SIZE: 36829688
+# REQUIRES: *asound2 Host_Libraries
