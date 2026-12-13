@@ -6,3 +6,6 @@ A simple image viewer for Linux with some editing features.
 # SITES: https://github.com/classicimageviewer/ClassicImageViewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 57117176
+# REQUIRES: *GL1 *com_err2 *fribidi *harfbuzz Host_Libraries

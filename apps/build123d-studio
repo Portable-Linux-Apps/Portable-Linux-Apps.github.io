@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bernhard-42/build123d-studio
+# KIND: AppImage
+# SIZE: 4422136
+# REQUIRES: *Xrandr2 *Xtst6 *cairo2 *gdk-3 *gdk_pixbuf-2.0 *glib-2.0 *gobject-2.0 *gtk-3 Host_Libraries

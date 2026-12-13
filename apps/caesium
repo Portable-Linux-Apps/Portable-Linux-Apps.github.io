@@ -8,3 +8,6 @@ Caesium is an image compression software that helps you store, send and share di
 # SITES: https://github.com/larygwil/caesium-image-compressor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 41489600
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

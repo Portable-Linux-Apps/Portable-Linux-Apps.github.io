@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/swiph3l/synology-chatplus-desktop
+# KIND: AppImage
+# SIZE: 98355704
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries

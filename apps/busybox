@@ -6,3 +6,5 @@ AppImage of BusyBox, a tool that combines stripped-down versions of many common 
 # SITES: https://github.com/ivan-hc/busybox-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1657336

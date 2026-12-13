@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/spalax-dev/chemistry_draw
+# KIND: AppImage
+# SIZE: 187365880
+# REQUIRES: *wayland-cursor Host_Libraries

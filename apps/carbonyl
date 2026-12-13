@@ -6,3 +6,6 @@ Chromium running inside your terminal
 # SITES: https://github.com/fathyb/carbonyl
 # SOURCES: 
 # BUTTONS: 
+# KIND: Portable Bundle
+# SIZE: 78049320 178101849
+# REQUIRES: *asound2 *nspr4 *nss3 *nssutil3 Host_Libraries

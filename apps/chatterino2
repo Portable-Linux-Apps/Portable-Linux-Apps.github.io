@@ -7,3 +7,6 @@ Second installment of the Twitch chat client series
 # SITES: https://chatterino.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38016192
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *X11-xcb1 *harfbuzz Host_Libraries

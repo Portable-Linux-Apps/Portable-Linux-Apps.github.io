@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/ClassiCube/ClassiCube
 # SOURCES: https://github.com/pkgforge-dev/ClassiCube-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25798164
+# REQUIRES: OpenGL

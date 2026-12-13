@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/c0xc/capacitytester
+# KIND: AppImage
+# SIZE: 28247232
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *gpg-error *harfbuzz *usb-1.0 Host_Libraries

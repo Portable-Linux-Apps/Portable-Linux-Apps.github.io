@@ -8,3 +8,6 @@ Version 1.7.0
 # SITES: https://celestiaproject.space/ https://celestiaproject.space/appimg.html
 # SOURCES: https://download.opensuse.org/repositories/home:/munix9:/celestia:/1.7/AppImage/
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 298125352
+# REQUIRES: *EGL1 *GLX *GLdispatch *ICE6 *OpenGL *SM6 *X11-xcb1 *drm2 *gbm1 *gcrypt20 *glib-2.0 *gobject-2.0 *gomp1 *gssapi_krb52 *harfbuzz *input10 *mtdev1 *p11-kit *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

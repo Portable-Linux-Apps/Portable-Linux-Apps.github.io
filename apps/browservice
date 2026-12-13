@@ -8,3 +8,6 @@ Browservice: Browse the modern web on historical browsers.
 # SITES: https://github.com/ttalvitie/browservice
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 281670848
+# REQUIRES: FUSE2

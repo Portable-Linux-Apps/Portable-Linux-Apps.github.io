@@ -6,3 +6,6 @@ A Clash GUI based on tauri. Supports Windows, macOS and Linux.
 # SITES: https://github.com/zzzgydi/clash-verge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 109962432
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

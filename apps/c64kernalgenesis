@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/emartisoft/c64kernalgenesis
+# KIND: AppImage
+# SIZE: 35723768
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-client Host_Libraries

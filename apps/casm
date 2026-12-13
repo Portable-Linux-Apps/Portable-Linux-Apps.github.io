@@ -6,3 +6,6 @@ Corinthian Abstract State Machine (CASM)
 # SITES: https://github.com/casm-lang/casm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3530728
+# REQUIRES: FUSE2

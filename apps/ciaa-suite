@@ -6,3 +6,6 @@ Makefile based IDE for embedded systems
 # SITES: https://github.com/martinribelotta/embedded-ide-builder
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 173800816
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *python2.71 *tinfo5 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jorjbarbosa/broken-bond-recomp
+# KIND: AppImage
+# SIZE: 64518648
+# REQUIRES: *X11-xcb1 *curl4 *wayland-client Host_Libraries

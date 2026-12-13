@@ -14,3 +14,6 @@ Cine combines a clean interface with a high-performance engine to deliver a seam
 # SITES: https://github.com/pkgforge-dev/cine-appimage
 # SOURCES: https://github.com/pkgforge-dev/cine-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84212425
+# REQUIRES: OpenGL

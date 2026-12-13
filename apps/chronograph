@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dzheremi2/chronograph
+# KIND: AppImage
+# SIZE: 160732352
+# REQUIRES: FUSE2 Host_Libraries

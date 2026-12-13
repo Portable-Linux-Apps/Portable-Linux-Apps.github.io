@@ -6,3 +6,6 @@ Play chess from your terminal.
 # SITES: https://github.com/thomas-mauran/chess-tui
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 2863474 6618802
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/northlighthq/boreal
+# KIND: AppImage
+# SIZE: 9001464
+# REQUIRES: *EGL1 *X11-xcb1 *wayland-client Host_Libraries

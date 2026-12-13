@@ -8,3 +8,6 @@ Calibre is an e-book manager. It can view, convert, edit and catalog  e-books in
 # SITES: https://calibre-ebook.com/
 # SOURCES: https://github.com/kovidgoyal/calibre https://github.com/ivan-hc/Calibre-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 208231017
+# REQUIRES: *EGL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *asound2 *drm2 *nspr4 *nss3 *nssutil3 *panelw6 *pulse *smime3 *wayland-client *wayland-cursor *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

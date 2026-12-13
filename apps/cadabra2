@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kpeeters/cadabra2
+# KIND: AppImage
+# SIZE: 224954872
+# REQUIRES: *wayland-egl1 Host_Libraries

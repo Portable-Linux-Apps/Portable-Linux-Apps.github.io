@@ -8,3 +8,6 @@ A cross-platform ChatGPT/Gemini UI (Web / PWA / Linux / Win / MacOS).
 # SITES: https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 91440320
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

@@ -11,3 +11,6 @@ slash your way through over 100 user-created campaigns.
 # SITES: https://github.com/pkgforge-dev/CDogs-SDL-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 45775911
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/bmherorecomp-appimage-enhanced
+# KIND: AppImage
+# SIZE: 39714077
+# REQUIRES: OpenGL Vulkan

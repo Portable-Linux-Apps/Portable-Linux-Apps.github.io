@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/classic-addon-manager/classic-addon-manager
+# KIND: AppImage
+# SIZE: 23144952
+# REQUIRES: OpenGL Vulkan

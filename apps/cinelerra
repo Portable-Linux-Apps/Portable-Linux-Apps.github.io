@@ -6,3 +6,6 @@ CINELERRA-GG is a software program NLE, Non-Linear Editor, that provides a way t
 # SITES: https://cinelerra.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 105830904
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *fftw3f3 *fribidi *harfbuzz *usb-1.0 *xcb-dri3 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/casualx/chipdx
+# KIND: AppImage
+# SIZE: 21125624
+# REQUIRES: *glib-2.0 *gobject-2.0 *gtk-3 Host_Libraries

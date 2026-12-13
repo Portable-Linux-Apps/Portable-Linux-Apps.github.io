@@ -6,3 +6,6 @@ Cube Analysis and Rendering Tool for Astronomy, is a  next generation image visu
 # SITES: https://github.com/CARTAvis/carta
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110309720
+# REQUIRES: *fftw3f3 *fftw3f_threads3 Host_Libraries

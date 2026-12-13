@@ -13,3 +13,6 @@ items or remove them from the queue with a simple drag and drop operation.
 # SITES: https://github.com/pkgforge-dev/Clapper-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 99568362
+# REQUIRES: OpenGL

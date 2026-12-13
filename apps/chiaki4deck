@@ -6,3 +6,6 @@ An open source PlayStation remote play project.
 
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://github.com/chiaki-ng/chiaki-ng
+# KIND: AppImage
+# SIZE: 158885056
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *hidapi-hidraw *va-drm2 *va-x112 *va2 *vulkan1 Host_Libraries

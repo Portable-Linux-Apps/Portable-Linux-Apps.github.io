@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/skittleson/burst-superres
+# KIND: AppImage
+# SIZE: 5446136
+# REQUIRES: *Xtst6 *ayatana-appindicator31 *cairo2 *ffi8 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *javascriptcoregtk-4.1 *pango-1.0 *pangocairo-1.0 *pipewire-0.3 *soup-3.0 *webkit2gtk-4.1 Host_Libraries
