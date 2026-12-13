@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://github.com/amule-org/amule
+# KIND: AppImage
+# SIZE: 62278136
+# REQUIRES: *SM6 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

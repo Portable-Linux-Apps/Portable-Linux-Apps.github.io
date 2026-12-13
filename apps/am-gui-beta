@@ -11,3 +11,6 @@ This project is still under development — some features may be incomplete or m
 # SITES: https://github.com/Shikakiben/AM-GUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 127672162
+# REQUIRES: OpenGL Vulkan

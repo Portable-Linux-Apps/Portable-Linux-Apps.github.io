@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bucanero/apollo-patcher
+# KIND: AppImage
+# SIZE: 8964600
+# REQUIRES: *OpenGL Host_Libraries

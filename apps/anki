@@ -10,3 +10,6 @@ This is an unofficial community AppImage packaging, not affiliated with or endor
 # SITES: https://github.com/ankitects/anki
 # SOURCES: https://github.com/pkgforge-dev/anki-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 185170888
+# REQUIRES: OpenGL

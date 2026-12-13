@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agency-agents-app/1.avif
 # SITES: https://github.com/msitarzewski/agency-agents-app
+# KIND: AppImage
+# SIZE: 90687992
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

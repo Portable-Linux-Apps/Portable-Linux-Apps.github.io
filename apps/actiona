@@ -57,3 +57,6 @@ Each action has parameters, and Javascript can be written in every field and wil
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/actiona/1.avif
 # SITES: https://github.com/Jmgr/actiona http://actiona.tools
+# KIND: AppImage
+# SIZE: 81771000
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

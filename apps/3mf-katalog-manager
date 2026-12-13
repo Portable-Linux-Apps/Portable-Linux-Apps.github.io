@@ -41,3 +41,6 @@
 ===
 # SCREENSHOTS: https://github.com/Bexxs75/3mf-katalog-manager/raw/master/docs/assets/demo.gif
 # SITES: https://github.com/bexxs75/3mf-katalog-manager
+# KIND: AppImage
+# SIZE: 102509048
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/motalim-ai/adawat
+# KIND: AppImage
+# SIZE: 208140792
+# REQUIRES: *lttng-ust Host_Libraries

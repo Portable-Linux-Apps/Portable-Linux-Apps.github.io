@@ -6,3 +6,6 @@ Elegant AI Provider Orchestration. A beautiful desktop application that unifies 
 # SITES: https://github.com/yetone/alma-releases
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 265484792
+# REQUIRES: *gomp1 Host_Libraries
