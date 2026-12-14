@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wonderingstars/foxsdr
+# KIND: AppImage
+# SIZE: 58997240
+# REQUIRES: *OpenGL *SoapySDR8 *asound2 *gbm1 *input10 *unwind8 Host_Libraries

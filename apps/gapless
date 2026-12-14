@@ -34,3 +34,6 @@ Features
 # SITES: https://github.com/pkgforge-dev/Gapless-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66567701
+# REQUIRES: OpenGL

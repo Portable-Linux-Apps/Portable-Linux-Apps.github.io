@@ -6,3 +6,6 @@ A Northstar installer, updater, and mod-manager.
 # SITES: https://github.com/R2NorthstarTools/FlightCore
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 135197888
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

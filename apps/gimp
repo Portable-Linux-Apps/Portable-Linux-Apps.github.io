@@ -21,3 +21,6 @@ This script allows you to choose between the Official AppImage and the unofficia
 # SITES: https://www.gimp.org https://github.com/ivan-hc/GIMP-appimage https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 245561848
+# REQUIRES: *girepository-2.0 Host_Libraries

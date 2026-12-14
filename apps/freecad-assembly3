@@ -8,3 +8,6 @@ Official source code of FreeCAD, a free and opensource multiplatform 3D parametr
 # SITES: https://github.com/realthunder/FreeCAD
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 891212992
+# REQUIRES: FUSE2 *EGL1 *GL1 *Xxf86vm1 *ze_loader1 Host_Libraries

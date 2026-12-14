@@ -6,3 +6,6 @@ A fully featured productivity timer for the command line, based on the Pomodoro 
 # SITES: https://github.com/ayoisaiah/focus
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 14497364 24967094
+# REQUIRES: *asound2 Host_Libraries

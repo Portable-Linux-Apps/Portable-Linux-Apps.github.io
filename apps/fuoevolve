@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/feeluown/fuoevolve
+# KIND: AppImage
+# SIZE: 189044002
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *gbm1 Host_Libraries

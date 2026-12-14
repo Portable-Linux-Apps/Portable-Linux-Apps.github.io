@@ -13,3 +13,6 @@ Fretboard is proudly part of GNOME Circle, an initiative that champions the grea
 # SITES: https://github.com/pkgforge-dev/Fretboard-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23694504
+# REQUIRES: OpenGL

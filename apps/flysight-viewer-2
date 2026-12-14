@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/flysight/flysight-viewer-2
+# KIND: AppImage
+# SIZE: 59902456
+# REQUIRES: *GLX *OpenGL *Qt6Core6 *Qt6Gui6 *Qt6Multimedia6 *Qt6PrintSupport6 *Qt6Qml6 *Qt6Quick6 *Qt6QuickWidgets6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *Qt6Widgets6 Host_Libraries

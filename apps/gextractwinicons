@@ -6,3 +6,6 @@ A GTK+ utility to extract cursors, icons and png images previews  from MS Window
 # SITES: https://github.com/muflone/gextractwinicons
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 70128832
+# REQUIRES: FUSE2

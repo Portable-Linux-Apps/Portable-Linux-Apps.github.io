@@ -15,3 +15,6 @@ library queries, autoplaylists, and custom widget behaviour.
 # SITES: https://github.com/pkgforge-dev/fooyin-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 71596764
+# REQUIRES: OpenGL

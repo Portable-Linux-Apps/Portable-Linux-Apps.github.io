@@ -6,3 +6,6 @@ A multiplatform Sega Dreamcast, Naomi, Naomi 2 andAtomiswave emulator.
 # SITES: https://github.com/flyinghead/flycast
 # SOURCES: https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20396536
+# REQUIRES: *X11-xcb1 *asound2 *gpg-error Host_Libraries

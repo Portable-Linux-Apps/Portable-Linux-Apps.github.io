@@ -6,3 +6,6 @@ Generally In-source Build System - build C++ projects without a project
 # SITES: https://github.com/sierdzio/gibs
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15083448
+# REQUIRES: FUSE2 *glib-2.0 Host_Libraries

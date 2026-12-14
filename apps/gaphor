@@ -8,3 +8,6 @@ Gaphor is a UML and SysML modeling application written in Python. It is  designe
 # SITES: https://github.com/gaphor/gaphor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 77468864
+# REQUIRES: FUSE2 *fribidi Host_Libraries

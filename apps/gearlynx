@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/drhelius/Gearlynx
 # SOURCES: https://github.com/pkgforge-dev/Gearlynx-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19459913
+# REQUIRES: OpenGL

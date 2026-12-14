@@ -6,3 +6,6 @@ Real-time audio visualizations (spectrum, spectrogram, etc.).
 # SITES: https://friture.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86817272
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *jack *pulse-mainloop-glib *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

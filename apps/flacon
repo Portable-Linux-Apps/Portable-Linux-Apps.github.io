@@ -6,3 +6,6 @@ Audio File Encoder. Extracts audio tracks from an audio CD image  to separate tr
 # SITES: https://github.com/flacon/flacon
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33974776
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

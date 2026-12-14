@@ -6,3 +6,6 @@ Fynodoro, the Pomodoro Widget
 # SITES: https://github.com/tomsquest/fynodoro
 # SOURCES: 
 # BUTTONS: 
+# KIND: Static Binary
+# SIZE: 9398564 9411607
+# REQUIRES: OpenGL

@@ -6,3 +6,6 @@ Multi-platform Git client written with Qt.
 # SITES: https://github.com/francescmm/GitQlient
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30194168
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

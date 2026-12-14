@@ -6,3 +6,6 @@ A Timer for Pomodoro Technique.
 # SITES: https://github.com/VitoVan/focalizzare
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23106752
+# REQUIRES: OpenGL FUSE2

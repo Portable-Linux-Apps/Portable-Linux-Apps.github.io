@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fthr-community/fthr-clips
+# KIND: AppImage
+# SIZE: 379439608
+# REQUIRES: *EGL1 *GL1 *Qt6PrintSupport6 *Qt6Quick3DUtils6 *Qt6SerialPort6 *atk-1.0 *cups2 *drm2 *gdk-3 *gtk-3 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

@@ -6,3 +6,6 @@ A multi-system chiptune tracker compatible with DefleMask modules.
 # SITES: https://github.com/tildearrow/furnace
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21247168
+# REQUIRES: FUSE2 *GL1 *asound2 Host_Libraries

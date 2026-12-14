@@ -6,3 +6,6 @@ A fork of Flycast, a multiplatform Sega Dreamcast, Naomi and Atomiswave emulator
 # SITES: https://github.com/blueminder/flycast-dojo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17968836
+# REQUIRES: FUSE2 *X11-xcb1 *asound2 *gpg-error Host_Libraries

@@ -13,3 +13,6 @@ Features:
 # SITES: https://sourceforge.net/projects/foobillardplus/
 # SOURCES: https://github.com/pkgforge-dev/Foobillardpp-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56017949
+# REQUIRES: OpenGL

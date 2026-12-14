@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/fzerosnesrecomp
+# KIND: AppImage
+# SIZE: 7031288
+# REQUIRES: *OpenGL *harfbuzz Host_Libraries

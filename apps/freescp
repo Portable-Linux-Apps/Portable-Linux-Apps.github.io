@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/oegea/freescp
+# KIND: AppImage
+# SIZE: 37186040
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

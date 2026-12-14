@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/parazeeknova/gitcha
+# KIND: AppImage
+# SIZE: 25963000
+# REQUIRES: *fribidi *gpg-error *harfbuzz Host_Libraries

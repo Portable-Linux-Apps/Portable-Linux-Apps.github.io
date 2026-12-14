@@ -6,3 +6,6 @@ A command line tool to download media from Reddit
 # SITES: https://github.com/mcdallas/gert
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 4418232 13280008
+# REQUIRES: *crypto11 *ssl11 Host_Libraries

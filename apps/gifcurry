@@ -6,3 +6,6 @@ Gifcurry - The open-source, Haskell-built video editor for GIF makers.
 # SITES: https://github.com/lettier/gifcurry
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42518744
+# REQUIRES: FUSE2 *HSCabal-2.2.0.1-ghc8.4.3 *HSarray-0.5.2.0-ghc8.4.3 *HSbase-4.11.1.0-ghc8.4.3 *HSbinary-0.8.5.1-ghc8.4.3 *HSbytestring-0.10.8.2-ghc8.4.3 *HScontainers-0.5.11.0-ghc8.4.3 *HSdeepseq-1.4.3.0-ghc8.4.3 *HSdirectory-1.3.1.5-ghc8.4.3 *HSfilepath-1.4.2-ghc8.4.3 *HSghc-boot-th-8.4.3-ghc8.4.3 *HSghc-prim-0.5.2.0-ghc8.4.3 *HSinteger-gmp-1.0.2.0-ghc8.4.3 *HSmtl-2.2.2-ghc8.4.3 *HSparsec-3.1.13.0-ghc8.4.3 *HSpretty-1.1.3.6-ghc8.4.3 *HSprocess-1.6.3.0-ghc8.4.3 *HStemplate-haskell-2.13.0.0-ghc8.4.3 *HStext-1.2.3.0-ghc8.4.3 *HStime-1.8.0.2-ghc8.4.3 *HStransformers-0.5.5.0-ghc8.4.3 *HSunix-2.7.2.2-ghc8.4.3 *atk-1.0 *cairo-gobject2 *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *girepository-1.01 *glib-2.0 *gobject-2.0 *gstbase-1.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *pango-1.0 *pangocairo-1.0 Host_Libraries

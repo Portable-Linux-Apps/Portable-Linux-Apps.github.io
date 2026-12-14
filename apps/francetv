@@ -6,3 +6,6 @@ The france.tv site in an application.
 # SITES: https://github.com/Paullux/FranceTV
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 261240000
+# REQUIRES: FUSE2

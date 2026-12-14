@@ -6,3 +6,6 @@ Images to shapes converter
 # SITES: https://github.com/Tw1ddle/geometrize
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33298360
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

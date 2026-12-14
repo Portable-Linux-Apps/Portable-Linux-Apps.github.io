@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/agarwalkritik/garlic-gui
+# KIND: AppImage
+# SIZE: 4441280
+# REQUIRES: FUSE2 *GLX *OpenGL *Qt6Core6 *Qt6Gui6 *Qt6Widgets6 Host_Libraries

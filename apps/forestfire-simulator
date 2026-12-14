@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/radonoxius/forestfire-simulator
+# KIND: AppImage
+# SIZE: 1133048
+# REQUIRES: *OpenCL1 Host_Libraries
