@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/spiritsnails/oldamber
+# KIND: AppImage
+# SIZE: 15354360
+# REQUIRES: *GL1 *X11-xcb1 *drm2 *gbm1 *mp3lame *mpg123 Host_Libraries

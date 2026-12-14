@@ -20,3 +20,6 @@
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/o/overte/1.avif
 # SITES: https://github.com/overte-org/overte
 # BUTTONS: Donate::https://overte.org/donate.html
+# KIND: AppImage
+# SIZE: 522422776
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *gpg-error *nss3 *nssutil3 Host_Libraries

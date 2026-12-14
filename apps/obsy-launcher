@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/obsy-official/obsy-launcher
+# KIND: AppImage
+# SIZE: 84875768
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *epoxy *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

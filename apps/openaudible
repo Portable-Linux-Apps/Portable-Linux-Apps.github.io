@@ -6,3 +6,6 @@ A cross-platform desktop application for downloading and managing your Audible a
 # SITES: https://github.com/openaudible/openaudible
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 124544192
+# REQUIRES: FUSE2

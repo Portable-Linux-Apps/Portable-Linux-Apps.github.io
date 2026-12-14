@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/spikehd/orbolay
+# KIND: AppImage
+# SIZE: 24238584
+# REQUIRES: *EGL1 *GL1 Host_Libraries

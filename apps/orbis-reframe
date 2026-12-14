@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/schabo/orbis-reframe
+# KIND: AppImage
+# SIZE: 101861880
+# REQUIRES: *EGL1 *drm2 *harfbuzz *vulkan1 Host_Libraries

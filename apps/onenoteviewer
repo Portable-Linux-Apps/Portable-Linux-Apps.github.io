@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/emsi/onenoteviewer
+# KIND: AppImage
+# SIZE: 49588728
+# REQUIRES: *fribidi *harfbuzz *wayland-client Host_Libraries

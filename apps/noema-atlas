@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/noemaai-labs/noema-atlas
+# KIND: AppImage
+# SIZE: 25459192
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

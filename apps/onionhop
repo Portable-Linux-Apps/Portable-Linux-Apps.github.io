@@ -6,3 +6,6 @@ Privacy-first Desktop app that routes your traffic through Tor - Anonymous brows
 # SITES: https://github.com/center2055/onionhop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 120191480
+# REQUIRES: *lttng-ust Host_Libraries

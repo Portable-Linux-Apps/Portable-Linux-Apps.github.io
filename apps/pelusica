@@ -6,3 +6,6 @@ An action game in which you can control the blue dot with your keyboard  to crea
 # SITES: https://github.com/VitoVan/pelusica
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26674368
+# REQUIRES: OpenGL FUSE2

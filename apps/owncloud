@@ -6,3 +6,6 @@ Desktop Syncing Client for ownCloud. ownCloud, a Kiteworks Company, offers file 
 # SITES: https://owncloud.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47753720
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *xcb-dri2 *xcb-dri3 Host_Libraries

@@ -22,3 +22,6 @@ BIOS ROMs, which must be placed in the ~/.openMSX/share/systemroms directory.
 # SITES: https://github.com/pkgforge-dev/openMSX-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27629706
+# REQUIRES: OpenGL

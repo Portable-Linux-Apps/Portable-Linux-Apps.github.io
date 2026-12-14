@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shadow-x78/orbiscreen
+# KIND: AppImage
+# SIZE: 109017592
+# REQUIRES: *EGL1 *GLX *OpenGL *gomp1 *gssapi_krb52 *harfbuzz Host_Libraries

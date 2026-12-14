@@ -6,3 +6,6 @@ dabnn is an accelerated binary neural networks inference framework for mobile pl
 # SITES: https://github.com/JDAI-CV/dabnn
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 962536
+# REQUIRES: FUSE2

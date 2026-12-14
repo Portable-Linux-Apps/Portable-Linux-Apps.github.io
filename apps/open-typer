@@ -6,3 +6,6 @@ A free and open source typing tutor program
 # SITES: https://github.com/Open-Typer/Open-Typer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46503104
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *gpg-error *p11-kit Host_Libraries

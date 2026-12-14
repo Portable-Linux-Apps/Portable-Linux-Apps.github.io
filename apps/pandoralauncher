@@ -6,3 +6,6 @@ Pandora is a modern Minecraft launcher that balances ease-of-use with powerful i
 # SITES: https://github.com/Moulberry/PandoraLauncher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25668088
+# REQUIRES: OpenGL Vulkan

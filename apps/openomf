@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/omf2097/openomf
+# KIND: AppImage
+# SIZE: 29190648
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *jack *pipewire-0.3 *wayland-client Host_Libraries

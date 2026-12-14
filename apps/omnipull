@@ -6,3 +6,6 @@ Pull Everything. Everywhere. OmniPull is a powerful, cross-platform download man
 # SITES: https://github.com/Annor-Gyimah/OmniPull
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110385656
+# REQUIRES: *cares2 *ssh21 *xml22 Host_Libraries

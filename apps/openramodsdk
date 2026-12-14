@@ -6,3 +6,6 @@ Software Development Kit for building your own games using the OpenRA engine.
 # SITES: https://github.com/OpenRA/OpenRAModSDK
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 41396728
+# REQUIRES: *lttng-ust Host_Libraries

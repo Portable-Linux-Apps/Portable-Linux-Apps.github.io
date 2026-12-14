@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/opensnitch-appimage
+# KIND: AppImage
+# SIZE: 54064680
+# REQUIRES: OpenGL

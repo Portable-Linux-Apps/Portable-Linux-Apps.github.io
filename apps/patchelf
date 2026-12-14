@@ -6,3 +6,6 @@ PatchELF packaged as an AppImage, it is an utility to modify the dynamic linker 
 # SITES: https://github.com/niess/patchelf.appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 352232
+# REQUIRES: FUSE2

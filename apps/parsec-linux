@@ -6,3 +6,6 @@ Parsec game streaming client
 # SITES: https://github.com/E5ten/parsec-linux-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1947576
+# REQUIRES: FUSE2 *Xft2 *asound2 Host_Libraries

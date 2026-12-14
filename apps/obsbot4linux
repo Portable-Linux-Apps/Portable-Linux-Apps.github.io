@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vampyren/obsbot4linux
+# KIND: AppImage
+# SIZE: 49093112
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gio-2.0 *glib-2.0 *gobject-2.0 *gthread-2.0 *pulse *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

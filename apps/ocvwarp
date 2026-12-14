@@ -6,3 +6,6 @@ Warping images and videos for planetarium fulldome display using OpenCV
 # SITES: https://github.com/hn-88/OCVWarp
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94610624
+# REQUIRES: FUSE2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *thai *usb-1.0 Host_Libraries

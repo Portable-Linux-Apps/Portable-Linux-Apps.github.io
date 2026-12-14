@@ -6,3 +6,6 @@ Convert PDF to HTML without losing text or format.
 # SITES: https://github.com/pdf2htmlEX/pdf2htmlEX
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27021288
+# REQUIRES: FUSE2 *gio-2.0 *glib-2.0 Host_Libraries

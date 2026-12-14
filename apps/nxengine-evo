@@ -6,3 +6,6 @@ A somewhat upgraded/refactored version of NXEngine.
 # SITES: https://github.com/nxengine/nxengine-evo
 # SOURCES: https://github.com/pkgforge-dev/NXEngine-evo-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48317632
+# REQUIRES: FUSE2 *SDL2-2.0 Host_Libraries

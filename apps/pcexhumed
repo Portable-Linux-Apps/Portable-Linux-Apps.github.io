@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/NBlood/NBlood
 # SOURCES: https://github.com/pkgforge-dev/PCExhumed-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29544610
+# REQUIRES: OpenGL

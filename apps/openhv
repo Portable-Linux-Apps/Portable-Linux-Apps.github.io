@@ -6,3 +6,6 @@ A mod for OpenRA based on the Hard Vacuum design by Daniel Cook. It aims to be a
 # SITES: https://www.openhv.net
 # SOURCES: https://github.com/OpenHV/OpenHV
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 148670968
+# REQUIRES: *lttng-ust Host_Libraries

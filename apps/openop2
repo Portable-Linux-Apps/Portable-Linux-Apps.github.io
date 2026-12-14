@@ -6,3 +6,6 @@ OpenOP2 is a re-implementation of the gameplay inspired by colony building  game
 # SITES: https://github.com/OpenOP2/OpenOP2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20608192
+# REQUIRES: OpenGL FUSE2

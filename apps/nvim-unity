@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/apyra/nvim-unity
+# KIND: AppImage
+# SIZE: 345280
+# REQUIRES: FUSE2

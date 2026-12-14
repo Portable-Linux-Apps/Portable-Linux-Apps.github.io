@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/OpenBoardView/OpenBoardView
 # SOURCES: https://github.com/pkgforge-dev/openboardview-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21826928
+# REQUIRES: OpenGL

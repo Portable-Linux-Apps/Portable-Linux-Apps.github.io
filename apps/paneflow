@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arthjean/paneflow
+# KIND: AppImage
+# SIZE: 40303096
+# REQUIRES: OpenGL Vulkan

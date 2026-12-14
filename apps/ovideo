@@ -6,3 +6,6 @@ Video Editor
 # SITES: https://github.com/colin-i/ostream
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 221395448
+# REQUIRES: *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *atk-1.0 *cairo2 *cups2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *jpeg8 *openjp27 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *paper1 *tiff5 Host_Libraries

@@ -6,3 +6,6 @@ Desktop application to synchronize files from OpenCloud with your computer.
 # SITES: https://github.com/opencloud-eu/desktop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 75500024
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *drm2 *gbm1 *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bucknova/open-sstv
+# KIND: AppImage
+# SIZE: 135879160
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

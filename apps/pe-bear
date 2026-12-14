@@ -6,3 +6,6 @@ Portable Executable reversing tool with a friendly GUI.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://hshrzd.wordpress.com/pe-bear/
+# KIND: AppImage
+# SIZE: 30546424
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

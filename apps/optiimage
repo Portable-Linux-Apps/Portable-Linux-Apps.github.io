@@ -21,3 +21,6 @@ It uses the following tools:
 # SITES: https://github.com/pkgforge-dev/OptiImage-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65721650
+# REQUIRES: OpenGL

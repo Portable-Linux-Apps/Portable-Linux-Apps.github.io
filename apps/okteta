@@ -30,3 +30,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Okteta-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56279899
+# REQUIRES: OpenGL

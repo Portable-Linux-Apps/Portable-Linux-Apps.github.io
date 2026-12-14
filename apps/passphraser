@@ -6,3 +6,6 @@ Phrase-based password generator that can use your own list of words available on
 # SITES: https://github.com/zevlee/passphraser
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55382768
+# REQUIRES: OpenGL

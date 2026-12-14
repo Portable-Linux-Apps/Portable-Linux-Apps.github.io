@@ -6,3 +6,6 @@
 # SITES: https://github.com/nextai-translator/nextai-translator
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 223734264
+# REQUIRES: *fribidi Host_Libraries

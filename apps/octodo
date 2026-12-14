@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/invented-pro/octodo
+# KIND: AppImage
+# SIZE: 54671864
+# REQUIRES: *epoxy *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

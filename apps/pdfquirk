@@ -6,3 +6,6 @@ Creating PDFs from images or scanner made easy.
 # SITES: https://github.com/dragotin/pdfquirk
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19585528
+# REQUIRES: *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *gpg-error *harfbuzz Host_Libraries

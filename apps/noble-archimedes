@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sergiomanzur/noble-archimedes
+# KIND: AppImage
+# SIZE: 142461432
+# REQUIRES: *vulkan1 Host_Libraries

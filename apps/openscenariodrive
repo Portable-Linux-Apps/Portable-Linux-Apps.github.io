@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ebadi/openscenariodrive
+# KIND: AppImage
+# SIZE: 130578936
+# REQUIRES: *EGL1 *GL1 *Qt63DAnimation6 *Qt63DCore6 *Qt63DExtras6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6EglFsKmsSupport6 *Qt6QmlCompiler6 *Qt6QmlCore6 *Qt6QmlLocalStorage6 *Qt6QmlNetwork6 *Qt6QmlXmlListModel6 *Qt6Quick3DParticleEffects6 *Qt6QuickControls2FluentWinUI3StyleImpl6 *Qt6QuickShapesDesignHelpers6 *Qt6QuickVectorImageHelpers6 *Qt6Scxml6 *Qt6WebEngineCore6 *Qt6WebEngineQuick6 *Qt6WebView6 *Qt6WebViewQuick6 *clntsh231 *drm2 *mimerapi *pcsclite1 *pulse *speechd2 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

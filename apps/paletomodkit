@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/the-beper/paletomodkit
+# KIND: AppImage
+# SIZE: 34507256
+# REQUIRES: *lttng-ust Host_Libraries

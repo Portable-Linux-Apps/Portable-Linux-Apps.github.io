@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cmlonder/notebooklm-chunker
+# KIND: AppImage
+# SIZE: 303375057
+# REQUIRES: FUSE2 *glib-2.0 Host_Libraries

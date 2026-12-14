@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/DavidVentura/offline-translator-linux
+# KIND: AppImage
+# SIZE: 64829944
+# REQUIRES: *GL1 *X11-xcb1 *com_err2 *gpg-error *harfbuzz Host_Libraries

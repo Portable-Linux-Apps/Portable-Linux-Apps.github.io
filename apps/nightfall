@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tb0ne/nightfall
+# KIND: AppImage
+# SIZE: 69839352
+# REQUIRES: *va-drm2 *va2 *vulkan1 Host_Libraries

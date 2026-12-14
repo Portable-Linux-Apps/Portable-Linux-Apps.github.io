@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hankanman/parley
+# KIND: AppImage
+# SIZE: 68487672
+# REQUIRES: *asound2 *pipewire-0.3 *vulkan1 Host_Libraries

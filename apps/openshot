@@ -6,3 +6,6 @@ OpenShot is a cross-platform video editor, with support for Linux, Mac and Windo
 # SITES: https://www.openshot.org
 # SOURCES: https://github.com/OpenShot/openshot-qt
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 262919360
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *asound2 *cups2 *drm2 *harfbuzz *input10 *mtdev1 *p11-kit *va-drm2 *va-x112 *va2 *vdpau1 *wayland-client *wayland-cursor *wayland-egl1 *webpdemux2 Host_Libraries

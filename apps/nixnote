@@ -6,3 +6,6 @@ Use with Evernote to remember everything
 # SITES: https://github.com/robert7/nixnote2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65288696
+# REQUIRES: *GL1 *com_err2 *harfbuzz *nss3 *nssutil3 Host_Libraries

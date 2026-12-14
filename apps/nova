@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pmqueiroz/nova
+# KIND: AppImage
+# SIZE: 15661560
+# REQUIRES: *asound2 Host_Libraries

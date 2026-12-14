@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ssunnking/open-nectar---pikmin-native-pc-mobile-port
+# KIND: AppImage
+# SIZE: 31353336
+# REQUIRES: *GL1 Host_Libraries

@@ -6,3 +6,6 @@ Parallelcoin qt wallet appimage binary
 # SITES: https://github.com/parallelcointeam/parallelcoin
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18616040
+# REQUIRES: FUSE2 *ICE6 *SM6 *glib-2.0 *gobject-2.0 Host_Libraries

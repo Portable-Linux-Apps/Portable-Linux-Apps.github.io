@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sdevil7th/openstudio
+# KIND: AppImage
+# SIZE: 152295928
+# REQUIRES: *asound2 *curl4 Host_Libraries

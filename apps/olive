@@ -6,3 +6,6 @@ Olive is a free non-linear video editor for Windows, macOS, and Linux.
 # SITES: https://www.olivevideoeditor.org
 # SOURCES: https://github.com/olive-editor/olive
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 154107880
+# REQUIRES: FUSE2 *GL1 *ICE6 *Qt5Pdf5 *Qt5Qml5 *Qt5QmlModels5 *Qt5Quick5 *Qt5VirtualKeyboard5 *SM6 *asound2 *com_err2 *glib-2.0 *gpg-error *jack Host_Libraries

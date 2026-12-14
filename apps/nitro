@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/BugelNiels/nitro
+# KIND: AppImage
+# SIZE: 93676736
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *p11-kit Host_Libraries

@@ -6,3 +6,6 @@
 # SITES: https://github.com/reakjra/omikuji
 # SOURCES: https://github.com/reakjra/omikuji
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54523967
+# REQUIRES: OpenGL

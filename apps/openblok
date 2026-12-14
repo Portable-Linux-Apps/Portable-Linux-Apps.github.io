@@ -6,3 +6,6 @@ A falling block puzzle game, like Tetris.
 # SITES: https://github.com/mmatyas/openblok
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12309696
+# REQUIRES: FUSE2 *asound2 *gpg-error *jack Host_Libraries

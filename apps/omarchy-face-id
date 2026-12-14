@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fitzzz/omarchy-face-id
+# KIND: AppImage
+# SIZE: 1341944
+# REQUIRES: *GLX *OpenGL *Qt6Core6 *Qt6DBus6 *Qt6Gui6 *Qt6Network6 *Qt6OpenGL6 *Qt6Qml6 *Qt6Quick6 *Qt6QuickControls26 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 Host_Libraries

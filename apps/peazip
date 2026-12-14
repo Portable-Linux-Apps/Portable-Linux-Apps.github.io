@@ -6,3 +6,6 @@ PeaZip Appimage for linux 64bits
 # SITES: https://github.com/ferion11/PeaZip_Appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18793664
+# REQUIRES: FUSE2 *atk-1.0 *cairo2 *gdk-x11-2.0 *gdk_pixbuf-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gthread-2.0 *gtk-x11-2.0 *pango-1.0 Host_Libraries

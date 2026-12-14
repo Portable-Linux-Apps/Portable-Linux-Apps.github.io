@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yuqiang-yuan/ossgui
+# KIND: AppImage
+# SIZE: 21166584
+# REQUIRES: OpenGL Vulkan

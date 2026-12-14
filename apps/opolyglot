@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fenenko/opolyglot
+# KIND: AppImage
+# SIZE: 54540792
+# REQUIRES: *EGL1 *OpenGL *gpg-error *harfbuzz *wayland-client Host_Libraries

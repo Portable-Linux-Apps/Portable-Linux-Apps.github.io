@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/openvclient/openvclient
+# KIND: AppImage
+# SIZE: 21211640
+# REQUIRES: Host_Libraries

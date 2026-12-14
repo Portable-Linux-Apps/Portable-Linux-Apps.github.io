@@ -6,3 +6,6 @@ A modern, open-source, and free voice chat overlay for Discord that supports Mac
 # SITES: https://github.com/overlayeddev/overlayed
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 89642176
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

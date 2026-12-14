@@ -6,3 +6,6 @@ A python Chess Engine and AI.
 # SITES: https://github.com/nnisarggada/NyChess
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27591872
+# REQUIRES: FUSE2

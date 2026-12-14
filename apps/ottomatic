@@ -10,3 +10,6 @@ The year is 1957 and a fleet of flying saucers from Planet X have come to  Earth
 # SITES: https://pangeasoft.net/otto
 # SOURCES: https://github.com/jorio/OttoMatic
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 147825856
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

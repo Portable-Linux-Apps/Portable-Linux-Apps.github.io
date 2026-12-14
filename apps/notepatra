@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/singhpratech/notepatra
+# KIND: AppImage
+# SIZE: 57936376
+# REQUIRES: *GL1 *com_err2 *harfbuzz Host_Libraries
