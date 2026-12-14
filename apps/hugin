@@ -6,3 +6,6 @@ Stitch photographs together
 # SITES: https://github.com/aferrero2707/hugin-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47947720
+# REQUIRES: FUSE2 *GL1 *com_err2 *gpg-error Host_Libraries

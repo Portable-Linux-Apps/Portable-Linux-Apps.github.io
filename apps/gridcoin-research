@@ -6,3 +6,6 @@ POS-based cryptocurrency that rewards users for participating on  the BOINC netw
 # SITES: https://github.com/gridcoin-community/Gridcoin-Research
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44811456
+# REQUIRES: FUSE2 *GL1 *com_err2 *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ A simple and fast vector graphics animation program.
 # SITES: https://invent.kde.org/graphics/glaxnimate
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 182682816
+# REQUIRES: FUSE2 *GL1 Host_Libraries

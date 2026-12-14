@@ -6,3 +6,6 @@ A flexible GLSL shader editor and IDE.
 # SITES: https://github.com/houmain/gpupad
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 51689976
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

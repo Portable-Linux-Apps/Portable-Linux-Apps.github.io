@@ -6,3 +6,6 @@ Yet another screenshot maker
 # SITES: https://github.com/thepeshka/grabscr
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33981632
+# REQUIRES: FUSE2

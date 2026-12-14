@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/onion-l/holt
+# KIND: AppImage
+# SIZE: 43211256
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jwalk9000/hyprsnipper
+# KIND: AppImage
+# SIZE: 94336192
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

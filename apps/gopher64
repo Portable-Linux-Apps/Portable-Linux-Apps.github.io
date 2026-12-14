@@ -6,3 +6,6 @@ Gopher64 is an open-source Nintendo 64 emulator written in Rust. Although it is 
 # SITES: https://github.com/pkgforge-dev/gopher64-appimage
 # SOURCES: https://github.com/pkgforge-dev/gopher64-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46120166
+# REQUIRES: OpenGL Vulkan

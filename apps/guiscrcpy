@@ -6,3 +6,6 @@ GUI integration for the award winning open-source android screen mirroring syste
 # SITES: https://github.com/srevinsaju/guiscrcpy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66958528
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt5DataVisualization5 *Qt5EglFSDeviceIntegration5 *Qt5Pdf5 *Qt5Quick5 *Qt5VirtualKeyboard5 *Qt5WaylandClient5 *Qt5WebSockets5 *X11-xcb1 *Xcomposite1 *atk-1.0 *drm2 *gdk-3 *gtk-3 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

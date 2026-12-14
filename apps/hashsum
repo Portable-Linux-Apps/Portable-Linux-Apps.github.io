@@ -6,3 +6,6 @@ A universal tool for finding file duplicates and modified files.
 # SITES: https://gitlab.com/posktomten/hashsum
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 41631112
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *gpg-error *harfbuzz Host_Libraries

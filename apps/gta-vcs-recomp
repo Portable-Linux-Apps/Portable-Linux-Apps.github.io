@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gothamor/gta-vcs-recomp
+# KIND: AppImage
+# SIZE: 38275576
+# REQUIRES: *Xcursor1 *Xrandr2 *wayland-client *wayland-cursor Host_Libraries

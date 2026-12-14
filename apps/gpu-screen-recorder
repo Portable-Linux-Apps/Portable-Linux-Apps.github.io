@@ -51,3 +51,6 @@ If you want to uninstall GPU Screen Recorder then you will have to remove that f
 # SITES: https://github.com/pkgforge-dev/gpu-screen-recorder-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36488532
+# REQUIRES: OpenGL

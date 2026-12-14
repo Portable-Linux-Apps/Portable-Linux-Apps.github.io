@@ -6,3 +6,5 @@ Pack a haskell project into a deployable directory structure.
 # SITES: https://github.com/dino-/hsinstall
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5700088

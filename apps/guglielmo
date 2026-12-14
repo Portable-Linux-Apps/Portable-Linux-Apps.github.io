@@ -6,3 +6,6 @@ A FM, DAB/DAB+ decoder using Qt and C++
 # SITES: https://github.com/marcogrecopriolo/guglielmo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38377976
+# REQUIRES: *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *jack *usb-1.0 *wayland-client Host_Libraries

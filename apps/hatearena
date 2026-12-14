@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hatearena/hate
+# KIND: AppImage
+# SIZE: 398719480
+# REQUIRES: *GL1 *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *jack *pipewire-0.3 *wayland-client Host_Libraries

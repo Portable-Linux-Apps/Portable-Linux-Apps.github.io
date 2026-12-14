@@ -6,3 +6,6 @@ A Cross-Platform OpenPGP Frontend Software
 # SITES: https://github.com/saturneric/GpgFrontend
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69417464
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-client Host_Libraries

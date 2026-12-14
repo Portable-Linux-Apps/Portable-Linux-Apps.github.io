@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dangerous-tac0s/global_platform_gui_qt
+# KIND: AppImage
+# SIZE: 98919616
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hideouthq/hideout
+# KIND: AppImage
+# SIZE: 92088824
+# REQUIRES: *GL1 *Xi6 *Xtst6 *asound2 Host_Libraries

@@ -6,3 +6,6 @@ Heimer is a simple cross-platform mind map, diagram,  and note-taking tool writt
 # SITES: https://github.com/juzzlin/Heimer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26166464
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

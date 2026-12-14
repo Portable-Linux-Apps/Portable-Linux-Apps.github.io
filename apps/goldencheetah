@@ -6,3 +6,6 @@ Cycling Power Analysis Software.
 # SITES: https://github.com/GoldenCheetah/GoldenCheetah
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 302811640
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *nss3 *nssutil3 *usb-1.0 Host_Libraries

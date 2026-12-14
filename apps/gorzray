@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ketetefid/gorzray
+# KIND: AppImage
+# SIZE: 80794000
+# REQUIRES: *girepository-1.01 *nsl2 *tirpc3 Host_Libraries

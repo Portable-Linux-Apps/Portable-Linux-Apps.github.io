@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.gnu.org/software/freedink/
 # SOURCES: https://github.com/pkgforge-dev/GNU-FreeDink-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 71378721
+# REQUIRES: OpenGL

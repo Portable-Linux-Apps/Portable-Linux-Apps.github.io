@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tmac1973/haruspex
+# KIND: AppImage
+# SIZE: 378264056
+# REQUIRES: *asound2 Host_Libraries

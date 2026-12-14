@@ -6,3 +6,6 @@ Synchronize local directories with Tahoe-LAFS storage grids
 # SITES: https://github.com/gridsync/gridsync
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 92468416
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt5EglFSDeviceIntegration5 *Qt5EglFsKmsSupport5 *drm2 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

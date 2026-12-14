@@ -13,3 +13,6 @@
 # SCREENSHOTS: The_code,_the_3D_view_and_the_parameters::https://github.com/trikko/hackerscad/raw/screenshots/screen-linux.webp A_pillow_block_with_its_parameters::https://github.com/trikko/hackerscad/raw/screenshots/pillow-block.webp A_constrained_sketch_with_its_dimensions::https://github.com/trikko/hackerscad/raw/screenshots/sketch.webp A_planter_with_its_name_cut_into_the_front::https://github.com/trikko/hackerscad/raw/screenshots/planter.webp
 # SITES: https://github.com/trikko/hackerscad
 # BUTTONS: Website::https://hackerscad.com Documentation::https://hackerscad.com/guides/
+# KIND: AppImage
+# SIZE: 87181816
+# REQUIRES: Vulkan

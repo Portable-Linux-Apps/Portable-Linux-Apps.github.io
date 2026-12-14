@@ -6,3 +6,6 @@ A tool for rpg gamemasters.
 # SITES: https://github.com/PhilInTheGaps/GM-Companion
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69842112
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *asound2 *com_err2 *drm2 *gbm1 *gpg-error Host_Libraries

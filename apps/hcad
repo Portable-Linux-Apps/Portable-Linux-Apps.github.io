@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tibiaworx/hcad
+# KIND: AppImage
+# SIZE: 32201208
+# REQUIRES: *asound2 Host_Libraries

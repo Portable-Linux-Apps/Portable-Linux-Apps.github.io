@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/daijro/honeydew
+# KIND: AppImage
+# SIZE: 726854136
+# REQUIRES: *asound2 Host_Libraries
