@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/roxyrekt/migurdex
+# KIND: AppImage
+# SIZE: 53344760
+# REQUIRES: *lttng-ust Host_Libraries

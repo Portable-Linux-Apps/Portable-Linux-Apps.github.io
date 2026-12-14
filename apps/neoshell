@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/uk0/neoshell
+# KIND: AppImage
+# SIZE: 24487104
+# REQUIRES: FUSE2 Host_Libraries

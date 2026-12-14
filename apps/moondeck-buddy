@@ -6,3 +6,6 @@ A server-side part of the MoonDeck plugin for the SteamDeck.
 # SITES: https://github.com/FrogTheFrog/moondeck-buddy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33298936
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

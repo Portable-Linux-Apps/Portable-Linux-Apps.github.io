@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/the-database/mpv-animejanai
+# KIND: AppImage
+# SIZE: 240736760
+# REQUIRES: *EGL1 *cuda1 *cudart13 *drm2 *nvinfer11 Host_Libraries

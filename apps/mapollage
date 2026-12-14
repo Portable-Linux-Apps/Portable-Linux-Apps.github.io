@@ -6,3 +6,6 @@ Mapollage is a photo kml generator for Google Earth.
 # SITES: https://github.com/trixon/mapollage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69515768
+# REQUIRES: Host_Libraries

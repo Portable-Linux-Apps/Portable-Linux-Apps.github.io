@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.mesa3d.org
 # SOURCES: https://github.com/pkgforge-dev/mesa-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25222246
+# REQUIRES: Vulkan

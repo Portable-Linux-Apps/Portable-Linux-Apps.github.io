@@ -6,3 +6,6 @@ DevOps oriented modeling tool
 # SITES: https://github.com/RaphaelMartin83/MeMoTo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32201208
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

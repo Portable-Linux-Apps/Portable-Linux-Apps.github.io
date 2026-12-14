@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/AZO234/NP2kai
 # SOURCES: https://github.com/pkgforge-dev/Neko-Project-II-Kai-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38149650
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/teasergames/ports-pc
+# KIND: AppImage
+# SIZE: 41605624
+# REQUIRES: *lttng-ust Host_Libraries

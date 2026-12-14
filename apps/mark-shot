@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jswysnemc/mark-shot
+# KIND: AppImage
+# SIZE: 33675768
+# REQUIRES: *pipewire-0.3 Host_Libraries

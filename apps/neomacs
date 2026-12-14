@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/eval-exec/neomacs
+# KIND: AppImage
+# SIZE: 120760824
+# REQUIRES: *gpg-error Host_Libraries

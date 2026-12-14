@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mtkennerly/ludusavi
+# KIND: Binary
+# SIZE: 14389479 35876664
+# REQUIRES: *glib-2.0 *gobject-2.0 *gtk-3 Host_Libraries

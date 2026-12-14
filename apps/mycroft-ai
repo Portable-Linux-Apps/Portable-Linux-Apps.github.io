@@ -6,3 +6,6 @@ Qt5 Frontend for Mycroft Ai
 # SITES: https://github.com/AIIX/Mycroft-Ai-QtApplication
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 390863704
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 *gobject-2.0 *gpg-error *nss3 *nssutil3 Host_Libraries

@@ -6,3 +6,6 @@ Das Programm MediathekView durchsucht die Online-Mediatheken verschiedener Sende
 # SITES: https://github.com/mediathekview/MediathekView
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 95390200
+# REQUIRES: Host_Libraries

@@ -6,3 +6,6 @@ A video player for studying Japanese
 # SITES: https://github.com/ripose-jp/Memento
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 68830400
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *drm2 *fribidi *gpg-error *harfbuzz *p11-kit Host_Libraries

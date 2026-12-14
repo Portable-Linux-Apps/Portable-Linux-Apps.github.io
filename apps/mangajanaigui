@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/the-database/mangajanaigui
+# KIND: AppImage
+# SIZE: 101591544
+# REQUIRES: *cuda1 *cudart13 *lttng-ust *nvinfer11 Host_Libraries

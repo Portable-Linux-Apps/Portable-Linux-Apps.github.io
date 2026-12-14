@@ -6,3 +6,6 @@ Apache NetBeans installers
 # SITES: https://github.com/codelerity/netbeans-installers
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 735061184
+# REQUIRES: FUSE2 Host_Libraries

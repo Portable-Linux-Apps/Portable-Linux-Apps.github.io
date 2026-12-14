@@ -6,3 +6,6 @@ An advanced desktop MQTT client, suitable for binary protocol development
 # SITES: https://github.com/MayaPosch/MQTTCute
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26197992
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *harfbuzz Host_Libraries

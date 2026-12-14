@@ -6,3 +6,6 @@ A library which allows userspace application access to NFC devices.
 # SITES: https://github.com/nfc-tools/libnfc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73838568
+# REQUIRES: FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/augani/nexus-explorer
+# KIND: AppImage
+# SIZE: 13145280
+# REQUIRES: Vulkan FUSE2

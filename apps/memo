@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bugraakdemir/memo
+# KIND: AppImage
+# SIZE: 859314680
+# REQUIRES: *amdhip647 *atk-1.0 *ayatana-appindicator31 *ayatana-ido3-0.4 *ayatana-indicator37 *cairo-gobject2 *cairo2 *dbusmenu-glib4 *epoxy *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gomp1 *gtk-3 *harfbuzz *hipblas3 *pango-1.0 *pangocairo-1.0 *rocblas5 *vulkan1 *wayland-client *wayland-egl1 Host_Libraries

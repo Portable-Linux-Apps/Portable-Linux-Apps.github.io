@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/nukeykt/NBlood
 # SOURCES: https://github.com/pkgforge-dev/NBlood-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29735680
+# REQUIRES: OpenGL

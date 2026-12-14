@@ -18,3 +18,6 @@ This script lets you choose between the unofficial AppImage and Archimage.
 # SITES: https://mpv.io/
 # SOURCES: https://github.com/pkgforge-dev/mpv-AppImage https://github.com/ivan-hc/MPV-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31662746
+# REQUIRES: Host_Libraries

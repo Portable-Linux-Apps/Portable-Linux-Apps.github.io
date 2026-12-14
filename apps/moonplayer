@@ -6,3 +6,6 @@ MoonPlayer is an interesting player that lets you to enjoy videos. It can play t
 # SITES: https://coslyk.github.io/moonplayer.html
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 116946112
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *jack *p11-kit *thai *usb-1.0 Host_Libraries

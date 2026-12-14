@@ -6,3 +6,6 @@ Multiplatform Matrix chat client (experimental CMP+rust app).
 # SITES: https://github.com/mlm-games/mages
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 217426424
+# REQUIRES: Host_Libraries

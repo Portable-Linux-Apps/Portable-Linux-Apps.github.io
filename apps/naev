@@ -6,3 +6,6 @@ Naev is a 2d action/rpg space game that combines elements from the action, rpg a
 # SITES: https://github.com/naev/naev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 626145784
+# REQUIRES: *asound2 *com_err2 *gpg-error *pipewire-0.3 *wayland-client Host_Libraries

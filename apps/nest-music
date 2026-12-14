@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/davidix07tv/nest-music
+# KIND: AppImage
+# SIZE: 257251832
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error Host_Libraries

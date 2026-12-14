@@ -6,3 +6,6 @@ To-do manager, notepad, RSS reader, ...
 # SITES: https://makagiga.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60267000
+# REQUIRES: Host_Libraries

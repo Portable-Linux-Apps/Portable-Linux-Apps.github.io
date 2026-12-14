@@ -6,3 +6,6 @@ Moon Lander is a 2D game of gravity.  Land your ship on the lading pad.
 # SITES: https://github.com/andy5995/moon-lander-appimage/releases
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 8523460
+# REQUIRES: Host_Libraries

@@ -6,3 +6,6 @@ Accounting system written in C++ with QTCore.
 # SITES: https://github.com/Leinnan/mybelka
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20127112
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

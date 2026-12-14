@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dea7hsmiless/midnight-club-3-redub
+# KIND: AppImage
+# SIZE: 21719544
+# REQUIRES: *asound2 *drm2 *gbm1 *pulse Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/amix29/multi-converter
+# KIND: AppImage
+# SIZE: 541088248
+# REQUIRES: *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *drm2 *gbm1 *gpg-error Host_Libraries

@@ -6,3 +6,6 @@ A tool which shows how different algorithms solves mazes.
 # SITES: https://github.com/Arquanite/MazeSolver
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20233976
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

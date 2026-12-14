@@ -6,3 +6,6 @@ MuWire file sharing client for I2P
 # SITES: https://github.com/zlatinb/muwire
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55234536
+# REQUIRES: FUSE2 Host_Libraries

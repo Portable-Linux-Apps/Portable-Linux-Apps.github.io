@@ -6,3 +6,6 @@ A novel and screenwriting program available on Linux, MacOSX and Windows.
 # SITES: https://github.com/Aztorius/magicfountain
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 79805808
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 *nss3 *nssutil3 Host_Libraries

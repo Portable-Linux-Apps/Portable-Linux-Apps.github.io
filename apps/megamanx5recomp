@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/megamanx5recomp
+# KIND: AppImage
+# SIZE: 14977528
+# REQUIRES: *OpenGL *harfbuzz Host_Libraries

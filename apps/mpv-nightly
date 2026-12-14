@@ -16,3 +16,6 @@ This script lets you choose between the unofficial AppImage and Archimage.
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/mpv-AppImage
+# KIND: AppImage
+# SIZE: 31678685
+# REQUIRES: Host_Libraries

@@ -6,3 +6,6 @@ MyPaint is a simple drawing and painting program that works well with Wacom-styl
 # SITES: https://github.com/mypaint/mypaint
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47882280
+# REQUIRES: FUSE2 *GL1 *com_err2 *gpg-error *idn11 Host_Libraries

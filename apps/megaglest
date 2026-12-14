@@ -8,3 +8,6 @@ MegaGlest real-time strategy game engine (cross-platform, 3-d).
 # SITES: https://megaglest.org
 # SOURCES: https://github.com/MegaGlest/megaglest-source
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 339223280
+# REQUIRES: *GL1 *SM6 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

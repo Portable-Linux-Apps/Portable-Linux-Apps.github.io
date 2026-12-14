@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/emojiiii/magekit-app
+# KIND: AppImage
+# SIZE: 51623104
+# REQUIRES: OpenGL Vulkan FUSE2

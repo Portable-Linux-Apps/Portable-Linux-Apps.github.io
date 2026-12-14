@@ -6,3 +6,6 @@ Front-end for MoarVM's / Rakudo's profilers
 # SITES: https://github.com/timo/moarperf
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39239720
+# REQUIRES: FUSE2 Host_Libraries

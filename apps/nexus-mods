@@ -9,3 +9,6 @@ Nexus Mods App is a mod installer, creator and manager for all your popular  gam
 # SITES: https://github.com/Nexus-Mods/NexusMods.App
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 269972672
+# REQUIRES: FUSE2 *c.musl-x86_641 *jemalloc1 *snappy1 Host_Libraries

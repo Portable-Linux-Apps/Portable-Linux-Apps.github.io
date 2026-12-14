@@ -6,3 +6,6 @@ Matroska files creator and tools
 # SITES: : https://mkvtoolnix.download
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 62771176
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLdispatch *ICE6 *SM6 *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

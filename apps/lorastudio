@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lora-net/lorastudio
+# KIND: AppImage
+# SIZE: 273417408
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *Xtst6 *asound2 *atk-1.0 *atomic1 *cairo-gobject2 *cairo2 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *pangocairo-1.0 *plc4 *plds4 *pulse *smime3 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes *xkbfile1 *xshmfence1 Host_Libraries

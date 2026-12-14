@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/search-future/miyou.tv
+# KIND: AppImage
+# SIZE: 92462038
+# REQUIRES: FUSE2 *EGL1 *X11-xcb1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *archive13 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *avformat58 *bluray2 *cairo2 *cups2 *drm2 *fribidi *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *harfbuzz *lcms22 *lua5.2 *mujs1 *nspr4 *nss3 *nssutil3 *pango-1.0 *pangocairo-1.0 *rubberband2 *smime3 *uchardet *vulkan1 *zimg2 Host_Libraries

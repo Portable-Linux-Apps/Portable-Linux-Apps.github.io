@@ -6,3 +6,6 @@ Multi-system emulator (NES, SNES, GB, GBA, PCE, SMS/GG, WS).
 # SITES: https://github.com/TheAnsarya/Nexen
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 98284736
+# REQUIRES: FUSE2

@@ -6,3 +6,6 @@ Nodejs implementation of holochain networking / p2p backend process
 # SITES: https://github.com/holochain/n3h
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32331000
+# REQUIRES: FUSE2

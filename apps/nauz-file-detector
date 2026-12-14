@@ -6,3 +6,6 @@ Nauz File Detector is a portable linker/compiler/packer identifier utility.
 # SITES: https://github.com/horsicq/Nauz-File-Detector
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21728968
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

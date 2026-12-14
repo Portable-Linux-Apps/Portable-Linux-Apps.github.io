@@ -6,3 +6,6 @@ Tool for processing film negatives.
 # SITES: https://github.com/marcinz606/negpy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 241342968
+# REQUIRES: *EGL1 *GL1 *Xfixes3 *drm2 *jpeg8 *sane1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

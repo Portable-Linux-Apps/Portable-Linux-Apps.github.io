@@ -6,3 +6,6 @@ It's a great alternative to GOverlay.
 # SITES: https://github.com/radiolamp/mangojuice
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42704155
+# REQUIRES: OpenGL

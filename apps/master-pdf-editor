@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://code-industry.net
+# KIND: AppImage
+# SIZE: 79849976
+# REQUIRES: *EGL1 *GL1 *Qt5EglFSDeviceIntegration5 *X11-xcb1 *cups2 *glib-2.0 *gssapi_krb52 *input10 *mtdev1 *pkcs11-helper1 *sane1 *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

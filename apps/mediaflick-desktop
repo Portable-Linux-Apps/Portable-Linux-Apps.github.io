@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/phob/mediaflick-desktop
+# KIND: AppImage
+# SIZE: 410006720
+# REQUIRES: FUSE2 *EGL1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xpresent1 *Xrandr2 *Xss1 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *gobject-2.0 *nspr4 *nss3 *nssutil3 *pango-1.0 *pulse *smime3 *va-drm2 *va-wayland2 *va-x112 *va2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

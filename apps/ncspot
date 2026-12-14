@@ -6,3 +6,6 @@ Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the
 # SITES: https://github.com/hrkfdn/ncspot
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 8117694 21230896
+# REQUIRES: *pulse-simple *pulse Host_Libraries

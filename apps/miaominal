@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cppakko/miaominal
+# KIND: AppImage
+# SIZE: 46443000
+# REQUIRES: *gpg-error *harfbuzz *wayland-client Host_Libraries

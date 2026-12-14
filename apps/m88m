@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bubio/m88m
+# KIND: AppImage
+# SIZE: 20580856
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

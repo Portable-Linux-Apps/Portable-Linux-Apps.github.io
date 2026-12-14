@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/finchett/mizune
+# KIND: AppImage
+# SIZE: 153483768
+# REQUIRES: *EGL1 *X11-xcb1 *asound2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries

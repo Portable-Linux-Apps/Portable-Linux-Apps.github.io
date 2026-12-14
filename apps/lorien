@@ -8,3 +8,6 @@ Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made wit
 # SITES: https://github.com/mbrlabs/Lorien
 # SOURCES: https://github.com/Portable-Linux-Apps/Lorien-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36939904
+# REQUIRES: *GL1 *Xcursor1 *Xi6 *Xinerama1 *Xrandr2 Host_Libraries

@@ -6,3 +6,6 @@ Makhber is a free application for Visualization and Analysis of Scientific Data.
 # SITES: https://github.com/Makhber/makhber
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 151856320
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *archive20 *gpg-error Host_Libraries

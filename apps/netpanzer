@@ -6,3 +6,6 @@ NetPanzer is an online multiplayer tactical warfare game designed for fast  acti
 # SITES: https://github.com/netpanzer/netpanzer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46985864
+# REQUIRES: FUSE2 *asound2 *gpg-error *jack *wayland-client Host_Libraries

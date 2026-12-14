@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dxvsi/megawhisper
+# KIND: AppImage
+# SIZE: 59984376
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *com_err2 *drm2 *gbm1 *harfbuzz *wayland-client Host_Libraries

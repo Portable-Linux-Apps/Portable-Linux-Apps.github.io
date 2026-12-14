@@ -6,3 +6,6 @@ One of the first graphical web browsers.
 # SITES: https://github.com/AppImage/NCSA-Mosaic-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3135736
+# REQUIRES: FUSE2 *ICE6 *SM6 Host_Libraries

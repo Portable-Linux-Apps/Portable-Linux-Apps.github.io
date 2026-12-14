@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fwha/lost-paradise
+# KIND: AppImage
+# SIZE: 55130616
+# REQUIRES: *SDL2-2.0 *vulkan1 Host_Libraries

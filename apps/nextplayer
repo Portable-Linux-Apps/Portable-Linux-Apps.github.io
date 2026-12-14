@@ -6,3 +6,6 @@ A blue-ray player for MacOS, Linux and FreeBSD, originally  named TheNewPlayerFr
 # SITES: https://sudormroot.github.io/nextplayer-project/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47943656
+# REQUIRES: FUSE2 *GL1 *fribidi *glib-2.0 *gobject-2.0 *gpg-error *harfbuzz *p11-kit Host_Libraries

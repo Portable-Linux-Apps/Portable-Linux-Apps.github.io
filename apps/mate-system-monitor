@@ -6,3 +6,6 @@ Process viewer and system resource monitor, from the MATE Desktop Environment.
 # SITES: https://github.com/ivan-hc/MATE-system-monitor-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34380928
+# REQUIRES: OpenGL

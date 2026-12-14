@@ -6,3 +6,6 @@ A game of searching (in 3D stages).
 # SITES: https://github.com/mki1967/mki3dgame
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3354600
+# REQUIRES: FUSE2 *GL1 *Xcursor1 *Xi6 *Xinerama1 *Xrandr2 *Xxf86vm1 Host_Libraries

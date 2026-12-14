@@ -6,3 +6,6 @@
 # SITES: https://github.com/fougue/mayo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 57259200
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *gdk-3 *gobject-2.0 *gpg-error *gtk-3 *harfbuzz *pango-1.0 Host_Libraries

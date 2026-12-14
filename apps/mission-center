@@ -22,3 +22,6 @@ Monitor your CPU, Memory, Disk, Network and GPU usage.
 # SITES: https://missioncenter.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39780146
+# REQUIRES: OpenGL

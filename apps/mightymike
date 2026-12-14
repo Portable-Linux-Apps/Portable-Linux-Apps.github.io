@@ -6,3 +6,6 @@ Pangea Software's Mighty Mike (Power Pete) for modern systems.
 # SITES: https://github.com/jorio/MightyMike
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 10912960
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

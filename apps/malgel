@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rcawston/malgel
+# KIND: AppImage
+# SIZE: 46021112
+# REQUIRES: OpenGL Vulkan

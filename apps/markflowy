@@ -6,3 +6,6 @@ Modern markdown editor application, Build fast and efficient workflows.
 # SITES: https://github.com/drl990114/MarkFlowy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 112634360
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

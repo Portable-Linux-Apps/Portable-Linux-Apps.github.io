@@ -6,3 +6,6 @@ Pangea Software’s Nanosaur II for modern systems.
 # SITES: https://github.com/jorio/Nanosaur2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110568640
+# REQUIRES: FUSE2 *OpenGL Host_Libraries
