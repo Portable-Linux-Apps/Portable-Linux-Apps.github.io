@@ -6,3 +6,6 @@ A modern, Rust-based graphical tool for creating bootable Windows USB installers
 # SITES: https://github.com/Broly1/WindUSB-GUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33257976
+# REQUIRES: *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *wayland-client *wayland-egl1 Host_Libraries

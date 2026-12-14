@@ -6,3 +6,6 @@ Widelands is a free, open source real-time strategy game with singleplayer campa
 # SITES: https://github.com/widelands/widelands
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 475978232
+# REQUIRES: *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *jack *wayland-client Host_Libraries

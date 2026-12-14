@@ -4,3 +4,6 @@ Wine32-deploy is a tool for creating AppImages for 32-bit Microsoft Windows® ap
 ===
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://github.com/sudo-give-me-coffee/wine32-deploy
+# KIND: AppImage
+# SIZE: 292328640
+# REQUIRES: FUSE2 *ffi6 *mspack *pcre3 Host_Libraries

@@ -6,3 +6,6 @@ Wireshark unofficial AppImage, by ryuuzaki42.
 # SITES: https://github.com/ryuuzaki42/Wireshark_AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 82030904
+# REQUIRES: *GL1 *X11-xcb1 *com_err2 *gpg-error *harfbuzz *tasn16 Host_Libraries

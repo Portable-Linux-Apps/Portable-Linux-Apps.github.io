@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/spolzermod/yamusic-rs
+# KIND: AppImage
+# SIZE: 15886840
+# REQUIRES: *asound2 Host_Libraries

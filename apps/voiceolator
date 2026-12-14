@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/schockgeber/voiceolator
+# KIND: AppImage
+# SIZE: 40217080
+# REQUIRES: *pulse-simple *pulse Host_Libraries

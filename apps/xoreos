@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/xoreos/xoreos
 # SOURCES: https://github.com/pkgforge-dev/xoreos-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27187424
+# REQUIRES: OpenGL

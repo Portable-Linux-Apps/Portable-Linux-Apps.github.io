@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hostlife22/video-uniquifier
+# KIND: AppImage
+# SIZE: 307705024
+# REQUIRES: FUSE2 *clntsh231 *drm2 *mimerapi *pcsclite1 *speechd2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

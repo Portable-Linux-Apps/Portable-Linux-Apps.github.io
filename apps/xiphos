@@ -29,3 +29,6 @@ lists
 # SITES: https://github.com/pkgforge-dev/Xiphos-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 89482775
+# REQUIRES: OpenGL

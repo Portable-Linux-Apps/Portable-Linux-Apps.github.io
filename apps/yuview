@@ -6,3 +6,6 @@ YUV player with an advanced analytic toolset.
 # SITES: https://github.com/IENT/YUView
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27452608
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

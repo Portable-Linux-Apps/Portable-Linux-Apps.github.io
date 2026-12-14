@@ -6,3 +6,6 @@ An app to use youtube and download videos as mp3s or mp4s
 # SITES: https://github.com/claudemods/YoutubeAndDownloader
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 969208
+# REQUIRES: *GLX *OpenGL *Qt6Core6 *Qt6Gui6 *Qt6Network6 *Qt6OpenGL6 *Qt6Positioning6 *Qt6PrintSupport6 *Qt6Qml6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *Qt6Widgets6 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tkleisas/yawn
+# KIND: AppImage
+# SIZE: 167463416
+# REQUIRES: *asound2 *pulse Host_Libraries

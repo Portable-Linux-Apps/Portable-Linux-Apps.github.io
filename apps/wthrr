@@ -6,3 +6,6 @@
 # SITES: https://github.com/ttytm/wthrr-the-weathercrab
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 2639040
+# REQUIRES: FUSE2

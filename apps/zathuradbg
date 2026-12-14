@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zathuradbg/zathuradbg
+# KIND: AppImage
+# SIZE: 11381240
+# REQUIRES: *GL1 *capstone4 Host_Libraries

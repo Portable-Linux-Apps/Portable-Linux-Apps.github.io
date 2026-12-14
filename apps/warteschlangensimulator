@@ -6,3 +6,6 @@ A free, platform independent, discrete-event, stochastic simulator which allows 
 # SITES: https://github.com/A-Herzog/Warteschlangensimulator
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 135206080
+# REQUIRES: FUSE2

@@ -43,3 +43,6 @@ Note: Whatsie is an unofficial third-party client and is not affiliated with, en
 # SITES: https://github.com/pkgforge-dev/WhatSie-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 177853261
+# REQUIRES: OpenGL

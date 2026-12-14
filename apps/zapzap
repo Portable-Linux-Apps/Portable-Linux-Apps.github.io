@@ -6,3 +6,5 @@ WhatsApp desktop application written in Pyqt6 + PyQt6-WebEngine.
 # SITES: https://github.com/rafatosta/zapzap
 # SOURCES: https://github.com/pkgforge-dev/ZapZap-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 207947072

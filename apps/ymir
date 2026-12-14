@@ -32,3 +32,6 @@ Ymir is a work-in-progress Sega Saturn emulator. Ymir includes the following fea
 # SITES: https://github.com/StrikerX3/Ymir
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29841674
+# REQUIRES: OpenGL Vulkan

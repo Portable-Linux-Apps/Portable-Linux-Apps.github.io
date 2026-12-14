@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/spacestate1/vst-ace
+# KIND: AppImage
+# SIZE: 54606328
+# REQUIRES: *EGL1 *GLX *OpenGL *asound2 *fribidi *gpg-error *harfbuzz *pipewire-0.3 *wayland-client Host_Libraries

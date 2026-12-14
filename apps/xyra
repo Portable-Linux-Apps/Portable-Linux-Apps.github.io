@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wienerlabs/xyra
+# KIND: AppImage
+# SIZE: 138283512
+# REQUIRES: *asound2 Host_Libraries

@@ -6,3 +6,6 @@ zsync2 is a rewrite of the advanced file download/sync tool zsync.
 # SITES: https://github.com/AppImage/zsync2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12478968
+# REQUIRES: *gpg-error Host_Libraries

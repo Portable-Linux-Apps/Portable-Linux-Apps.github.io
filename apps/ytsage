@@ -6,3 +6,6 @@ Modern YouTube downloader with a clean PySide6 interface. Download videos in any
 # SITES: https://github.com/oop7/YTSage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73652728
+# REQUIRES: Host_Libraries

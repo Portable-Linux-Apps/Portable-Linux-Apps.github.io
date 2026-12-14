@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cristiancmoises/zupt
+# KIND: AppImage
+# SIZE: 63329472
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt6Designer6 *Qt6DesignerComponents6 *Qt6EglFSDeviceIntegration6 *Qt6Help6 *Qt6Pdf6 *Qt6Qml6 *Qt6QmlCompiler6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6QuickLayouts6 *Qt6QuickVectorImageGenerator6 *Qt6QuickWidgets6 *Qt6Sql6 *Qt6UiTools6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *Qt6WaylandCompositor6 *Qt6WaylandEglCompositorHwIntegration6 *Qt6Xml6 *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gthread-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

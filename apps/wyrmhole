@@ -6,3 +6,6 @@ A cross-platform GUI wrapper for the p2p magic-wormhole.rs library.
 # SITES: https://github.com/ClaytonWas/wyrmhole
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 82217464
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

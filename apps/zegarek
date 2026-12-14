@@ -6,3 +6,6 @@ A simple clock with millisecond resolution
 # SITES: https://github.com/konradmb/zegarek
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20570088
+# REQUIRES: FUSE2 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xft2 *Xi6 *Xinerama1 *Xrandr2 *atk-1.0 *atk-bridge-2.0 *cairo-gobject2 *cairo2 *fribidi *gdk_pixbuf-2.0 *gmodule-2.0 *gobject-2.0 *pcre3 Host_Libraries

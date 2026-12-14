@@ -6,3 +6,6 @@ Make your iPad/tablet/computer into a secondary monitor on Linux.
 # SITES: https://github.com/kbumsik/VirtScreen
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 184474616
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5EglFSDeviceIntegration5 *Qt5EglFsKmsSupport5 *Qt5Gamepad5 *Qt5MultimediaGstTools5 *Qt5MultimediaQuick5 *Qt5TextToSpeech5 *Qt5WaylandClient5 *Qt5WaylandCompositor5 *Qt5WebView5 *X11-xcb1 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *Xtst6 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gthread-2.0 *gtk-3 *mysqlclient18 *nspr4 *nss3 *nssutil3 *pango-1.0 *pangocairo-1.0 *plc4 *plds4 *pq5 *pulse-mainloop-glib *pulse *smime3 *speechd2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx Host_Libraries

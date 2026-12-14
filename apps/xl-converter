@@ -6,3 +6,6 @@ Powerful image converter for the latest formats with support for multithreading,
 # SITES: https://github.com/JacobDev1/xl-converter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 117185016
+# REQUIRES: *EGL1 *GL1 *Qt6OpenGL6 *Qt6Qml6 *Qt6Quick6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *avutil59 *drm2 *gomp1 Host_Libraries

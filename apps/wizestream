@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wizdom13/WizeStream-Desktop
+# KIND: AppImage
+# SIZE: 387431707
+# REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *atk-1.0 *atk-bridge-2.0 *atspi *cups2 *gtk-3 *nspr4 *nss3 *nssutil3 *smime3 Host_Libraries

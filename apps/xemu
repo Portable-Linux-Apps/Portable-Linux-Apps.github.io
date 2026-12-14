@@ -6,3 +6,6 @@ Original Xbox Emulator for Windows, macOS, and Linux (Active Development).
 # SITES: https://github.com/xemu-project/xemu
 # SOURCES: https://github.com/pkgforge-dev/xemu-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18004472
+# REQUIRES: *com_err2 *glib-2.0 *gpg-error *usb-1.0 Host_Libraries

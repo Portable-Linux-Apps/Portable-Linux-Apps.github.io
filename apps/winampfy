@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kipsoft/winampfy
+# KIND: AppImage
+# SIZE: 20412920
+# REQUIRES: *GLX *OpenGL *asound2 Host_Libraries

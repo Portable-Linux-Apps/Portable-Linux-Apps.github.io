@@ -13,3 +13,6 @@ Features:
 # SITES: https://sourceforge.net/projects/zod/
 # SOURCES: https://github.com/pkgforge-dev/Zod-Engine-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 59662951
+# REQUIRES: OpenGL

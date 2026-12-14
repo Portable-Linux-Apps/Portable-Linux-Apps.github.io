@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nbkabdulakhadov/vsl
+# KIND: AppImage
+# SIZE: 61319672
+# REQUIRES: *lttng-ust Host_Libraries

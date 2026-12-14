@@ -6,3 +6,6 @@ A CLI tool designed to fetch Wikipedia excerpts written in Rust.
 # SITES: https://github.com/Idontknow13/wkp
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 2070896 2080580
+# REQUIRES: *crypto11 *ssl11 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/krupkat/xpano
+# KIND: AppImage
+# SIZE: 13257208
+# REQUIRES: *drm2 *gbm1 *wayland-client Host_Libraries

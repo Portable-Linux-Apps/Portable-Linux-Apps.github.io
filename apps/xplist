@@ -6,3 +6,6 @@ Cross-platform Plist Editor
 # SITES: https://github.com/ic005k/Xplist
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28722368
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error Host_Libraries

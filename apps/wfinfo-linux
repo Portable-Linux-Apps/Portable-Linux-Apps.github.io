@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wuuthradd/wfinfo-linux
+# KIND: AppImage
+# SIZE: 23615992
+# REQUIRES: *cairo2 *gobject-2.0 *lttng-ust *pango-1.0 *pangocairo-1.0 Host_Libraries

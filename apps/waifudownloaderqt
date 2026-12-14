@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kairabegudiri/waifudownloaderqt
+# KIND: AppImage
+# SIZE: 7965176
+# REQUIRES: *Qt6Core6 *Qt6Gui6 *Qt6Widgets6 *wayland-client Host_Libraries

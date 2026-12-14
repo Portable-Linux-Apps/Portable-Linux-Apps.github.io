@@ -6,3 +6,6 @@ A μ Tcl/Tk distribution statically linked to put in an AppImage
 # SITES: https://github.com/julien-montmartin/statcl
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14589672
+# REQUIRES: FUSE2 *Xft2 *Xss1 Host_Libraries

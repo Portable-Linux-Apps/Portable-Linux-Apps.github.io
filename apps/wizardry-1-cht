@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wicanr2/wizardry-1-cht
+# KIND: AppImage
+# SIZE: 76323320
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *jack *wayland-client Host_Libraries

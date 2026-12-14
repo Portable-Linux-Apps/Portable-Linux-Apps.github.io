@@ -6,3 +6,6 @@ An open-source toolkit for medical image conversion
 # SITES: https://xmedcon.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32086520
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

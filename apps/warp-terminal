@@ -6,3 +6,6 @@ Warp is the terminal reimagined with AI and collaborative tools for better produ
 # SITES: https://www.warp.dev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 150141432
+# REQUIRES: *asound2 Host_Libraries

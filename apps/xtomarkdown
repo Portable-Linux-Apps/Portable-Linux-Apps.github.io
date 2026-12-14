@@ -6,3 +6,6 @@ A cross-platform GUI application for converting documents to Markdown.
 # SITES: https://github.com/tx2z/xtomarkdown
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 184571072
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt6EglFsKmsGbmSupport6 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gthread-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

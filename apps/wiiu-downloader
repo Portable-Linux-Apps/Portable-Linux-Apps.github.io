@@ -6,3 +6,6 @@ Allows to download encrypted wiiu files from nintendo's official servers
 # SITES: https://github.com/Xpl0itU/WiiUDownloader
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 40476236
+# REQUIRES: OpenGL

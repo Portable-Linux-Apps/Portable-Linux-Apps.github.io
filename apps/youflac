@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kushiemoon-dev/youflac
+# KIND: AppImage
+# SIZE: 6608064
+# REQUIRES: FUSE2 *glib-2.0 Host_Libraries

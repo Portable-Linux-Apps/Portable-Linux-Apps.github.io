@@ -13,3 +13,5 @@ Features:
 # SITES: https://gitlab.freedesktop.org/xorg/app/xclock
 # SOURCES: https://github.com/pkgforge-dev/xclock-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 7586851

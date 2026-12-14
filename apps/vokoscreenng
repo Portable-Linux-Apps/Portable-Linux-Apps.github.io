@@ -28,3 +28,6 @@ Wayland:
 # SITES: https://github.com/pkgforge-dev/vokoscreenNG-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 205123998
+# REQUIRES: Host_Libraries

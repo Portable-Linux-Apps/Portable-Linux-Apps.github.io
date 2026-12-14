@@ -6,3 +6,6 @@ A REST client with grand ambitions and limited scope.
 # SITES: https://github.com/tmstieff/Woke
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29159112
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

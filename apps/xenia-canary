@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/xenia-canary/xenia-canary
 # SOURCES: https://github.com/pkgforge-dev/xenia-canary-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43385751
+# REQUIRES: Vulkan

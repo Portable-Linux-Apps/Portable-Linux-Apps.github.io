@@ -6,3 +6,6 @@ VSCodium is a community-driven, freely-licensed binary distribution of MS VSCode
 # SITES: https://vscodium.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 194749973
+# REQUIRES: OpenGL Vulkan

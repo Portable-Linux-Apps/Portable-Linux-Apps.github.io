@@ -6,3 +6,6 @@ Znax is a cross platform puzzle / arcade game using SDL2 libraries.
 # SITES: https://github.com/joyrider3774/Znax
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3915752
+# REQUIRES: OpenGL FUSE2

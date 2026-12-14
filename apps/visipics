@@ -15,3 +15,6 @@ VisiPics is a software for Windows PCs designed specifically to find and remove 
 # SITES: https://visipics.info
 # SOURCES: https://github.com/ivan-hc/visipics-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 219869584
+# REQUIRES: *ffi6 *mspack *pcre3 Host_Libraries

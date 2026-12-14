@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/twowb/znaide
+# KIND: AppImage
+# SIZE: 3013112
+# REQUIRES: *gdk-3 *glib-2.0 *gobject-2.0 *gtk-3 *webkit2gtk-4.1 Host_Libraries

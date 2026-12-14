@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/evilmordy/yolo-label-tool
+# KIND: AppImage
+# SIZE: 59106496
+# REQUIRES: OpenGL FUSE2

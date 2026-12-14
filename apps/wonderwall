@@ -6,3 +6,6 @@ Wallpaper manager for Linux
 # SITES: https://github.com/keshavbhatt/WonderWall-Packaging
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54031552
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

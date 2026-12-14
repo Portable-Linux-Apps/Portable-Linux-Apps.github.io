@@ -6,3 +6,6 @@ APK/DEX detector that shows an information about build tools, libraries and prot
 # SITES: https://github.com/horsicq/XAPKDetector
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25976520
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

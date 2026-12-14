@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pavellizunov/vpnrouter
+# KIND: AppImage
+# SIZE: 67639800
+# REQUIRES: *lttng-ust Host_Libraries

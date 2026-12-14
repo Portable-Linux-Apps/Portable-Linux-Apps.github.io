@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lagcomcom/zen-gate
+# KIND: AppImage
+# SIZE: 14412280
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

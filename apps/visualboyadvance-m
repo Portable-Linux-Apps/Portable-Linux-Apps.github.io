@@ -11,3 +11,6 @@ forks.
 # SITES: https://github.com/pkgforge-dev/visualboyadvance-m-appimage
 # SOURCES: https://github.com/pkgforge-dev/visualboyadvance-m-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 179570397
+# REQUIRES: OpenGL Vulkan

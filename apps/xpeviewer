@@ -6,3 +6,6 @@ PE file viewer/editor
 # SITES: https://github.com/horsicq/XPEViewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28278472
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

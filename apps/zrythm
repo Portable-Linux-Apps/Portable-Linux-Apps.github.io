@@ -6,3 +6,6 @@ A digital audio workstation tailored for both professionals and beginners, offer
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://www.zrythm.org
+# KIND: AppImage
+# SIZE: 98085368
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *asound2 Host_Libraries

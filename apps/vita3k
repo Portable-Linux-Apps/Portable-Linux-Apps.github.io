@@ -6,3 +6,6 @@ Experimental PlayStation Vita emulator
 # SITES: https://github.com/Vita3K/Vita3K
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 91042182
+# REQUIRES: Host_Libraries

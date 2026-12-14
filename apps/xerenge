@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shipa-2/xerenge
+# KIND: AppImage
+# SIZE: 73705976
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A cross-platform GUI for creating xDelta3 patches, available for Windows, Linux,
 # SITES: https://github.com/dan0v/xdelta3-cross-gui
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17470421
+# REQUIRES: FUSE2 *lttng-ust Host_Libraries

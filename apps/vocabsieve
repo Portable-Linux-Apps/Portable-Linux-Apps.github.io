@@ -6,3 +6,6 @@ Simple sentence mining tool for language learning.
 # SITES: https://github.com/FreeLanguageTools/vocabsieve
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 199821816
+# REQUIRES: *EGL1 *GL1 *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5Bodymovin5 *Qt5Gamepad5 *Qt5Pdf5 *Qt5WebEngine5 *Qt5WebEngineCore5 *X11-xcb1 *Xcomposite1 *asound2 *cups2 *drm2 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gthread-2.0 *lzo22 *odbc2 *pq5 *pulse-mainloop-glib *pulse *speechd2 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

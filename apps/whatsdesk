@@ -13,3 +13,6 @@ Features:
 # SITES: https://zerkc.gitlab.io/whatsdesk/
 # SOURCES: https://github.com/pkgforge-dev/WhatsDesk-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 135715491
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lucasilva-r/waddamburo-public
+# KIND: AppImage
+# SIZE: 83352056
+# REQUIRES: *lttng-ust Host_Libraries

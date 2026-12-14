@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cpfriend1721994/zalos
+# KIND: AppImage
+# SIZE: 35764728
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *Xrandr2 *drm2 *glib-2.0 *gssapi_krb52 *gthread-2.0 *pulse *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx Host_Libraries
