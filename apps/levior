@@ -10,3 +10,6 @@ levior (latin word meaning lighter) is a web (HTTP/HTTPs) to Gemini proxy.
 # SITES: https://gitlab.com/cipres/levior
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42083520
+# REQUIRES: FUSE2 *tcl8.6 *tk8.6 Host_Libraries

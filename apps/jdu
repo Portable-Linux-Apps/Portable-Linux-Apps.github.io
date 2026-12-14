@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cas8398/jira-desktop-unofficial
+# KIND: AppImage
+# SIZE: 108709056
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

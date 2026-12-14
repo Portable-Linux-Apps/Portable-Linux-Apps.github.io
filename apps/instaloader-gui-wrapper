@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/marhensa/instaloader-gui-wrapper
+# KIND: AppImage
+# SIZE: 73708736
+# REQUIRES: OpenGL FUSE2

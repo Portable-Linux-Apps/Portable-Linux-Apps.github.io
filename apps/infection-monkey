@@ -6,3 +6,6 @@ Infection Monkey - An automated pentest tool.
 # SITES: https://github.com/guardicore/monkey
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 160453824
+# REQUIRES: FUSE2 *com_err2 *p11-kit Host_Libraries

@@ -6,3 +6,6 @@ jExifToolGUI is a multi-platform java/Swing graphical  frontend for the excellen
 # SITES: https://github.com/hvdwolf/jExifToolGUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66666472
+# REQUIRES: FUSE2 Host_Libraries

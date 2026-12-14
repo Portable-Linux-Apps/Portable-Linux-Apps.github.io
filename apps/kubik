@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dionatansimioni/kubik
+# KIND: AppImage
+# SIZE: 39668216
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

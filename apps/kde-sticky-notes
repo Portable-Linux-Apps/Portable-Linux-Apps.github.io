@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/danielearrighi/kde-sticky-notes
+# KIND: AppImage
+# SIZE: 58481144
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz *wayland-client Host_Libraries

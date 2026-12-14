@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/n4n0gh/kite
+# KIND: AppImage
+# SIZE: 318089720
+# REQUIRES: *asound2 Host_Libraries

@@ -6,3 +6,6 @@ ZZT Editor
 # SITES: https://github.com/cknave/kevedit
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3857800
+# REQUIRES: FUSE2

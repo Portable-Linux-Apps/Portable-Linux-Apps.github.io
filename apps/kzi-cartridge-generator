@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/the-outcaster/kzi-cartridge-generator
+# KIND: AppImage
+# SIZE: 60032192
+# REQUIRES: OpenGL FUSE2

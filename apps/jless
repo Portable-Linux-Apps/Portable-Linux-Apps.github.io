@@ -6,3 +6,6 @@ jless is a command-line JSON viewer designed for reading, exploring,  and search
 # SITES: https://github.com/PaulJuliusMartinez/jless
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 1136617 2927398
+# REQUIRES: *xcb-xfixes Host_Libraries

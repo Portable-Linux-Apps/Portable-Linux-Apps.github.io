@@ -6,3 +6,6 @@ POSP official notes application, written in flutter, beautiful, fast and secure.
 # SITES: https://github.com/PotatoProject/Leaflet
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54621376
+# REQUIRES: OpenGL FUSE2

@@ -6,3 +6,6 @@ Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2.
 # SITES: https://github.com/deathkiller/jazz2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 306570199
+# REQUIRES: *OpenGL *asound2 *com_err2 Host_Libraries

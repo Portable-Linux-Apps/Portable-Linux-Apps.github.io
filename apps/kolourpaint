@@ -19,3 +19,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/kolourpaint-appimage
 # SOURCES: https://github.com/pkgforge-dev/kolourpaint-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60165284
+# REQUIRES: OpenGL

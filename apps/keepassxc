@@ -6,3 +6,6 @@ KeePassXC is a cross-platform community-driven port of the Windows application â
 # SITES: https://github.com/keepassxreboot/keepassxc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52062712
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz *usb-1.0 Host_Libraries

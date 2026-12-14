@@ -6,3 +6,6 @@ LAN Share is a cross platform local area network file transfer application, buil
 # SITES: https://github.com/abdularis/LAN-Share
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21024456
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

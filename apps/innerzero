@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zotex12/innerzero-releases
+# KIND: AppImage
+# SIZE: 1283512824
+# REQUIRES: *GL1 *ICE6 *SM6 *cairo-gobject2 *cairo2 *cuda1 *ffi8 *girepository-1.01 *glib-2.0 *gobject-2.0 *gthread-2.0 *vulkan1 Host_Libraries

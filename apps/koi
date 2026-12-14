@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/baduhai/koi
+# KIND: AppImage
+# SIZE: 33413624
+# REQUIRES: *EGL1 *GLX *OpenGL *harfbuzz Host_Libraries

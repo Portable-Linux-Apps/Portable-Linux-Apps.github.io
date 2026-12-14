@@ -6,3 +6,6 @@ A simple open-source disk benchmark tool for Linux distros
 # SITES: https://github.com/JonMagon/KDiskMark
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48777720
+# REQUIRES: *GL1 *com_err2 *harfbuzz Host_Libraries

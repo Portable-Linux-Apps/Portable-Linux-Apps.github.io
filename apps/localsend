@@ -6,3 +6,6 @@ An open source cross-platform alternative to AirDrop
 # SITES: https://github.com/localsend/localsend
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61809856
+# REQUIRES: FUSE2 *wayland-cursor Host_Libraries

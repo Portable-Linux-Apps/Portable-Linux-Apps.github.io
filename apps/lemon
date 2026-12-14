@@ -6,3 +6,6 @@ A tiny judging environment for OI contest based on Project_LemonPlus
 # SITES: https://github.com/iotang/Project_LemonLime
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29442088
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

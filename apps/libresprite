@@ -6,3 +6,6 @@ Animated sprite editor & pixel art tool -- Fork of the last GPLv2 commit of Asep
 # SITES: https://github.com/LibreSprite/LibreSprite
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46017863
+# REQUIRES: OpenGL FUSE2

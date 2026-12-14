@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/psygreg/linuxtoys
 # SOURCES: https://github.com/pkgforge-dev/linuxtoys-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 45971168
+# REQUIRES: Host_Libraries

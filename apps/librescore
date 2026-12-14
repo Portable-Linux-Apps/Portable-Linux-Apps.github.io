@@ -6,3 +6,6 @@ The open source (GPLv3), serverless (IPFS-based), offline-first, and totally fre
 # SITES: https://github.com/LibreScore/app-librescore
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39716032
+# REQUIRES: FUSE2

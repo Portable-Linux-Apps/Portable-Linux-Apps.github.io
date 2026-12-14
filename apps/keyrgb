@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rainexn0b/keyrgb
+# KIND: AppImage
+# SIZE: 119282168
+# REQUIRES: *cairo-gobject2 *cairo2 *ffi8 *gdbm6 *gdbm_compat4 *girepository-1.01 *glib-2.0 *gobject-2.0 *ncursesw6 *nsl2 *panelw6 *tirpc3 Host_Libraries

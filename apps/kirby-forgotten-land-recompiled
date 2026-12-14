@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/scarxity/kirby-forgotten-land-recompiled
+# KIND: AppImage
+# SIZE: 93043192
+# REQUIRES: *vulkan1 Host_Libraries

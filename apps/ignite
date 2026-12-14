@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lucasdcampos/ignite
+# KIND: AppImage
+# SIZE: 124475896
+# REQUIRES: *GL1 *SDL3 *lttng-ust *vulkan1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gutierre69/lararadio
+# KIND: AppImage
+# SIZE: 101795008
+# REQUIRES: FUSE2 *tag2 Host_Libraries

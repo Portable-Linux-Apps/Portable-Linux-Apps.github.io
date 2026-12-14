@@ -6,3 +6,6 @@ A 3D game about functional programming patterns. Uses PureScript  Native, C++, a
 # SITES: https://github.com/lettier/lambda-lantern
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60840152
+# REQUIRES: FUSE2 *GL1 *Xcursor1 *Xrandr2 *Xxf86dga1 *crypto1 *jpeg8 *openal1 *ssl1 *vorbisfile3 Host_Libraries

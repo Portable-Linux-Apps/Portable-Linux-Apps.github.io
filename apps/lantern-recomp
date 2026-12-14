@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/akimitsu76/lantern-recomp
+# KIND: AppImage
+# SIZE: 81560768
+# REQUIRES: FUSE2 *avif16 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/acking-you/liftgate
+# KIND: AppImage
+# SIZE: 23788024
+# REQUIRES: OpenGL Vulkan

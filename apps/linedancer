@@ -6,3 +6,6 @@ Arcade game and my entry for Ludum Dare 35.
 # SITES: https://github.com/karjonas/Linedancer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1041600
+# REQUIRES: FUSE2 *GL1 Host_Libraries

@@ -6,3 +6,6 @@ Journaling app for your days and dreams.
 # SITES: https://github.com/ahme-dev/journalv
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 67130560
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

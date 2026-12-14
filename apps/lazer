@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/chuxuehaocai/lazer
+# KIND: AppImage
+# SIZE: 138381816
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

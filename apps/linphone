@@ -6,3 +6,6 @@ A libre SIP client
 # SITES: https://www.linphone.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 199309816
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *gpg-error Host_Libraries

@@ -6,3 +6,6 @@ Sony PlayStation 2 games emulator for Windows, Linux and macOS.
 # SITES: https://github.com/allkern/iris
 # SOURCES: https://github.com/pkgforge-dev/Iris-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 9755190
+# REQUIRES: FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mkrueger/icy_tools
+# KIND: AppImage
+# SIZE: 12809408
+# REQUIRES: FUSE2 *asound2 Host_Libraries

@@ -6,3 +6,6 @@ Simple Text Adventures Interpreter
 # SITES: https://github.com/instead-hub/instead
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 7334392
+# REQUIRES: *harfbuzz Host_Libraries

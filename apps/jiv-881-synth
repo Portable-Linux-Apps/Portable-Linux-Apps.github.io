@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luginf/jiv-881-synth
+# KIND: AppImage
+# SIZE: 4372984
+# REQUIRES: *asound2 Host_Libraries

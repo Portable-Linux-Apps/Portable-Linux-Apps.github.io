@@ -6,3 +6,6 @@ An Implementation of Legendary Kingdoms Gamebooks in C++ and SDL.
 # SITES: https://github.com/daelsepara/legendary-kingdoms
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56022208
+# REQUIRES: FUSE2 *asound2 *glib-2.0 *gobject-2.0 *gpg-error *jack Host_Libraries

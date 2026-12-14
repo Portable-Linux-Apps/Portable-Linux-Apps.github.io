@@ -7,3 +7,6 @@ This script lets you choose between the official AppImage and the unofficial Any
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://imagemagick.org
 # SOURCES: https://github.com/imagemagick/imagemagick https://github.com/pkgforge-dev/imagemagick-appimage
+# KIND: AppImage
+# SIZE: 33618424
+# REQUIRES: *fribidi *harfbuzz Host_Libraries

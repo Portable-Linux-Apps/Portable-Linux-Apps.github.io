@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sanxchep/licasa
+# KIND: AppImage
+# SIZE: 63769080
+# REQUIRES: *EGL1 *GLX *OpenGL *harfbuzz Host_Libraries

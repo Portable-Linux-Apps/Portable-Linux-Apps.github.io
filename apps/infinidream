@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/e-dream-ai/client
+# KIND: AppImage
+# SIZE: 9742840
+# REQUIRES: *decor-0 *vulkan1 *wayland-client *wayland-cursor Host_Libraries

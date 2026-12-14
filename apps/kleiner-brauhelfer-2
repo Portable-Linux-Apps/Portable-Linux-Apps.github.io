@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kleiner-brauhelfer/kleiner-brauhelfer-2
+# KIND: AppImage
+# SIZE: 153963000
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gbm1 *gpg-error *xcb-dri3 Host_Libraries

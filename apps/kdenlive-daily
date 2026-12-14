@@ -6,3 +6,6 @@ A powerful Video Editor provided by KDE (daily builds).
 # SITES: https://kdenlive.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 218245624
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *Xcursor1 *drm2 *gbm1 *wayland-client *xcb-dri3 Host_Libraries

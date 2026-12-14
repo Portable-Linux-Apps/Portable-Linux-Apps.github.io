@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/linuxgamerlife/lgl-papercutter
+# KIND: AppImage
+# SIZE: 51816952
+# REQUIRES: *Xft2 Host_Libraries

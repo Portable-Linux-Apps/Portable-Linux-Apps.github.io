@@ -6,3 +6,5 @@ Isd (interactive systemd) – a better way to work with systemd units.
 # SITES: https://github.com/kainctl/isd
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 88656416

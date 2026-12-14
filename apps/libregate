@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zrebar/libregate
+# KIND: AppImage
+# SIZE: 12057080
+# REQUIRES: *GL1 *wayland-client Host_Libraries

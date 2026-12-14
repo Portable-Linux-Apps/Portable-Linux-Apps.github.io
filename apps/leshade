@@ -6,3 +6,6 @@ An unofficial Reshade Installer for Linux.
 # SITES: https://github.com/Ishidawg/LeShade
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73505272
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

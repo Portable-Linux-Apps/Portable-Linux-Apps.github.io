@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/kytyps5-appimage
+# KIND: AppImage
+# SIZE: 56571745
+# REQUIRES: OpenGL Vulkan

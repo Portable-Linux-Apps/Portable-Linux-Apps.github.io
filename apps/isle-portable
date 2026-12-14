@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/itsmattkc/isle
 # SOURCES: https://github.com/pkgforge-dev/isle-portable-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 41956753
+# REQUIRES: OpenGL

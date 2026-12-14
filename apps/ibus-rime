@@ -6,3 +6,6 @@ This project provides a packaging solution for the Zhongzhou Yun  input method (
 # SITES: https://github.com/hchunhui/ibus-rime.AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 7585624
+# REQUIRES: FUSE2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *ibus-1.05 Host_Libraries

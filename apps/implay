@@ -6,3 +6,6 @@ A Cross-Platform Desktop Media Player, built on top of mpv and ImGui.
 # SITES: https://github.com/tsl0922/ImPlay
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 96654528
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *jack *thai *usb-1.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bitknox/kaeri
+# KIND: AppImage
+# SIZE: 94468600
+# REQUIRES: *EGL1 *drm2 *gbm1 Host_Libraries

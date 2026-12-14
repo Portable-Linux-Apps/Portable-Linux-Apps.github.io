@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lenslaber/lenslaber.github.io
+# KIND: AppImage
+# SIZE: 395110904
+# REQUIRES: *GL1 *ICE6 *SM6 Host_Libraries

@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/itgmania/itgmania
 # SOURCES: https://github.com/pkgforge-dev/ITGmania-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 165725412
+# REQUIRES: OpenGL

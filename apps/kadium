@@ -6,3 +6,6 @@ App for staying ontop of YouTube channels' uploads
 # SITES: https://github.com/probablykasper/kadium
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86243832
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

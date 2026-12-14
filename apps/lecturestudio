@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lecturestudio/lecturestudio
+# KIND: AppImage
+# SIZE: 239875264
+# REQUIRES: FUSE2 Host_Libraries

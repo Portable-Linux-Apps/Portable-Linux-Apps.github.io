@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/etkecc/komai
+# KIND: AppImage
+# SIZE: 365659328
+# REQUIRES: FUSE2 *wayland-cursor Host_Libraries

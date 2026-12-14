@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/finmoor/kuai
+# KIND: AppImage
+# SIZE: 45165048
+# REQUIRES: OpenGL Vulkan

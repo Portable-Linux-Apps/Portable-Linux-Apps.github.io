@@ -6,3 +6,6 @@ Track your income and expenses easily
 # SITES: https://github.com/Carlos-CDM/Keibo-MoneyTracker
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54222536
+# REQUIRES: FUSE2 *EGL1 *GL1 *glib-2.0 *gpg-error Host_Libraries

@@ -6,3 +6,6 @@ A bare-bones editor for Typst files, with a bias for Right-to-Left editing
 # SITES: https://github.com/IgKh/katvan
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 85961208
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

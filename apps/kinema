@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thilinatlm/kinema
+# KIND: AppImage
+# SIZE: 142178808
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *jack *usb-1.0 *wayland-client *xcb-dri3 Host_Libraries

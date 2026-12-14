@@ -6,3 +6,6 @@ An open source fantasy computer made using LÖVE
 # SITES: https://liko-12.github.io/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5459944
+# REQUIRES: OpenGL FUSE2
