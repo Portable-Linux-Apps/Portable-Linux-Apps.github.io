@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wiktor-ek9/volcasm
+# KIND: AppImage
+# SIZE: 19085816
+# REQUIRES: *asound2 *pipewire-0.3 Host_Libraries

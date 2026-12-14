@@ -6,3 +6,6 @@ An aesthetically pleasing YouTube TUI written in Rust
 # SITES: https://github.com/Siriusmart/youtube-tui
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 19580192 19593775
+# REQUIRES: *mpv2 *sixel1 *xcb-xfixes Host_Libraries

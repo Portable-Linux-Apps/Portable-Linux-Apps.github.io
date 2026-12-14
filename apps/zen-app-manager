@@ -6,3 +6,6 @@ Zen App Manager is a modern and lightweight startup manager that lets you manage
 # SITES: https://github.com/d0ksan8/zen-app-manager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 81930744
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

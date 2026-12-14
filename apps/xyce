@@ -6,3 +6,6 @@ Xyce Parallel Electronic Simulator.
 # SITES: https://github.com/NyanCAD/Xyce-build
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 184571072
+# REQUIRES: FUSE2 *amd3 Host_Libraries

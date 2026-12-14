@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wahltho/xplane-737ng-maintenance-toolkit
+# KIND: AppImage
+# SIZE: 52206072
+# REQUIRES: *lttng-ust Host_Libraries

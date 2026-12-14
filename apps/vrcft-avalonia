@@ -6,3 +6,6 @@ Cross-platform VRCFaceTracking made with Avalonia.
 # SITES: https://github.com/dfgHiatus/VRCFaceTracking.Avalonia
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65869426
+# REQUIRES: *icudata68 *icuuc68 *lttng-ust Host_Libraries

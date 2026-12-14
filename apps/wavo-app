@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vladkens/wavo-app
+# KIND: AppImage
+# SIZE: 10430968
+# REQUIRES: *asound2 Host_Libraries

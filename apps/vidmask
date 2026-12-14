@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sodomak/vidmask
+# KIND: AppImage
+# SIZE: 247829696
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *Xft2 *Xss1 *avcodec58 *avdevice58 *avfilter7 *avformat58 *avutil56 *gdbm6 *glib-2.0 *gthread-2.0 *ncursesw6 *nsl2 *panelw6 *postproc55 *swresample3 *swscale5 *tirpc3 *v4l2 Host_Libraries

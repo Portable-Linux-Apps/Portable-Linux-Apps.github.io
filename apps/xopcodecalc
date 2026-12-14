@@ -6,3 +6,6 @@ Opcode calculator / ASM calculator.
 # SITES: https://github.com/horsicq/XOpcodeCalc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19721928
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

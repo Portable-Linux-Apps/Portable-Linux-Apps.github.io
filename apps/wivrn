@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/wivrn-appimage
+# KIND: AppImage
+# SIZE: 84741851
+# REQUIRES: OpenGL Vulkan

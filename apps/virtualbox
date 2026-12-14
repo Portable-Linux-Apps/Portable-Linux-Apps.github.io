@@ -12,3 +12,5 @@ VirtualBox is a powerful x86 and AMD64/Intel64 virtualization product for enterp
 # SITES: https://www.virtualbox.org
 # SOURCES: https://github.com/ivan-hc/VirtualBox-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 235608568

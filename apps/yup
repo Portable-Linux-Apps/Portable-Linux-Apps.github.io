@@ -6,3 +6,6 @@ Arch Linux AUR Helper with ncurses functionality and better searching and sortin
 # SITES: https://github.com/ericm/yup
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 7403496 7415888
+# REQUIRES: *alpm13 *formw6 *menuw6 *ncursesw6 *panelw6 Host_Libraries

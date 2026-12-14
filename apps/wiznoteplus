@@ -6,3 +6,6 @@
 # SITES: https://github.com/altairwei/WizNotePlus
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 116839616
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gpg-error *nss3 *nssutil3 *p11-kit Host_Libraries

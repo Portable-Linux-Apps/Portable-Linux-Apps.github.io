@@ -6,3 +6,6 @@ Controlled TCP-over-WebSocket forwarding tunnel.
 # SITES: https://github.com/XDSEC/WebSocketReflectorX
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29399544
+# REQUIRES: OpenGL Vulkan

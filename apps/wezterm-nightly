@@ -8,3 +8,6 @@ Ez's Terminal is a GPU-accelerated cross-platform terminal  emulator and multipl
 # SITES: https://wezfurlong.org/wezterm
 # SOURCES: https://github.com/wez/wezterm
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49105400
+# REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

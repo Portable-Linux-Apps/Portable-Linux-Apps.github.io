@@ -6,3 +6,6 @@ pixiv downloader
 # SITES: https://github.com/xiaoxigua-1/XPixiv
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 1581690 3661292
+# REQUIRES: *crypto11 *ssl11 Host_Libraries

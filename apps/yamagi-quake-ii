@@ -20,3 +20,5 @@ Commercial data files are required to run the supported game. These can be aquir
 # SITES: https://github.com/pkgforge-dev/Yamagi-Quake-II-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 24255600

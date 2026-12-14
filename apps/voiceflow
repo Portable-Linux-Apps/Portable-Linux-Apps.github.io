@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/infiniv/voiceflow
+# KIND: AppImage
+# SIZE: 910440952
+# REQUIRES: *EGL1 *GL1 *Qt6Pdf6 *Qt6Quick3DUtils6 *Qt6SerialPort6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *asound2 *drm2 *tcl9.0 *tcl9tk9.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

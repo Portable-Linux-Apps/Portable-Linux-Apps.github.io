@@ -6,3 +6,6 @@ Simple Open Source Video and Image Conventer.
 # SITES: https://github.com/cenullum/Yet-Another-Open-File-Converter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60942840
+# REQUIRES: OpenGL

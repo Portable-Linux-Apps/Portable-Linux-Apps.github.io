@@ -6,3 +6,5 @@ A cli tool to download private videos on vimeo. Written in golang.
 # SITES: https://github.com/akiomik/vimeo-dl
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 3225876 7595459

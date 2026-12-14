@@ -8,3 +8,6 @@ wxMedit is a cross-platform Text/Hex Editor, an improved  version of MadEdit.
 # SITES: http://wxmedit.github.io
 # SOURCES: https://github.com/VinnyVynce/wxMEdit.AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25167040
+# REQUIRES: FUSE2 *SM6 *com_err2 *gdk_pixbuf-2.0 *glib-2.0 *gobject-2.0 *p11-kit *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

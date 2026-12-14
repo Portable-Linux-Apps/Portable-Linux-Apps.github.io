@@ -6,3 +6,6 @@ A beautiful, private, local-first personal finance tracker. Investments, net wor
 # SITES: https://wealthfolio.app
 # SOURCES: https://github.com/afadil/wealthfolio
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 145291768
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/momentderek/warp-translation
+# KIND: AppImage
+# SIZE: 150766784
+# REQUIRES: FUSE2 *asound2 Host_Libraries

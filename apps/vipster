@@ -6,3 +6,6 @@ Visual periodic structure editor
 # SITES: https://github.com/sgsaenger/vipster
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94903688
+# REQUIRES: FUSE2 *EGL1 *GL1 *crypto11 *gdbm3 *gdbm_compat3 *glib-2.0 *gpg-error *ncursesw5 *panelw5 *readline6 *ssl11 *tcl8.6 *tinfo5 *tk8.6 Host_Libraries

@@ -6,3 +6,6 @@ An unofficial WhatsApp desktop application for Linux.
 # SITES: https://github.com/xeco23/WasIstLos
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 251065536
+# REQUIRES: FUSE2

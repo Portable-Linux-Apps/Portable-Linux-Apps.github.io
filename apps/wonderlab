@@ -6,3 +6,6 @@ A new generation Minecraft launcher.
 # SITES: https://github.com/Lunova-Studio/WonderLab.Override
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14120151
+# REQUIRES: FUSE2

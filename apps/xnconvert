@@ -6,3 +6,6 @@ A fast, powerful and free cross-platform batch image converter.
 # SITES: https://www.xnview.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 68196856
+# REQUIRES: *EGL1 *GL1 *Qt6WaylandEglClientHwIntegration6 *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *gdk-3 *gssapi_krb52 *gtk-3 *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

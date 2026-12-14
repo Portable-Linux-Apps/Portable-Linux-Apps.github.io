@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tylertms/vkrt
+# KIND: AppImage
+# SIZE: 111794680
+# REQUIRES: *vulkan1 Host_Libraries

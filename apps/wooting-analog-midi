@@ -6,3 +6,6 @@ Cross-platform virtual MIDI device for (Wooting) analog keyboards!
 # SITES: https://github.com/WootingKb/wooting-analog-midi
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73188544
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

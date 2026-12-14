@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arnoldsmith86/virtualtabletop
+# KIND: AppImage
+# SIZE: 68946424
+# REQUIRES: *c.musl-x86_641 Host_Libraries

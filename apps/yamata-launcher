@@ -6,3 +6,6 @@ A multi-platform game launcher designed to unify game catalogs, downloads, and l
 # SITES: https://github.com/Gr3gorywolf/Yamata-launcher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 122520768
+# REQUIRES: FUSE2

@@ -6,3 +6,6 @@ Graphical application for configuring your YubiKey over all USB transports.
 # SITES: https://www.yubico.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 116307136
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

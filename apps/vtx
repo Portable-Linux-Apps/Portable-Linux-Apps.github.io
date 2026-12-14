@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vtx-molecular-visualization/vtx
+# KIND: AppImage
+# SIZE: 210536952
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *XRes1 *Xaw7 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xinerama1 *Xmu6 *Xmuu1 *Xpm4 *Xrandr2 *Xss1 *Xt6 *Xtst6 *Xv1 *Xxf86vm1 *atomic1 *fontenc1 *gomp1 *wayland-client *wayland-cursor *wayland-server *xcb-composite *xcb-dri2 *xcb-dri3 *xcb-ewmh2 *xcb-glx *xcb-present *xcb-randr *xcb-res *xcb-sync1 *xcb-xfixes *xkbfile1 Host_Libraries

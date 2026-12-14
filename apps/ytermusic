@@ -6,3 +6,6 @@ An in terminal youtube music client with focus on privacy, simplicity and perfor
 # SITES: https://github.com/ccgauche/ytermusic
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 16514208 16522096
+# REQUIRES: *asound2 Host_Libraries

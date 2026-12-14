@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yuese-code/ysbrowser
+# KIND: AppImage
+# SIZE: 762907128
+# REQUIRES: *Qt5Core5 *Qt5Gui5 *Qt5Widgets5 *Qt6Core6 *Qt6Gui6 *Qt6Widgets6 *gbm1 Host_Libraries

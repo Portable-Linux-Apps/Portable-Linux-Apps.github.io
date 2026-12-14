@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jatinkrmalik/vocalinux
+# KIND: AppImage
+# SIZE: 110553592
+# REQUIRES: *asound2 *jack Host_Libraries

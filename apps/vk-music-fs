@@ -6,3 +6,6 @@ The program makes it possible to listen to the music from VK using your favorite
 # SITES: https://github.com/vodka2/vk-music-fs
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3544256
+# REQUIRES: FUSE2

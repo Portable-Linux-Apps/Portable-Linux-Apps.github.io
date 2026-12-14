@@ -6,3 +6,6 @@ A light websocket based proxy
 # SITES: https://github.com/Wooyme/Wsocks
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14044744
+# REQUIRES: FUSE2

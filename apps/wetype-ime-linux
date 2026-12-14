@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yu1745/wetype-ime-linux
+# KIND: AppImage
+# SIZE: 4315640
+# REQUIRES: *Fcitx5Core7 *Fcitx5Utils2 Host_Libraries

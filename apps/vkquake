@@ -6,3 +6,5 @@ Vulkan Quake game port based on QuakeSpasm.
 # SITES: https://github.com/Novum/vkQuake
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 9538040

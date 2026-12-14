@@ -6,3 +6,6 @@ An open-source 3D interface and server foundation that allows  for vast social, 
 # SITES: https://vircadia.com/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 760923328
+# REQUIRES: FUSE2 *GL1 *GLX *OpenGL *cups2 *drm2 *gdk-3 *gtk-3 *harfbuzz *mysqlclient21 *nss3 *nssutil3 *odbc2 *pango-1.0 *pq5 *sybdb5 *tiff5 *xcb-glx Host_Libraries

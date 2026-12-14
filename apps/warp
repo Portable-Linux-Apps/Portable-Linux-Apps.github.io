@@ -24,3 +24,6 @@ Features
 # SITES: https://github.com/pkgforge-dev/Warp-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 77689897
+# REQUIRES: OpenGL

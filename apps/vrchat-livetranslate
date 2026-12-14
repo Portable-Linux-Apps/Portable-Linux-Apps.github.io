@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nixi-agent/vrchat-livetranslate
+# KIND: AppImage
+# SIZE: 41998840
+# REQUIRES: *Xft2 *Xss1 Host_Libraries

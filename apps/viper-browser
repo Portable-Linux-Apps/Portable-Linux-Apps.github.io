@@ -6,3 +6,6 @@ Fast and lightweight Qt web browser
 # SITES: https://github.com/LeFroid/Viper-Browser
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 134868360
+# REQUIRES: FUSE2 *GL1 *asound2 *com_err2 *drm2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *harfbuzz *keyutils1 *nss3 *nssutil3 *p11-kit *pango-1.0 *pangocairo-1.0 Host_Libraries

@@ -6,3 +6,6 @@ Waydroid Helper is a graphical user interface application written in Python usin
 # SITES: https://github.com/ayasa520/waydroid-helper
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 82096531
+# REQUIRES: OpenGL

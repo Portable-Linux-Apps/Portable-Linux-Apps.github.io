@@ -4,4 +4,7 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rcaelers/workrave
+# KIND: AppImage
+# SIZE: 64399864
+# REQUIRES: *X11-xcb1 *fribidi *harfbuzz *wayland-client Host_Libraries
 

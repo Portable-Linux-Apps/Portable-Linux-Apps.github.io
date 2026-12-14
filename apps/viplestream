@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/finaltwinsen/viplestream
+# KIND: AppImage
+# SIZE: 124639736
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client *xcb-dri3 Host_Libraries

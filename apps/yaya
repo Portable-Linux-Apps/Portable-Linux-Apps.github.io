@@ -6,3 +6,6 @@ Yet Another Yahtzee-esque Application.
 # SITES: https://github.com/trixon/yaya
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 59341304
+# REQUIRES: Host_Libraries

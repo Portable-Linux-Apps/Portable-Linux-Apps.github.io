@@ -6,3 +6,6 @@ A challenging 2D motocross platform game, where physics play an important role.
 # SITES: https://github.com/xmoto/xmoto
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66618560
+# REQUIRES: FUSE2 *GL1 *asound2 *com_err2 *gpg-error *jack *wayland-client Host_Libraries

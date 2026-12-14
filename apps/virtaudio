@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sigmasd/virtaudio
+# KIND: AppImage
+# SIZE: 67372224
+# REQUIRES: FUSE2 *gbm1 *input10 Host_Libraries

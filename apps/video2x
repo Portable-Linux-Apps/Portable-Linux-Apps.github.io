@@ -6,3 +6,6 @@ A machine learning-based video super resolution and frame interpolation framewor
 # SITES: https://docs.video2x.org
 # SOURCES: https://github.com/k4yt3x/video2x
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 231232704
+# REQUIRES: FUSE2 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *vulkan1 *xcb-dri3 Host_Libraries

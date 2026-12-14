@@ -8,3 +8,6 @@ The original ZSNES project needs patches to build and is not maintained anymore.
 # SITES: https://github.com/pkgforge-dev/ZSNES-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 24621283
+# REQUIRES: OpenGL

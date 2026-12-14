@@ -12,3 +12,5 @@ WINE - Compatibility layer to run MS Windows apps and games on GNU/Linux.
 # SITES: https://www.winehq.org
 # SOURCES: https://github.com/mmtrt/WINE_AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 103122400

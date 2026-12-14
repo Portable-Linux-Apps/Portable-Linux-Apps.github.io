@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://gitlab.com/ayman707-ux/vysetvdownloads
+# KIND: AppImage
+# SIZE: 109529592
+# REQUIRES: *EGL1 *X11-xcb1 *asound2 *drm2 *epoxy *gbm1 *va-drm2 *va-wayland2 *va-x112 *va2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

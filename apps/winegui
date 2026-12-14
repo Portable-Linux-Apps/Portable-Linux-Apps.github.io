@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/winegui/winegui
+# KIND: AppImage
+# SIZE: 50641400
+# REQUIRES: *fribidi *harfbuzz *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ ELF file viewer/editor for Windows, Linux and MacOS.
 # SITES: https://github.com/horsicq/XELFViewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27934408
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

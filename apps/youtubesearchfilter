@@ -6,3 +6,6 @@ Do YouTube searches with (or without) a pre-filter from the Linux Bash command l
 # SITES: https://github.com/Lateralus138/YouTubeSearchFilter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 225320
+# REQUIRES: FUSE2

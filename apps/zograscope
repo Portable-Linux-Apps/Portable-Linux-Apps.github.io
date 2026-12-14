@@ -10,3 +10,6 @@ Zograscope is mainly a syntax-aware diff that also provides a number of addition
 # SITES: https://github.com/xaizek/zograscope
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17638592
+# REQUIRES: FUSE2

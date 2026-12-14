@@ -12,3 +12,5 @@ Unofficial Windows and Android versions are also available.
 # SITES: https://github.com/linuxmint/warpinator
 # SOURCES: https://github.com/pkgforge-dev/warpinator-appimage
 # BUTTONS: Android_Version::https://github.com/slowscript/warpinator-android Windows_Version::https://github.com/slowscript/warpinator-windows
+# KIND: AppImage
+# SIZE: 53671107

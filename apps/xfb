@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/netpack/xfb
+# KIND: AppImage
+# SIZE: 227662328
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *gpg-error *harfbuzz Host_Libraries

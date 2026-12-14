@@ -6,3 +6,6 @@ Xbox 360 Emulator Research Project, fork of the Xenia emulator, with the aim of 
 # SITES: https://github.com/has207/xenia-edge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32659960
+# REQUIRES: *ICE6 *SM6 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

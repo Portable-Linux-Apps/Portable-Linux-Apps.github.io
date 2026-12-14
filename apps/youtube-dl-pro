@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rishabh3354/youtube-dl-pro
+# KIND: AppImage
+# SIZE: 368011768
+# REQUIRES: *EGL1 *GL1 *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5Gamepad5 *Qt5Pdf5 *drm2 *gbm1 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *odbc2 *pq5 *pulse-mainloop-glib *speechd2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/algorisys-oss/yappynotes
+# KIND: AppImage
+# SIZE: 50293240
+# REQUIRES: *lttng-ust Host_Libraries

@@ -24,4 +24,6 @@ WE Manager downloads and updates the engine for you. Scene, video and web wallpa
 # SCREENSHOTS: WE_Manager_on_KDE_Plasma_with_a_running_wallpaper::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/36569f68f0196249.avif The_wallpaper_library::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/1407f7376378b4d3.avif Settings_of_one_wallpaper::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/668c55a5bb793e39.avif Playlists::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/46bac87ebc6f1cde.avif The_wallpaper_editor::https://pla-shots.mrcreamy112233.workers.dev/w/we-manager/1794a4f44106be04.avif
 # SITES: https://github.com/WallpaperEngineLover/we_manager
 # BUTTONS: Steam_setup_guide::https://steamcommunity.com/sharedfiles/filedetails/?id=3812271981 Engine::https://github.com/WallpaperEngineLover/linux-wallpaperengine-kde
-# REQUIRES: libfuse2 Wallpaper_Engine_on_Steam OpenGL_3.3
+# KIND: AppImage
+# SIZE: 125225464
+# REQUIRES: OpenGL_3.3 libfuse2 Wallpaper_Engine_on_Steam *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries

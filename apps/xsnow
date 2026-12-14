@@ -13,3 +13,6 @@ Features:
 # SITES: https://sourceforge.net/projects/xsnow
 # SOURCES: https://github.com/pkgforge-dev/Xsnow-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22694059
+# REQUIRES: OpenGL

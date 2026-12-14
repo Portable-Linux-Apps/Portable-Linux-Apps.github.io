@@ -32,3 +32,6 @@ This is an unofficial community AppImage. The official executable binaries are a
 # SITES: https://webcamoid.github.io
 # SOURCES: https://github.com/pkgforge-dev/Webcamoid-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 112313212
+# REQUIRES: OpenGL

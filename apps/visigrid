@@ -6,3 +6,6 @@ A fast, keyboard-first, local-only spreadsheet for people who care about flow.
 # SITES: https://visigrid.app
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46531776
+# REQUIRES: OpenGL Vulkan FUSE2

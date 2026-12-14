@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/the-nexi/yggtray
+# KIND: AppImage
+# SIZE: 332992
+# REQUIRES: FUSE2 *Qt5Core5 *Qt5Gui5 *Qt5Network5 *Qt5Widgets5 Host_Libraries

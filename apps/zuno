@@ -6,3 +6,6 @@ A desktop music client that integrates with YouTube Music for Windows, MacOS & L
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/z/zuno/1.avif https://pla-shots.mrcreamy112233.workers.dev/z/zuno/2.avif https://pla-shots.mrcreamy112233.workers.dev/z/zuno/3.avif https://pla-shots.mrcreamy112233.workers.dev/z/zuno/4.avif
 # SITES: https://zuno.fayzan.xyz
+# KIND: AppImage
+# SIZE: 104491512
+# REQUIRES: *asound2 Host_Libraries

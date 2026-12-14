@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/Webamp-Desktop-AppImage-Enhanced
+# KIND: AppImage
+# SIZE: 118559847
+# REQUIRES: OpenGL Vulkan

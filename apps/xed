@@ -17,3 +17,6 @@
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/x/xed/18fece345c008c30.avif https://pla-shots.mrcreamy112233.workers.dev/x/xed/4dadd9f6e2dd259f.avif
 # SITES: https://github.com/linuxmint/xed
 # SOURCES: https://github.com/pkgforge-dev/Xed-AppImage
+# KIND: AppImage
+# SIZE: 36349833
+# REQUIRES: OpenGL

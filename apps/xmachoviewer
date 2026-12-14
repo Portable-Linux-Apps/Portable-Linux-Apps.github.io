@@ -6,3 +6,6 @@ XMachOViewer is a Mach-O viewer.
 # SITES: https://github.com/horsicq/XMachOViewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25394888
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

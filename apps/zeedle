@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jordan-haidee/zeedle
+# KIND: AppImage
+# SIZE: 13355512
+# REQUIRES: *asound2 Host_Libraries

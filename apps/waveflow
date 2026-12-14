@@ -12,3 +12,6 @@ A desktop music player for the files you already own.
 # SCREENSHOTS: The_home_page::https://pla-shots.mrcreamy112233.workers.dev/w/waveflow/1c15bf92e37b3cd7.avif An_album_page::https://pla-shots.mrcreamy112233.workers.dev/w/waveflow/bce772c21324828f.avif The_full-screen_player_with_lyrics::https://pla-shots.mrcreamy112233.workers.dev/w/waveflow/b0afb01e72266560.avif The_tag_workshop::https://pla-shots.mrcreamy112233.workers.dev/w/waveflow/644b1db430d7ab9e.avif The_Liquid_skin::https://pla-shots.mrcreamy112233.workers.dev/w/waveflow/e69db224e3b237a0.avif
 # SITES: https://github.com/InstaZDLL/WaveFlow
 # BUTTONS: Website::https://waveflow.app
+# KIND: AppImage
+# SIZE: 199236088
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
