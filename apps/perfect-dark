@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/fgsfdsfgs/perfect_dark
 # SOURCES: https://github.com/pkgforge-dev/Perfect-Dark-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18968449
+# REQUIRES: OpenGL

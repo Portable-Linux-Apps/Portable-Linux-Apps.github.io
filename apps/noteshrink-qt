@@ -6,3 +6,6 @@ Qt GUI for noteshrink.py with preview and pre-processing options.
 # SITES: https://github.com/clapautius/noteshrink-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 80150568
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

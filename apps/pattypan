@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/yarl/pattypan
 # SOURCES: https://github.com/pkgforge-dev/pattypan-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 154821154
+# REQUIRES: Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nota-daw/nota
+# KIND: AppImage
+# SIZE: 74459640
+# REQUIRES: *asound2 *lttng-ust Host_Libraries

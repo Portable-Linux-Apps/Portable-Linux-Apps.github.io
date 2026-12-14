@@ -74,3 +74,6 @@ A copy of DOOM, DOOM II, Final DOOM, Freedoom, Hacx, REKKR, or Chex Quest is req
 # SITES: https://github.com/pkgforge-dev/Odamex-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43674239
+# REQUIRES: OpenGL

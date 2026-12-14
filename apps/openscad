@@ -6,3 +6,6 @@ The Programmers Solid 3D CAD Modeller
 # SITES: https://github.com/openscad/openscad
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84191736
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

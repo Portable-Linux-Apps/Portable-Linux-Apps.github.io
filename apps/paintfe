@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kylejckson/PaintFE
+# KIND: AppImage
+# SIZE: 58370552
+# REQUIRES: *fribidi *gpg-error *harfbuzz *lttng-ust *wayland-client Host_Libraries

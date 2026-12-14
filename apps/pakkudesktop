@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/juraj-hrivnak/pakkudesktop
+# KIND: AppImage
+# SIZE: 102974050
+# REQUIRES: FUSE2 Host_Libraries

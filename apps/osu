@@ -6,3 +6,6 @@ A free-to-win rhythm game. Rhythm is just a click away! The future of osu! and t
 # SITES: https://github.com/ppy/osu
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 191453688
+# REQUIRES: *lttng-ust Host_Libraries

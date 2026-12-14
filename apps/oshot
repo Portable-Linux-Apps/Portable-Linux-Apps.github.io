@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/toni500github/oshot
+# KIND: AppImage
+# SIZE: 14760440
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

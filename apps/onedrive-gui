@@ -6,3 +6,6 @@ A simple GUI for OneDrive Linux client, with multi-account support.
 # SITES: https://github.com/bpozdena/OneDriveGUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60101824
+# REQUIRES: OpenGL FUSE2

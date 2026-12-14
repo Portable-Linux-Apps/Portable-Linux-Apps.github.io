@@ -6,3 +6,6 @@ Network utility for sending / receiving TCP, UDP, SSL, HTTP
 # SITES: https://github.com/dannagle/PacketSender
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28830200
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

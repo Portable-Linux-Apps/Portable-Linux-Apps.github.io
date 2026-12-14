@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ofs69/ofs-ng
+# KIND: AppImage
+# SIZE: 200526328
+# REQUIRES: *lttng-ust Host_Libraries

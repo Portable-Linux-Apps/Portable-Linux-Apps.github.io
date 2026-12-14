@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/schollz/oooooooo
+# KIND: AppImage
+# SIZE: 10454208
+# REQUIRES: FUSE2 *mp3lame *mpg123 Host_Libraries

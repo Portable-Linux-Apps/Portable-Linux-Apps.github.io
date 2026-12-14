@@ -6,3 +6,6 @@ Application for learning musical score notation
 # SITES: https://nootka.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69657792
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *gpg-error *jack Host_Libraries

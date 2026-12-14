@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/themuffinator/openq4
+# KIND: AppImage
+# SIZE: 849463800
+# REQUIRES: *GL1 *asound2 Host_Libraries

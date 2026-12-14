@@ -6,3 +6,6 @@ Pencil2D is an easy, intuitive tool to make 2D hand-drawn  animations. Pencil2D 
 # SITES: https://github.com/pencil2d/pencil
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60471800
+# REQUIRES: *GL1 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *jack *usb-1.0 Host_Libraries

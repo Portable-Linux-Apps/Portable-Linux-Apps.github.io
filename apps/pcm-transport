@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/andreyberestov/pcm-transport
+# KIND: AppImage
+# SIZE: 61422072
+# REQUIRES: *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

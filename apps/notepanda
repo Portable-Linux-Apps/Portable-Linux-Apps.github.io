@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ChungZH/notepanda
+# KIND: AppImage
+# SIZE: 32382664
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error *keyutils1 Host_Libraries

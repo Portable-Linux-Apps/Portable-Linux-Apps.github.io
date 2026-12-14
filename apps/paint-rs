@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/daijro/paint.rs
+# KIND: AppImage
+# SIZE: 136301048
+# REQUIRES: *cairo2 *glib-2.0 *gobject-2.0 *harfbuzz *lttng-ust *pango-1.0 *pangocairo-1.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/svengdk/openburningsuite
+# KIND: AppImage
+# SIZE: 39852536
+# REQUIRES: *lttng-ust Host_Libraries

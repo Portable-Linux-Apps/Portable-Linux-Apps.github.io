@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/OpenSWE1R/openswe1r
 # SOURCES: https://github.com/pkgforge-dev/OpenSWE1R-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20316513
+# REQUIRES: OpenGL

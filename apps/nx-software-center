@@ -8,3 +8,6 @@ NX Software Center. A GUI to install and manage AppImages.
 # SITES: https://github.com/Nitrux/nx-software-center
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 82441408
+# REQUIRES: FUSE2 *gpgme11 Host_Libraries

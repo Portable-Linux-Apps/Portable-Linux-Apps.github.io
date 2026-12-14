@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://openclaw.ai
+# KIND: AppImage
+# SIZE: 545679864
+# REQUIRES: *wayland-cursor Host_Libraries

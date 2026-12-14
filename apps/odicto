@@ -6,3 +6,6 @@ An offline English dictionary app for desktop.
 # SITES: https://github.com/aandrew-me/odicto
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 78456000
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

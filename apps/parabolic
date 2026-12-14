@@ -12,3 +12,6 @@
 # SITES: https://github.com/pkgforge-dev/Parabolic-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 71258103
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/devopsnextgenx/open-bc
+# KIND: AppImage
+# SIZE: 101870072
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *harfbuzz Host_Libraries

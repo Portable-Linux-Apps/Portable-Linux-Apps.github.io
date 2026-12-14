@@ -6,3 +6,6 @@ A utility to compress PDF documentas based on Ghostscript and YAD.
 # SITES: https://github.com/moonline/Utility.PdfCompress
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54699200
+# REQUIRES: FUSE2

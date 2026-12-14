@@ -9,3 +9,6 @@ extending it with new features.
 # SITES: https://github.com/pkgforge-dev/OpenTTD-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66464925
+# REQUIRES: Host_Libraries

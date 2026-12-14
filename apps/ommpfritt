@@ -6,3 +6,6 @@ Semantic, procedural, non-destructive vector modelling.
 # SITES: https://github.com/pasbi/ommpfritt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 106210496
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *harfbuzz Host_Libraries

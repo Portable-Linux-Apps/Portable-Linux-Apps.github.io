@@ -8,3 +8,6 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig,  Creality,
 # SITES: https://github.com/OrcaSlicer/OrcaSlicer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 207411704
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *ffi8 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *harfbuzz *javascriptcoregtk-4.1 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *secret-1 *soup-3.0 *wayland-client *wayland-egl1 *wayland-server *webkit2gtk-4.1 Host_Libraries

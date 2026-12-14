@@ -4,4 +4,7 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/notepadqq/notepadqq
+# KIND: AppImage
+# SIZE: 124205560
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries
 

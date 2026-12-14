@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ksharindam/pdf-bunny
+# KIND: AppImage
+# SIZE: 33991160
+# REQUIRES: *GL1 *ICE6 *SM6 *X11-xcb1 *gpg-error *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ A professional and universal remastering tool for all major distributions.
 # SITES: https://github.com/pieroproietti/penguins-eggs
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 105043136
+# REQUIRES: FUSE2 *devmapper1021 Host_Libraries

@@ -6,3 +6,6 @@ Open source RGB lighting control that doesn't depend on manufacturer software.
 # SITES: https://openrgb.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37528768
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *harfbuzz *usb-1.0 Host_Libraries

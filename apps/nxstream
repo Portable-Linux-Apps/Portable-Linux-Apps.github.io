@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/burlone0/nxstream
+# KIND: AppImage
+# SIZE: 94296568
+# REQUIRES: *Xcursor1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *Xss1 *Xxf86vm1 *asound2 *decor-0 *drm2 *gbm1 *harfbuzz *jpeg8 *pulse *tiff5 *wayland-client *wayland-cursor *wayland-egl1 *webp7 Host_Libraries

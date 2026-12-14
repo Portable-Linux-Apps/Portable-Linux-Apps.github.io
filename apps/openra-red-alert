@@ -8,3 +8,6 @@ Open Source real-time strategy game engine for early Westwood games such  as Com
 # SITES: https://www.openra.net/
 # SOURCES: https://github.com/OpenRA/OpenRA
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48130552
+# REQUIRES: *lttng-ust Host_Libraries

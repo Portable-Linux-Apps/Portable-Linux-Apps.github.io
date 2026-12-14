@@ -6,3 +6,6 @@ Openterface Mini-KVM.
 # SITES: https://github.com/TechxArtisanStudio/Openterface_QT
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55998968
+# REQUIRES: *X11-xcb1 *gbm1 *gpg-error Host_Libraries

@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/KScl/opentyrian2000
 # SOURCES: https://github.com/pkgforge-dev/OpenTyrian2000-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22691239
+# REQUIRES: OpenGL

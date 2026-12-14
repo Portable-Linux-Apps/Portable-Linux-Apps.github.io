@@ -6,3 +6,6 @@ Open-source client for Old School RuneScape with more functionality  and less re
 # SITES: https://github.com/open-osrs/launcher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47321064
+# REQUIRES: FUSE2

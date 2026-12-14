@@ -6,3 +6,5 @@ A simple and fast package manager for the Fish shell written in Rust.
 # SITES: https://github.com/joseluisq/paket
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 598125 1301255

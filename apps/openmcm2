@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/crspytopgn/openmcm2
+# KIND: AppImage
+# SIZE: 32721400
+# REQUIRES: *asound2 Host_Libraries

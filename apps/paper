@@ -6,3 +6,6 @@ A CLI Tool to set a random wallpaper from Unsplash.com
 # SITES: https://github.com/anupam-git/paper
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14813112
+# REQUIRES: FUSE2 *glib-2.0 Host_Libraries

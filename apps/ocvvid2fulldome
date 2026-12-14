@@ -6,3 +6,6 @@ Take flat videos, distort them to fit fulldome masters (180 degree fisheye proje
 # SITES: https://github.com/hn-88/OCVvid2fulldome
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94659776
+# REQUIRES: FUSE2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *usb-1.0 *wayland-client Host_Libraries

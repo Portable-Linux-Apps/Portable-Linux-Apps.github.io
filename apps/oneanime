@@ -6,3 +6,6 @@ A clean, ad-free anime viewing app. A third-party client for Anime1 with subtitl
 # SITES: https://github.com/Predidit/oneAnime
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 60717560
+# REQUIRES: *EGL1 *X11-xcb1 *asound2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *xcb-dri3 Host_Libraries

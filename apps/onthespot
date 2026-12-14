@@ -6,3 +6,6 @@ A GUI music downloader for Apple Music, Bandcamp, Deezer, Qobuz, Spotify, Tidal,
 # SITES: https://github.com/justin025/onthespot
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 129706488
+# REQUIRES: *EGL1 *GL1 *Qt63DAnimation6 *Qt63DCore6 *Qt63DExtras6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6EglFsKmsSupport6 *Qt6QmlCompiler6 *Qt6QmlCore6 *Qt6QmlLocalStorage6 *Qt6QmlNetwork6 *Qt6QmlXmlListModel6 *Qt6Quick3DParticleEffects6 *Qt6QuickControls2FluentWinUI3StyleImpl6 *Qt6QuickShapesDesignHelpers6 *Qt6QuickVectorImageHelpers6 *Qt6Scxml6 *Qt6WebEngineCore6 *Qt6WebEngineQuick6 *Qt6WebView6 *Qt6WebViewQuick6 *SDL2-2.0 *X11-xcb1 *Xrandr2 *atk-1.0 *avcodec60 *avdevice60 *avfilter9 *avformat60 *avutil58 *cairo-gobject2 *cairo2 *clntsh231 *com_err2 *cups2 *drm2 *fbclient2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gthread-2.0 *gtk-3 *harfbuzz *k5crypto3 *krb53 *krb5support *mimerapi *mysqlclient21 *odbc2 *pango-1.0 *pangocairo-1.0 *pcsclite1 *postproc57 *pq5 *pulse *speechd2 *swresample4 *swscale7 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

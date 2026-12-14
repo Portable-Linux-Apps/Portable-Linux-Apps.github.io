@@ -10,3 +10,6 @@ It is a frontend for pikepdf.
 # SITES: https://github.com/pkgforge-dev/PDF-Arranger-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 75535364
+# REQUIRES: OpenGL

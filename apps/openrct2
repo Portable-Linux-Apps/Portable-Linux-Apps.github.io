@@ -6,3 +6,6 @@ OpenRCT2 is an open-source re-implementation of RollerCoaster Tycoon 2 (RCT2), e
 # SITES: https://openrct2.org
 # SOURCES: https://github.com/pkgforge-dev/OpenRCT2-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 113478136
+# REQUIRES: *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

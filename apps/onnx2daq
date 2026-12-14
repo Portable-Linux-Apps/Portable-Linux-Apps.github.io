@@ -6,3 +6,6 @@ DNNLibrary is a wrapper of NNAPI ("DNNLibrary" is for "daquexian's NNAPI library
 # SITES: https://github.com/JDAI-CV/DNNLibrary
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1056744
+# REQUIRES: FUSE2

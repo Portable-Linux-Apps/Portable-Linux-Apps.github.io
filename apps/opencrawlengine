@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/savannah-i-g/opencrawlengine
+# KIND: AppImage
+# SIZE: 9628152
+# REQUIRES: *OpenGL *com_err2 Host_Libraries

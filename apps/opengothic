@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Try/OpenGothic
 # SOURCES: https://github.com/pkgforge-dev/opengothic-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25538497
+# REQUIRES: Vulkan

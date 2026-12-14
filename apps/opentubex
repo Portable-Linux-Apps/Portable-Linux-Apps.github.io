@@ -13,3 +13,6 @@ OpenTubeX is an open-source, privacy-focused YouTube client. Watch videos withou
 # SITES: https://opentubex.org https://github.com/OpenTubeX/OpenTubeX
 # SOURCES: https://github.com/OpenTubeX/OpenTubeX
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 151105250
+# REQUIRES: OpenGL Vulkan

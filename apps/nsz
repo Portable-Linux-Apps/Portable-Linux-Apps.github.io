@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/nicoboss/nsz
 # SOURCES: https://github.com/pkgforge-dev/NSZ-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47598979
+# REQUIRES: OpenGL

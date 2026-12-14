@@ -6,3 +6,6 @@ OpenMW is an open-source open-world RPG game engine that supports playing Morrow
 # SITES: https://github.com/OpenMW/openmw
 # SOURCES: 
 # BUTTONS: 
+# KIND: Script
+# SIZE: 94444356 266573210
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *Xinerama1 *Xrandr2 *drm2 *gbm1 *gssapi_krb52 *input10 *mtdev1 *wayland-client *wayland-cursor *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/openmouse-project/openmouse-bridge
+# KIND: AppImage
+# SIZE: 62405112
+# REQUIRES: OpenGL Vulkan

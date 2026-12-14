@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pingw33n/openrb-338
+# KIND: AppImage
+# SIZE: 19483128
+# REQUIRES: *asound2 Host_Libraries

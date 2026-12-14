@@ -6,3 +6,6 @@ Manage your Nitrokey devices
 # SITES: https://github.com/Nitrokey/nitrokey-app
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30351336
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz *usb-1.0 Host_Libraries

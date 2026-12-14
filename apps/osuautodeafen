@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/aerodite/osuautodeafen
+# KIND: AppImage
+# SIZE: 25106936
+# REQUIRES: *Xinerama1 *Xt6 *Xtst6 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kataglyphis/omniaccelerant
+# KIND: AppImage
+# SIZE: 49940984
+# REQUIRES: *gtk-3 Host_Libraries

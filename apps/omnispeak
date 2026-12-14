@@ -6,3 +6,6 @@ An open-source re-implementation of "Commander Keen in Goodbye Galaxy".
 # SITES: https://github.com/mantralunar/omnispeak
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1340608
+# REQUIRES: FUSE2 *GL1 Host_Libraries

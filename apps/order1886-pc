@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lxnis/order1886-pc
+# KIND: AppImage
+# SIZE: 172435960
+# REQUIRES: *X11-xcb1 *Xfixes3 *drm2 *ffi8 *vulkan1 *xcb-dri3 Host_Libraries

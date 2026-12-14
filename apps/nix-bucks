@@ -6,3 +6,6 @@ A money tracker: Your income and expenses at your control
 # SITES: https://github.com/margual56/nix-bucks
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94831808
+# REQUIRES: FUSE2 *EGL1 *GLX *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *p11-kit *thai Host_Libraries

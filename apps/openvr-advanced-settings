@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jotaqc/openvr-advanced-settings
+# KIND: AppImage
+# SIZE: 37627072
+# REQUIRES: FUSE2 *GL1 *gpg-error Host_Libraries

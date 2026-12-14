@@ -6,3 +6,6 @@ Note taking with react + rust. For windows, mac and linux.
 # SITES: https://github.com/ruralad/notedown
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 74761408
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

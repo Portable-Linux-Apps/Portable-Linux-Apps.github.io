@@ -36,3 +36,5 @@ Note: The udev rules found in the GitHub repository need to be installed for the
 # SITES: https://github.com/pkgforge-dev/Oversteer-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 70281614

@@ -6,3 +6,6 @@ Desktop bitcoin wallet with multisig, hardware, nfc and air-gapped key support.
 # SITES: https://github.com/nunchuk-io/nunchuk-desktop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 224791202
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *xcb-dri3 Host_Libraries

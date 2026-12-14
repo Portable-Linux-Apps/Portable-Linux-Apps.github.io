@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/denysfizer/openvpn-gui-linux
+# KIND: AppImage
+# SIZE: 10167488
+# REQUIRES: FUSE2 Host_Libraries

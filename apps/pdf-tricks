@@ -16,3 +16,6 @@ In recent versions of ImageMagick has been added a security policy that blocks m
 # SITES: https://github.com/pkgforge-dev/PDF-Tricks-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 51420522
+# REQUIRES: OpenGL
