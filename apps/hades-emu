@@ -6,3 +6,6 @@
 # SITES: https://github.com/hades-emu/Hades
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43226541
+# REQUIRES: FUSE2 *wayland-egl1 Host_Libraries

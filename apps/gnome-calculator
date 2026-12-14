@@ -25,3 +25,6 @@ number bases.
 # SITES: https://github.com/pkgforge-dev/Gnome-Calculator-Appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34300868
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/xxanqw/gtasa-open-downgrader
+# KIND: AppImage
+# SIZE: 27724280
+# REQUIRES: *GL1 *wayland-client Host_Libraries

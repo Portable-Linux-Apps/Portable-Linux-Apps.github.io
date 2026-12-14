@@ -23,3 +23,6 @@ This script provides both the official portable build and the unofficial AppImag
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/g/godot/1.avif
 # SITES: https://github.com/godotengine/godot https://godotengine.org
 # SOURCES: https://github.com/pkgforge-dev/Godot-AppImage
+# KIND: Binary
+# SIZE: 66987858 138934563
+# REQUIRES: *Xcursor1 *wayland-client Host_Libraries

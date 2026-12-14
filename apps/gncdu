@@ -6,3 +6,5 @@ Implements NCurses Disk Usage(ncdu) with golang
 # SITES: https://github.com/bastengao/gncdu
 # SOURCES: 
 # BUTTONS: 
+# KIND: Static Binary
+# SIZE: 4261012 4274898

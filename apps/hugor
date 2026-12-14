@@ -6,3 +6,6 @@ A cross-platform, multimedia interpreter for Hugo adventure games.
 # SITES: https://github.com/realnc/hugor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32052137
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *asound2 *gpg-error Host_Libraries

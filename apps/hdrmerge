@@ -6,3 +6,6 @@ Merge several raw images into a single DNG raw image with high dynamic
 # SITES: https://github.com/jcelaya/hdrmerge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33738728
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *atk-1.0 *cairo-gobject2 *com_err2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gpg-error *gtk-3 *pango-1.0 *pangocairo-1.0 Host_Libraries

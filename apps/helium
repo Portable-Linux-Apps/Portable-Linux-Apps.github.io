@@ -21,3 +21,6 @@ Helium never gets in your way and removes most of the noise on all web pages, so
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/h/helium/1.avif https://pla-shots.mrcreamy112233.workers.dev/h/helium/2.avif https://pla-shots.mrcreamy112233.workers.dev/h/helium/3.avif https://pla-shots.mrcreamy112233.workers.dev/h/helium/4.avif
 # SITES: https://github.com/imputnet/helium-linux
 # SOURCES: https://github.com/pkgforge-dev/Helium-Browser-AppImage-Enhanced
+# KIND: AppImage
+# SIZE: 175524344
+# REQUIRES: *Qt5Core5 *Qt5Gui5 *Qt5Widgets5 *Qt6Core6 *Qt6Gui6 *Qt6Widgets6 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries

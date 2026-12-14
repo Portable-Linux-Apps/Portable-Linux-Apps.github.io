@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/monscriser/hydrothunderport
+# KIND: AppImage
+# SIZE: 27023864
+# REQUIRES: *X11-xcb1 *vulkan1 *wayland-client Host_Libraries

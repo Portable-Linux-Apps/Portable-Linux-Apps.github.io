@@ -6,3 +6,6 @@ A simple, fast, and secure cross-platform database management tool with Helix or
 # SITES: https://github.com/MCB-SMART-BOY/Gridix
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 16778432
+# REQUIRES: FUSE2

@@ -6,3 +6,6 @@ Advanced Gtk+ Sequencer is a tree based audio processing engine released under t
 # SITES: https://github.com/gsequencer/gsequencer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 168860152
+# REQUIRES: *EGL1 *GL1 *MateCORBA-2 *Xft2 *avif15 *crypt2 *cups2 *curl4 *drm2 *gbm1 *gconf-24 *gettextlib-0.22 *gettextsrc-0.22 *glibmm-2.41 *gnutls30 *gthread-2.0 *gudev-1.0 *gvfscommon *icui18n73 *json-glib-1.0 *mateconf-24 *ncursesw6 *plc4 *pulsecommon-16.1 *samplerate *sharpyuv *sigc-2.0 *textstyle *va-drm2 *va2 *xfce4util7 *xfconf-03 Host_Libraries

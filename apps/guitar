@@ -6,3 +6,6 @@ Graphical git client
 # SITES: https://github.com/soramimi/Guitar
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28513472
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

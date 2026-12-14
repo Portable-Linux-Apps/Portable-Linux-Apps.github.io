@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tapiab/heimdall
+# KIND: AppImage
+# SIZE: 115833336
+# REQUIRES: *fribidi Host_Libraries

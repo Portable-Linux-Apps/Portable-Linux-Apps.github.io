@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bnorthern42/gridlock
+# KIND: AppImage
+# SIZE: 59214328
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

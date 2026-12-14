@@ -14,3 +14,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Gwenview-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65922493
+# REQUIRES: OpenGL

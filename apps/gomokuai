@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/iamlinxuhan/gomokuai
+# KIND: AppImage
+# SIZE: 54659576
+# REQUIRES: *EGL1 *GL1 *Qt6EglFSDeviceIntegration6 *Qt6EglFsKmsSupport6 *Qt6Svg6 *drm2 *glib-2.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

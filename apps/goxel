@@ -6,3 +6,6 @@ Free and Open Source 3D Voxel Editor.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/g/goxel/1.avif
 # SITES: https://github.com/guillaumechereau/goxel
+# KIND: AppImage
+# SIZE: 3892416
+# REQUIRES: FUSE2 *GL1 *gpg-error Host_Libraries

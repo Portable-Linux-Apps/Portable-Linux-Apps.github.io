@@ -6,3 +6,6 @@ A simple research-oriented image viewer with an emphasis on examining and compar
 
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://wkjarosz.github.io/hdrview/
+# KIND: AppImage
+# SIZE: 19573240
+# REQUIRES: *gpg-error *wayland-client Host_Libraries

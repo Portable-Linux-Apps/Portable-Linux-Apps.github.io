@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gurutejareddy-04/googlephotos-takeoutrestorer-rust
+# KIND: AppImage
+# SIZE: 28809720
+# REQUIRES: *fribidi *gpg-error *harfbuzz Host_Libraries

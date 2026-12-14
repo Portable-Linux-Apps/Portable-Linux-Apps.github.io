@@ -6,3 +6,6 @@ GOverlay is an opensource project that aims to create a Graphical UI to help man
 # SITES: https://github.com/benjamimgois/goverlay
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65099599
+# REQUIRES: OpenGL

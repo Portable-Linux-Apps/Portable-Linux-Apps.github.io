@@ -10,3 +10,5 @@ Gnumeric is an open-source spreadsheet program. Gnumeric and its source  code ar
 # SITES: http://www.gnumeric.org
 # SOURCES: https://github.com/ivan-hc/Gnumeric-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 80157176

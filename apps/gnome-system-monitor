@@ -13,3 +13,6 @@ Features:
 # SITES: https://gitlab.gnome.org/GNOME/gnome-system-monitor https://apps.gnome.org/SystemMonitor
 # SOURCES: https://github.com/pkgforge-dev/Gnome-System-Monitor-AppImage https://github.com/ivan-hc/GNOME3-appimages
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35446267
+# REQUIRES: OpenGL

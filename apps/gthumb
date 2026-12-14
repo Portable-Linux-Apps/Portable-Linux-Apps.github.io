@@ -28,3 +28,6 @@ for images and save the result as a catalog.
 # SITES: https://github.com/pkgforge-dev/gThumb-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56480107
+# REQUIRES: Host_Libraries
