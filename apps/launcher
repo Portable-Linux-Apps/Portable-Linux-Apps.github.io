@@ -6,3 +6,6 @@ Generic aplicaciones launcher
 # SITES: https://github.com/martinribelotta/launcher
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22392872
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

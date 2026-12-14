@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rhettus/immage
+# KIND: AppImage
+# SIZE: 264264184
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *drm2 *gbm1 *harfbuzz Host_Libraries

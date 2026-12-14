@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wolfgangwarehaus/jellytoast
+# KIND: AppImage
+# SIZE: 198445560
+# REQUIRES: *EGL1 *GL1 *Qt6Pdf6 *Qt6QmlDesignSupport6 *Qt6QmlXmlListModel6 *Qt6Quick3DUtils6 *Qt6QuickControls2Fusion6 *X11-xcb1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

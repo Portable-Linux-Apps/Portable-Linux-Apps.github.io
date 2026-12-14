@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/l/libreremoteplay/b99c4849cd10557d.avif
 # SITES: https://github.com/piterweb/libreremoteplay
+# KIND: AppImage
+# SIZE: 104446456
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

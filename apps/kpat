@@ -8,3 +8,5 @@ A relaxing solitaire game. Arrange the cards in a certain order, either by  the 
 # SITES: https://apps.kde.org
 # SOURCES: https://github.com/pkgforge-dev/KPatience-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73121345

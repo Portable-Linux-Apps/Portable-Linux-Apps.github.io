@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/k/kurobayomi/9afbfa4b63f59b0e.avif https://pla-shots.mrcreamy112233.workers.dev/k/kurobayomi/9bca103357d09034.avif https://pla-shots.mrcreamy112233.workers.dev/k/kurobayomi/5c4608a57f2c8f0b.avif https://pla-shots.mrcreamy112233.workers.dev/k/kurobayomi/9cb06f5650b8bbf4.avif
 # SITES: https://github.com/kurobayomi/kurobayomi
+# KIND: AppImage
+# SIZE: 116337144
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *xcb-dri3 Host_Libraries

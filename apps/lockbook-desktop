@@ -6,3 +6,6 @@ The private, polished note-taking platform.
 # SITES: https://github.com/lockbook/lockbook
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 196256208 196260403
+# REQUIRES: Host_Libraries

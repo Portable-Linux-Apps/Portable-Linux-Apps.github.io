@@ -6,3 +6,6 @@ Sega Genesis, Sega CD, SNES, Master System, Game Gear emulator (GUI).
 # SITES: https://github.com/jsgroth/jgenesis
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13183480
+# REQUIRES: Host_Libraries

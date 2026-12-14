@@ -8,3 +8,5 @@ from DVD (including DVD menus, titles, chapters, etc.), VCD, or a file.
 # SITES: https://github.com/pkgforge-dev/kaffeine-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 97455649

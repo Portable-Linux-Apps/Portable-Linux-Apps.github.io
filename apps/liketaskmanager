@@ -6,3 +6,6 @@ LikeTaskManager is a Qt based, self-contained (AppImage) process monitor that mi
 # SITES: https://github.com/rejuce/LikeTaskManager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 64322040
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

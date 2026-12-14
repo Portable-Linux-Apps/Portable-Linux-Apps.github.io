@@ -8,3 +8,5 @@ Uncover all the squares without triggering a mine. A classic Minesweeper game.
 # SITES: https://apps.kde.org
 # SOURCES: https://github.com/pkgforge-dev/KMines-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 67700035

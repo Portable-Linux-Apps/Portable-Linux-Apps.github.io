@@ -12,3 +12,6 @@ Krita is a professional FREE and open source painting program. It is made by art
 # SITES: https://krita.org
 # SOURCES: https://cdn.kde.org/ci-builds/graphics/krita/master/linux
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 380713464
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/strobotti/linkquisition
+# KIND: AppImage
+# SIZE: 50235896
+# REQUIRES: *GL1 *wayland-client Host_Libraries

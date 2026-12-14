@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hyant4/knack-ii-pc-port
+# KIND: AppImage
+# SIZE: 276773368
+# REQUIRES: *vulkan1 Host_Libraries

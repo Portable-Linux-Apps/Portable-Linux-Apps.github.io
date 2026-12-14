@@ -8,3 +8,5 @@ Remove all the stacked tiles from the board by finding each tile's pair as  fast
 # SITES: https://apps.kde.org
 # SOURCES: https://github.com/pkgforge-dev/KMahjongg-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56617114

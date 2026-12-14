@@ -6,3 +6,6 @@ Tool to generate normal, specular, occlussion and parallax maps for 2D
 # SITES: https://github.com/azagaya/laigter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35932664
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A challenging pentomino puzzle.
 # SITES: https://github.com/ElTh0r0/iqpuzzle
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33876472
+# REQUIRES: *GL1 *harfbuzz Host_Libraries

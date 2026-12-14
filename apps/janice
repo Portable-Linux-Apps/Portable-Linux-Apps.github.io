@@ -6,3 +6,6 @@ A desktop app for viewing large JSON files.
 # SITES: https://github.com/ErikKalkoken/janice
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 11926008
+# REQUIRES: *GL1 Host_Libraries

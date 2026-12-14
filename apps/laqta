@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/etherll/laqta
+# KIND: AppImage
+# SIZE: 29526520
+# REQUIRES: *gbm1 *pipewire-0.3 Host_Libraries

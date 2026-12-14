@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jooapa/jammer
+# KIND: AppImage
+# SIZE: 36481528
+# REQUIRES: *Xinerama1 *Xt6 *Xtst6 Host_Libraries

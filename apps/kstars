@@ -26,3 +26,5 @@ Astronomical Catalogs:
 # SITES: https://github.com/pkgforge-dev/kstars-appimage
 # SOURCES: https://github.com/pkgforge-dev/kstars-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 122361808

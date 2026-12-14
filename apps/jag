@@ -6,3 +6,6 @@ Jag - program for telemetry veiwing
 # SITES: https://github.com/seleznevae/jag
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19541328
+# REQUIRES: FUSE2 *ICE6 *SM6 *glib-2.0 *gobject-2.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/izum-vinipuhov/izum-storyflow
+# KIND: AppImage
+# SIZE: 154620212
+# REQUIRES: *webkit2gtk-4.1 Host_Libraries

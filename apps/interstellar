@@ -6,3 +6,6 @@ An app for Mbin/Lemmy/PieFed, connecting you to the fediverse.
 # SITES: https://github.com/jwr1/interstellar
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 93397341
+# REQUIRES: OpenGL

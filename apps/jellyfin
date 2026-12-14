@@ -8,3 +8,6 @@ Jellyfin is the volunteer-built media solution that puts you in control  of your
 # SITES: https://jellyfin.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: Portable Bundle
+# SIZE: 113075397 239290170
+# REQUIRES: *lttng-ust Host_Libraries

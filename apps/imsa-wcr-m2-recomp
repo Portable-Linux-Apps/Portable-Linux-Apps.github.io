@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rsantos722/imsa-wcr-m2-recomp
+# KIND: AppImage
+# SIZE: 38603256
+# REQUIRES: *OpenGL *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

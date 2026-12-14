@@ -14,3 +14,6 @@ This is an unofficial community AppImage packaging, not affiliated with or endor
 # SITES: https://github.com/pkgforge-dev/Kega-Fusion-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 88337600
+# REQUIRES: Host_Libraries

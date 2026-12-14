@@ -6,3 +6,6 @@ FREE, open source and cross-platform Data Visualization and Analysis software ac
 # SITES: https://labplot.kde.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 398416376
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6ShaderTools6 *X11-xcb1 *asound2 *drm2 *wayland-client *xcb-dri3 Host_Libraries

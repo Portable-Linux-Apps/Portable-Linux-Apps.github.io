@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tschnz/live-video-magnification
+# KIND: AppImage
+# SIZE: 30652920
+# REQUIRES: *EGL1 *GLX *OpenGL *harfbuzz Host_Libraries

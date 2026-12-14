@@ -8,3 +8,5 @@ Kwave is a sound editor designed for the KDE Desktop Environment. With Kwave you
 # SITES: https://apps.kde.org/kwave
 # SOURCES: https://github.com/ivan-hc/kwave-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 58079733

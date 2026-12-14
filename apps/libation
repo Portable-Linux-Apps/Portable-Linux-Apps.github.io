@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/rmcrackan/Libation
 # SOURCES: https://github.com/pkgforge-dev/Libation-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86677471
+# REQUIRES: OpenGL

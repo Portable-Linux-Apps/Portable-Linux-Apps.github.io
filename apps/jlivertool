@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/xinrea/jlivertool
+# KIND: AppImage
+# SIZE: 44235256
+# REQUIRES: *asound2 *fribidi *gpg-error *harfbuzz Host_Libraries

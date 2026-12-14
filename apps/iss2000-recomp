@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mabec-games/iss2000-recomp
+# KIND: AppImage
+# SIZE: 13298168
+# REQUIRES: *Xcursor1 *Xfixes3 *Xi6 *Xrandr2 *asound2 *drm2 *gbm1 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

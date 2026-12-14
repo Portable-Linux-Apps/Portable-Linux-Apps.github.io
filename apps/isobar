@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/skgsara/isobar
+# KIND: AppImage
+# SIZE: 5597688
+# REQUIRES: *X11-xcb1 *asound2 *gpg-error *jack Host_Libraries

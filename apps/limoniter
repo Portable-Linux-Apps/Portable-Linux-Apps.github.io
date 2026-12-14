@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jolyonralph/limoniter
+# KIND: AppImage
+# SIZE: 81664504
+# REQUIRES: *asound2 Host_Libraries

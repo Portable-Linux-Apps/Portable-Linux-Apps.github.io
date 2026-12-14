@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/eiseneuter/karyon
+# KIND: AppImage
+# SIZE: 60407584
+# REQUIRES: *EGL1 *GLX *OpenGL *wayland-client *xcb-res Host_Libraries

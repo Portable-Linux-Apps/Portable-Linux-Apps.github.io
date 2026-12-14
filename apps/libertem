@@ -6,3 +6,6 @@ Open software platform for pixelated scanning transmission electron microscopy
 # SITES: https://github.com/LiberTEM/LiberTEM
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 445352440
+# REQUIRES: *tbb12 Host_Libraries

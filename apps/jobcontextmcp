@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/justlikefrank3/jobcontextmcp
+# KIND: AppImage
+# SIZE: 123103736
+# REQUIRES: *com_err2 *gdk-3 *gpg-error *gtk-3 *javascriptcoregtk-4.1 *webkit2gtk-4.1 Host_Libraries

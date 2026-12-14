@@ -6,3 +6,6 @@ An open source re-implementation of the game Caesar III
 # SITES: https://github.com/bvschaik/julius
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 8104440
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *jack *wayland-client Host_Libraries

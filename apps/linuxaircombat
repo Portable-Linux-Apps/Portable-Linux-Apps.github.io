@@ -6,3 +6,6 @@ Free open source combat flight simulator.
 # SITES: https://sourceforge.net/p/linuxaircombat
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 58561728
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 *gobject-2.0 *gpg-error *jack Host_Libraries

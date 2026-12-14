@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/chanonss/kruboffice-desktop
+# KIND: AppImage
+# SIZE: 118950392
+# REQUIRES: *asound2 Host_Libraries

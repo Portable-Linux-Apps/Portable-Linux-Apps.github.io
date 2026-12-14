@@ -6,3 +6,6 @@ LMMS is a free cross-platform alternative to commercial programs like FL StudioÂ
 # SITES: https://lmms.io
 # SOURCES: https://github.com/LMMS/lmms
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 154339832
+# REQUIRES: *GL1 *X11-xcb1 *asound2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

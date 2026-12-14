@@ -6,3 +6,5 @@ A simple one-file way to run various GGML and GGUF models with KoboldAI's UI.
 # SITES: https://github.com/LostRuins/koboldcpp
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 109352008 109376650

@@ -6,3 +6,6 @@ A smart interactive log explorer.
 # SITES: https://github.com/variar/klogg
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44229824
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

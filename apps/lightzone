@@ -16,3 +16,6 @@ gamut of ProPhoto RGB.
 # SITES: https://github.com/pkgforge-dev/lightzone-appimage
 # SOURCES: https://github.com/pkgforge-dev/lightzone-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 74623930
+# REQUIRES: OpenGL

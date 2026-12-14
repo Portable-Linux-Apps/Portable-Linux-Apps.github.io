@@ -6,3 +6,6 @@ Editor - unknown.
 # SITES: https://github.com/Fulgen301/LCEdit
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25374664
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

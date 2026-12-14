@@ -6,3 +6,6 @@ KMyMoney is a cross-platform personal finance manager build on KDE frameworks te
 # SITES: https://kmymoney.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 257550840
+# REQUIRES: *EGL1 *GL1 *GLX *KF6Wallet6 *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *python3.141 *wayland-client *xcb-dri3 Host_Libraries

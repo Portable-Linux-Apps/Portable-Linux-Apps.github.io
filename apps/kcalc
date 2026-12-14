@@ -15,3 +15,6 @@ KCalc has everything you would expect from a scientific calculator, plus:
 # SITES: https://apps.kde.org
 # SOURCES: https://github.com/pkgforge-dev/KCalc-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31041389
+# REQUIRES: OpenGL

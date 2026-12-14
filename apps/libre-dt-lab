@@ -140,3 +140,6 @@ Configuration and cache are stored in `~/.config/libre-dt-lab/` and `~/.cache/li
 ===
 # SCREENSHOTS: English_Screenshot::https://pla-shots.mrcreamy112233.workers.dev/l/libre-dt-lab/6e7fec4627d2d7c2.avif French_Screenshot::https://pla-shots.mrcreamy112233.workers.dev/l/libre-dt-lab/e901ddcc0e8cf950.avif
 # SITES: https://github.com/christian-bouhon/libre-dt-lab
+# KIND: AppImage
+# SIZE: 188467704
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

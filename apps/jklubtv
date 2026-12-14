@@ -6,3 +6,6 @@ Chess Round Robin Tournament Manager
 # SITES: https://github.com/mars7105/Chess-Round-Robin-Manager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 62279656
+# REQUIRES: FUSE2 Host_Libraries

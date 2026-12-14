@@ -6,3 +6,6 @@ A Beautiful Gemini Client
 # SITES: https://github.com/skyjake/lagrange
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 11224256
+# REQUIRES: OpenGL FUSE2

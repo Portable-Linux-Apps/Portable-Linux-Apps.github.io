@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/encomjp/lenovo-legion-control
+# KIND: AppImage
+# SIZE: 37390840
+# REQUIRES: *com_err2 *fribidi *harfbuzz *wayland-client Host_Libraries

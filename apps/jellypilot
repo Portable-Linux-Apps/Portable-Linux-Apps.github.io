@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hewel/jellypilot
+# KIND: AppImage
+# SIZE: 121297400
+# REQUIRES: *vulkan1 Host_Libraries

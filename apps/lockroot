@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/regaan/lockroot
+# KIND: AppImage
+# SIZE: 44143808
+# REQUIRES: FUSE2 *lttng-ust Host_Libraries

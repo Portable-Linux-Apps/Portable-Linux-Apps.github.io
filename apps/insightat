@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/huluoboge/insightat
+# KIND: AppImage
+# SIZE: 1465805304
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 Host_Libraries

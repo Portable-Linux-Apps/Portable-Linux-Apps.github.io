@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/FCare/Kronos
 # SOURCES: https://github.com/pkgforge-dev/Kronos-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 41245892
+# REQUIRES: OpenGL

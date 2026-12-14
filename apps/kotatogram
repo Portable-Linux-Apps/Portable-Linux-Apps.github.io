@@ -6,3 +6,6 @@ Experimental Telegram Desktop fork.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/k/kotatogram/1.avif
 # SITES: https://kotatogram.github.io
+# KIND: AppImage
+# SIZE: 56983592
+# REQUIRES: FUSE2 *GL1 *drm2 *glib-2.0 Host_Libraries

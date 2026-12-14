@@ -6,3 +6,6 @@ A Hex Editor for Reverse Engineers, Programmers and people  who value their reti
 # SITES: https://github.com/WerWolv/ImHex
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55355896
+# REQUIRES: *GL1 *GLX *OpenGL *wayland-client Host_Libraries

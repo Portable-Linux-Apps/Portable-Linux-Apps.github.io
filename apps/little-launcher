@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dynamic-solutions-canada/little-launcher
+# KIND: AppImage
+# SIZE: 210426360
+# REQUIRES: *EGL1 *GL1 *drm2 *gbm1 Host_Libraries

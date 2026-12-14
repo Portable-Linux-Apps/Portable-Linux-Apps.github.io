@@ -6,3 +6,6 @@ A multi-platform application for memorizing Japanese language.
 # SITES: https://github.com/syt0r/Kanji-Dojo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 152685048
+# REQUIRES: Host_Libraries

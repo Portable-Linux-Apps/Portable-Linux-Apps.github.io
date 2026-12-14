@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/legendarylolo318-cloud/kick-the-fly
+# KIND: AppImage
+# SIZE: 76016120
+# REQUIRES: *asound2 *wayland-client Host_Libraries

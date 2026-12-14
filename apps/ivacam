@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/aalarchiv/ivacam
+# KIND: AppImage
+# SIZE: 86272504
+# REQUIRES: *com_err2 *drm2 *fribidi *gbm1 *gpg-error *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstfft-1.0 *gstgl-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gsttag-1.0 *gstvideo-1.0 *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ An open source, cross-platform, extensible app launcher.
 # SITES: https://github.com/kunkunsh/kunkun
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 108463296
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

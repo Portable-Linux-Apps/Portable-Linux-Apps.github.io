@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dcotecnologia/kubescope
+# KIND: AppImage
+# SIZE: 76929528
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gthread-2.0 *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

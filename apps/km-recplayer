@@ -6,3 +6,6 @@ Recorder and player of keyboard and mouse input (HID)
 # SITES: https://github.com/volatilflerovium/keyboard_and_mouse_input_recorder_and_player
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26550248
+# REQUIRES: FUSE2 *SM6 *fribidi *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gpg-error *harfbuzz *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

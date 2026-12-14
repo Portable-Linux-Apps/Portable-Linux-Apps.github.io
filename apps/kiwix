@@ -6,3 +6,6 @@ An offline reader for Web content, primarily designed to make Wikipedia availabl
 # SITES: https://kiwix.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 168125632
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries

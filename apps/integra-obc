@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mattu77/integra-obc
+# KIND: AppImage
+# SIZE: 190880248
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz *p11-kit *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 *xcb-dri3 Host_Libraries

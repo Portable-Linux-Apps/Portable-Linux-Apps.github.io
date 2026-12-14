@@ -6,3 +6,6 @@ A QtQuick Jabber client
 # SITES: : https://kaidan.im
 # SOURCES: https://github.com/KaidanIM/Kaidan
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55490232
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *p11-kit Host_Libraries

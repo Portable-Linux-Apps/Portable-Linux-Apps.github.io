@@ -8,3 +8,6 @@ users.
 # SITES: https://github.com/pkgforge-dev/Impression-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36329935
+# REQUIRES: OpenGL

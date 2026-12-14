@@ -24,3 +24,6 @@ prefer Kid3-qt instead, which is without KDE dependencies.
 # SITES: https://github.com/pkgforge-dev/Kid3-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84039233
+# REQUIRES: Host_Libraries

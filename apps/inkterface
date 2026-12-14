@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cgallizzi/inkterface
+# KIND: AppImage
+# SIZE: 44822840
+# REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *com_err2 *glib-2.0 *gpg-error Host_Libraries
