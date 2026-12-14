@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/just-code-net/poltertype
+# KIND: AppImage
+# SIZE: 21150200
+# REQUIRES: *asound2 *fribidi *harfbuzz *wayland-client Host_Libraries

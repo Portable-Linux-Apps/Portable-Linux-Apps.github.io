@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/peiikai/retri
+# KIND: AppImage
+# SIZE: 86469112
+# REQUIRES: *vulkan1 Host_Libraries

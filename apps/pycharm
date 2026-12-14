@@ -6,3 +6,6 @@ PyCharm-community-edition in AppImage
 # SITES: https://github.com/ryuuzaki42/PyCharm-community-edition_AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1035281575
+# REQUIRES: Host_Libraries

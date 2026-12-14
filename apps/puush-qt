@@ -6,3 +6,6 @@ A GUI frontend for puush on Linux (and Windows).  This will create a system tray
 # SITES: https://github.com/jplsek/puush-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31104744
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *harfbuzz Host_Libraries

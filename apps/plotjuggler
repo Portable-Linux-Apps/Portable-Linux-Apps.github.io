@@ -6,3 +6,6 @@ The Time Series Visualization Tool that you deserve.
 # SITES: https://github.com/facontidavide/PlotJuggler
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 148949496
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *rcl *rclcpp *rcutils *tracetools *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ Simple shape drawn using rasterisation
 # SITES: https://github.com/humble-barnacle001/qt-raster-lines
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43017408
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *gpg-error Host_Libraries

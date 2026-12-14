@@ -6,3 +6,6 @@ Animated GIF player for Linux (X11) and eventually macOS and Windows
 # SITES: https://github.com/tomas/pixelhopper
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1280504
+# REQUIRES: *GL1 *Xcursor1 *Xi6 Host_Libraries

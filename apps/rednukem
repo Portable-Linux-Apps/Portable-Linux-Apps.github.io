@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/nukeykt/Rednukem
 # SOURCES: https://github.com/pkgforge-dev/Rednukem-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29622231
+# REQUIRES: OpenGL

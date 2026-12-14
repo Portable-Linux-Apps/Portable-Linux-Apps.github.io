@@ -6,3 +6,6 @@ Applying Pnaches directly to PS2 ISOs.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/p/ps2-pnacher/1.avif
 # SITES: https://github.com/Snaggly/PS2_Pnacher
+# KIND: AppImage
+# SIZE: 45892800
+# REQUIRES: FUSE2 *fribidi *glib-2.0 *gpg-error *harfbuzz *p11-kit *thai Host_Libraries

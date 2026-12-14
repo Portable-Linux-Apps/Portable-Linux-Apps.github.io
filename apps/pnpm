@@ -6,3 +6,5 @@ PNPM is a single file, powered by AppImage
 # SITES: https://github.com/simnalamburt/pnpm.appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 2165240

@@ -6,3 +6,6 @@ Qml HotReload software.
 # SITES: https://github.com/OlivierLDff/QaterialHotReload
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49366208
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error Host_Libraries

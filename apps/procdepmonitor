@@ -6,3 +6,6 @@
 # SITES: https://github.com/3dproger/ProcDepMonitor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34758344
+# REQUIRES: FUSE2 *EGL1 *GL1 *glib-2.0 *gpg-error Host_Libraries

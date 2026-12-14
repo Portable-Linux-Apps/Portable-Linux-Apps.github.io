@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fabox-os/picasso-suite
+# KIND: AppImage
+# SIZE: 76990968
+# REQUIRES: *asound2 Host_Libraries

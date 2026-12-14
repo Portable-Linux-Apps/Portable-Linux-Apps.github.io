@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/carlosdanielpohlod/redgem
+# KIND: AppImage
+# SIZE: 59730424
+# REQUIRES: *EGL *GLESv2 *GLESv3 *OpenSLES *android *c *dl *log *m Host_Libraries

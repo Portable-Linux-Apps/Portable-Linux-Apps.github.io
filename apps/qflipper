@@ -6,3 +6,6 @@ Flipper Zero is a portable multi-tool for pentesters and geeks in a toy-like  bo
 # SITES: https://flipperzero.one
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27669696
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *X11-xcb1 *drm2 *gbm1 *gpg-error *usb-1.0 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

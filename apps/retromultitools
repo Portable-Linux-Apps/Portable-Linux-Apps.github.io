@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/svengdk/retromultitools
+# KIND: AppImage
+# SIZE: 47000056
+# REQUIRES: *lttng-ust Host_Libraries

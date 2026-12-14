@@ -12,3 +12,6 @@ Features:
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/q/qterminal/1.avif
 # SITES: https://github.com/lxqt/qterminal
 # SOURCES: https://github.com/pkgforge-dev/QTerminal-AppImage
+# KIND: AppImage
+# SIZE: 30780049
+# REQUIRES: OpenGL

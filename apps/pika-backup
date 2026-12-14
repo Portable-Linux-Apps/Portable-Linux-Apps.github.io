@@ -18,3 +18,6 @@ Pika Backup is designed to save your personal data and does not support complete
 # SITES: https://apps.gnome.org/en/PikaBackup/
 # SOURCES: https://github.com/Shikakiben/pika-backup-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53265365
+# REQUIRES: OpenGL

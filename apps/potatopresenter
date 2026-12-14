@@ -6,3 +6,6 @@ Tool to create presentation slides that can be exported as PDF.
 # SITES: https://github.com/thgier/PotatoPresenter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42304704
+# REQUIRES: FUSE2 *GL1 *com_err2 *glib-2.0 *gpg-error *harfbuzz *p11-kit Host_Libraries

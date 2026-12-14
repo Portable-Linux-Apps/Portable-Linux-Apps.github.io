@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gkthemac/qteletextmaker
+# KIND: AppImage
+# SIZE: 27482616
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

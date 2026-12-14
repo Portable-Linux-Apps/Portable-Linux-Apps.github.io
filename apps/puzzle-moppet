@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/karjonas/puzzle-moppet
+# KIND: AppImage
+# SIZE: 11426296
+# REQUIRES: *GL1 *GLX *OpenGL *asound2 Host_Libraries

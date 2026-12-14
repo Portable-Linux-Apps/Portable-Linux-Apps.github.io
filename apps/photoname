@@ -6,3 +6,6 @@ Rename photo image files based on EXIF shoot date.
 # SITES: https://github.com/dino-/photoname
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4780008
+# REQUIRES: FUSE2

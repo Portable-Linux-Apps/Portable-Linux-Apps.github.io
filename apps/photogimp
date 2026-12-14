@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Diolinux/PhotoGIMP
 # SOURCES: https://github.com/sudo-give-me-coffee/PhotoMP https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 185294883
+# REQUIRES: OpenGL

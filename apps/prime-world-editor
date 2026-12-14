@@ -6,3 +6,6 @@ Prime World Editor is a custom editor suite for Retro Studios' GameCube and Wii 
 # SITES: https://github.com/AxioDL/PrimeWorldEditor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30912552
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

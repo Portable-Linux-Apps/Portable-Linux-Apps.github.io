@@ -6,3 +6,6 @@ A terminal based Pokemon like game
 # SITES: https://github.com/lxgr-linux/pokete
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 100558016
+# REQUIRES: FUSE2

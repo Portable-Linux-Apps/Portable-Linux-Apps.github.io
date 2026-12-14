@@ -6,3 +6,6 @@ Play! is a PlayStation2 games emulator.
 # SITES: https://purei.org
 # SOURCES: https://github.com/pkgforge-dev/Play-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56853696
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gpg-error Host_Libraries

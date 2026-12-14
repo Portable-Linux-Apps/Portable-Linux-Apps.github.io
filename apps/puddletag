@@ -22,3 +22,6 @@ The usual tag editor features are supported:
 # SITES: https://github.com/pkgforge-dev/puddletag-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35873460
+# REQUIRES: OpenGL

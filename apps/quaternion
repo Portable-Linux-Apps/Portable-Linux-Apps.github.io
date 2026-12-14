@@ -6,3 +6,6 @@ A Qt5-based IM client for Matrix
 # SITES: https://github.com/quotient-im/Quaternion
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 99894464
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *com_err2 *gpg-error *p11-kit Host_Libraries

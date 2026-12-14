@@ -8,3 +8,6 @@ Python fitting assistant, cross-platform fitting tool for EVE Online.
 # SITES: https://github.com/pyfa-org/Pyfa
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 276247744
+# REQUIRES: FUSE2 Host_Libraries

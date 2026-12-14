@@ -13,3 +13,6 @@ Features:
 # SITES: https://gitlab.freedesktop.org/mesa/piglit
 # SOURCES: https://github.com/pkgforge-dev/Piglit-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52088644
+# REQUIRES: OpenGL

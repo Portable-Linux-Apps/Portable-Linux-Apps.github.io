@@ -40,3 +40,6 @@ Planify is your modern and powerful task manager that helps you keep your life o
 # SITES: https://github.com/pkgforge-dev/planify-appimage
 # SOURCES: https://github.com/pkgforge-dev/planify-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39922706
+# REQUIRES: OpenGL

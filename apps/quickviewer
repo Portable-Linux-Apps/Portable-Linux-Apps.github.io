@@ -6,3 +6,6 @@ A image viewer application for folders/archives, it can show images very
 # SITES: https://github.com/kanryu/quickviewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34404856
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *gpg-error Host_Libraries

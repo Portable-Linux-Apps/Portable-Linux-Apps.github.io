@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/omegakatana92/ridgeracer4recomp
+# KIND: AppImage
+# SIZE: 11155960
+# REQUIRES: *GLX *OpenGL Host_Libraries

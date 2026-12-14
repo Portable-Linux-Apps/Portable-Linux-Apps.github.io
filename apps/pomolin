@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lockedmutex/pomolin
+# KIND: AppImage
+# SIZE: 74826944
+# REQUIRES: FUSE2 Host_Libraries

@@ -6,3 +6,6 @@ The ultimate home theater experience
 # SITES: https://github.com/knapsu/plex-media-player-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 125022184
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *drm2 *fribidi *glib-2.0 *gpg-error *harfbuzz *nss3 *nssutil3 *p11-kit *vulkan1 Host_Libraries

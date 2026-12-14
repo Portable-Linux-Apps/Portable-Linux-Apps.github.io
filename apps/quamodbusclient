@@ -6,3 +6,6 @@ Modbus to OPC UA Gateway
 # SITES: https://github.com/juangburgos/QUaModbusClient
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28516040
+# REQUIRES: FUSE2 *EGL1 *GL1 *glib-2.0 *gpg-error Host_Libraries

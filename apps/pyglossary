@@ -11,3 +11,6 @@ account.
 # SITES: https://github.com/pkgforge-dev/PyGlossary-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44599978
+# REQUIRES: OpenGL

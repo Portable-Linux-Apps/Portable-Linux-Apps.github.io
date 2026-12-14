@@ -22,3 +22,6 @@ Features:
 # SITES: https://www.pitivi.org
 # SOURCES: https://github.com/Shikakiben/Pitivi-AppImage
 # BUTTONS: Donate::https://www.pitivi.org/donators/
+# KIND: AppImage
+# SIZE: 234565225
+# REQUIRES: OpenGL

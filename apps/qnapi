@@ -6,3 +6,6 @@ Qt-based, multi-engine, multi-platform subtitle downloader.
 # SITES: https://github.com/QNapi/qnapi
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27682576
+# REQUIRES: FUSE2 *GL1 *com_err2 *glib-2.0 *gpg-error *keyutils1 *p11-kit Host_Libraries

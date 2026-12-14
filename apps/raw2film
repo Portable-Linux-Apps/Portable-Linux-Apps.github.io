@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/janlohse/raw2film
+# KIND: AppImage
+# SIZE: 286222840
+# REQUIRES: *EGL1 *drm2 *tbb12 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

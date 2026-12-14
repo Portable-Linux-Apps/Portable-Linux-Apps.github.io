@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/meridianfield/pushnav
+# KIND: AppImage
+# SIZE: 262171128
+# REQUIRES: *EGL1 *GL1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *Xtst6 *asound2 *gbm1 *glib-2.0 *gssapi_krb52 *gthread-2.0 *nspr4 *nss3 *nssutil3 *smime3 *xcb-dri3 *xkbfile1 Host_Libraries

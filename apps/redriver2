@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/OpenDriver2/REDRIVER2
 # SOURCES: https://github.com/pkgforge-dev/REDRIVER2-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22693907
+# REQUIRES: OpenGL

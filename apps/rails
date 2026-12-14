@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bluddy/rails
+# KIND: AppImage
+# SIZE: 14166520
+# REQUIRES: *GL1 *Xcursor1 *Xfixes3 *Xi6 *Xrandr2 *Xss1 *asound2 *decor-0 *drm2 *ffi8 *gbm1 *pulse *samplerate *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

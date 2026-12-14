@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/abcfy2/qBittorrent-Enhanced-Edition
+# KIND: AppImage
+# SIZE: 34351608
+# REQUIRES: *EGL1 *GLX *OpenGL *glib-2.0 *harfbuzz Host_Libraries

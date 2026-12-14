@@ -6,3 +6,6 @@ Multiple USB File Flasher
 # SITES: https://github.com/pop-os/popsicle
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35935424
+# REQUIRES: FUSE2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries

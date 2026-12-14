@@ -6,3 +6,6 @@ A backport of PSX Doom to PC.
 # SITES: https://github.com/BodbDearg/PsyDoom
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6007288
+# REQUIRES: *ICE6 *SM6 *gpg-error Host_Libraries

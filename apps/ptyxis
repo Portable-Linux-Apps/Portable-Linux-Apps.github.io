@@ -35,3 +35,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/ptyxis-appimage
 # SOURCES: https://github.com/pkgforge-dev/ptyxis-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36455694
+# REQUIRES: OpenGL

@@ -6,3 +6,6 @@ QDiskInfo is a frontend for smartctl (part of the smartmontools package). It pro
 # SITES: https://github.com/edisionnano/QDiskInfo
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38392208
+# REQUIRES: *gdk-3 *gdk_pixbuf-2.0 *gtk-3 *pango-1.0 Host_Libraries

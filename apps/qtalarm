@@ -6,3 +6,6 @@ Alarm clock for Computers.
 # SITES: https://github.com/antony-jr/QTalarm-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27660264
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

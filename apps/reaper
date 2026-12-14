@@ -6,3 +6,6 @@ REAPER is a complete digital audio production application for Windows and OS X, 
 # SITES: https://reaper.fm
 # SOURCES: 
 # BUTTONS: 
+# KIND: Portable Bundle
+# SIZE: 13833432 133677576
+# REQUIRES: *GL1 *Xi6 *asound2 Host_Libraries

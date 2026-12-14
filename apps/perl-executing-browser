@@ -6,3 +6,6 @@ HTML5 user interface for Perl 5 desktop applications
 # SITES: https://github.com/ddmitov/perl-executing-browser
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65331240
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries

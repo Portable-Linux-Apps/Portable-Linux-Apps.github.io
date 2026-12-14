@@ -16,3 +16,6 @@ You can obtain the shareware version from Archive.org or use data files from the
 # SITES: https://github.com/pkgforge-dev/RigelEngine-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20768307
+# REQUIRES: OpenGL

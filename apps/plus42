@@ -13,3 +13,6 @@ Features:
 # SITES: https://thomasokken.com/plus42
 # SOURCES: https://github.com/pkgforge-dev/Plus42-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23331233
+# REQUIRES: OpenGL

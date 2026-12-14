@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dicroce/revere
+# KIND: AppImage
+# SIZE: 84949496
+# REQUIRES: *GLX *drm2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

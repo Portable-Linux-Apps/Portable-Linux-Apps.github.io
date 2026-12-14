@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/quad4-software/ren-browser
+# KIND: AppImage
+# SIZE: 98134520
+# REQUIRES: *EGL1 *GLX *GLdispatch *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

@@ -6,3 +6,6 @@ Pinta is a image editing, drawing and painting application with a simple yet pow
 # SITES: https://github.com/pkgforge-dev/Pinta-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46794779
+# REQUIRES: OpenGL

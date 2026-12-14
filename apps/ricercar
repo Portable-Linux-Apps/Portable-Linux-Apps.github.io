@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ricercar-player/ricercar
+# KIND: AppImage
+# SIZE: 30521848
+# REQUIRES: *asound2 Host_Libraries

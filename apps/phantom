@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/oliviermugishak/phantom
+# KIND: AppImage
+# SIZE: 42022080
+# REQUIRES: OpenGL FUSE2

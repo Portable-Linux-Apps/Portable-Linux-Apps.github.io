@@ -14,3 +14,6 @@ References:
 ===
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://fsillt.github.io/QCADesigner-E https://github.com/pratyay360/qcadesigner-e
+# KIND: AppImage
+# SIZE: 25446904
+# REQUIRES: *fribidi *harfbuzz Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/moayad30/reva_player
+# KIND: AppImage
+# SIZE: 93713600
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *Xfixes3 *Xi6 *Xrandr2 *Xss1 *Xv1 *asound2 *cairo-gobject2 *cairo2 *drm2 *gbm1 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *harfbuzz *pango-1.0 *pangocairo-1.0 *pulse *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 *xcb-xfixes Host_Libraries

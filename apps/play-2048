@@ -6,3 +6,6 @@ This is yet another implementation of the 2048 game, implemented in Ada using AS
 # SITES: https://github.com/mgrojo/play_2048
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4704760
+# REQUIRES: *GL1 *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ahmidarrow/remedyai
+# KIND: AppImage
+# SIZE: 44739064
+# REQUIRES: *Xtst6 *atspi *glib-2.0 *gobject-2.0 Host_Libraries

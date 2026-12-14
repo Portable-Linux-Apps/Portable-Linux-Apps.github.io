@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/RigsOfRods/rigs-of-rods
 # SOURCES: https://github.com/pkgforge-dev/Rigs-of-Rods-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 142970434
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/marcellodesouza/removebg-app
+# KIND: AppImage
+# SIZE: 146252992
+# REQUIRES: FUSE2 *Xmu6 *tbb12 Host_Libraries

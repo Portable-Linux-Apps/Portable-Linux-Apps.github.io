@@ -6,3 +6,6 @@ This application few hours project intended to improve usage of  chinese RF powe
 # SITES: https://github.com/coozoo/qtrfpowermeter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31746552
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

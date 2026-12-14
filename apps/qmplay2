@@ -6,3 +6,6 @@ QMPlay2 is a video and audio player which can play most formats and codecs.
 # SITES: https://github.com/zaps166/QMPlay2
 # SOURCES: https://github.com/pkgforge-dev/QMPlay2-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31281128
+# REQUIRES: FUSE2 *GL1 *asound2 *drm2 *fribidi *glib-2.0 *gthread-2.0 Host_Libraries

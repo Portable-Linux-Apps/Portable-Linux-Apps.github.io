@@ -6,3 +6,6 @@ Qt SWR analyser using an SDR and soapy_power.
 # SITES: https://github.com/PTDreamer/qSdrSwr
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29765536
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *drm2 *glib-2.0 *gpg-error Host_Libraries

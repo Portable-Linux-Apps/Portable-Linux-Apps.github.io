@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/masterspike52/renut
+# KIND: AppImage
+# SIZE: 73124344
+# REQUIRES: *X11-xcb1 *com_err2 *wayland-client Host_Libraries

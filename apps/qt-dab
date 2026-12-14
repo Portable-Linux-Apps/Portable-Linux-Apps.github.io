@@ -6,3 +6,6 @@ Software for listening to terrestrial Digital Audio Broadcasting
 # SITES: https://github.com/JvanKatwijk/qt-dab
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36148416
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

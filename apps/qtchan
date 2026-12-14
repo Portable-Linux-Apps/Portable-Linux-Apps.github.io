@@ -6,3 +6,6 @@
 # SITES: https://github.com/siavash119/qtchan
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27580344
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *drm2 *glib-2.0 Host_Libraries

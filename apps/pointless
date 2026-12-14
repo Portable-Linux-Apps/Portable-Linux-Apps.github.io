@@ -6,3 +6,6 @@ An endless drawing canvas desktop app made with Tauri (Rust) and React 🎨 ✍�
 # SITES: https://github.com/kkoomen/pointless
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73262272
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

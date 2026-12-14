@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pymss-project/pymss-studio
+# KIND: AppImage
+# SIZE: 205949432
+# REQUIRES: *EGL1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mx-linux/quick-system-info-gui
+# KIND: AppImage
+# SIZE: 31336952
+# REQUIRES: *EGL1 *GLX *OpenGL *harfbuzz Host_Libraries

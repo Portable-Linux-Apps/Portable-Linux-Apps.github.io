@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/quick-box/quickevent
+# KIND: AppImage
+# SIZE: 37580776
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt5EglFSDeviceIntegration5 *Qt5QmlWorkerScript5 *Qt5RemoteObjects5 *Qt5WaylandClient5 *X11-xcb1 *Xcomposite1 *asound2 *cups2 *drm2 *glib-2.0 *gssapi_krb52 *gthread-2.0 *pq5 *pulse-mainloop-glib *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

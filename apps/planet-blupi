@@ -6,3 +6,6 @@ Planet Blupi - A delirious spell-binding game
 # SITES: https://github.com/blupi-games/planetblupi-dev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 100487568
+# REQUIRES: *atomic1 Host_Libraries

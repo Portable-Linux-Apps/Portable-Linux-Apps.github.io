@@ -6,3 +6,6 @@ Ground control for unmanned vehicles.
 # SITES: https://github.com/mavlink/qgroundcontrol
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 204380664
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

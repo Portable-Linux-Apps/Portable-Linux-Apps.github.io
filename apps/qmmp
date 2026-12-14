@@ -7,3 +7,6 @@ It has two different user interfaces, Winamp/XMMS skins support and other featur
 # SITES: https://github.com/pkgforge-dev/Qmmp-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61981468
+# REQUIRES: OpenGL

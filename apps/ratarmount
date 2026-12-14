@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mxmlnkn/ratarmount
+# KIND: AppImage
+# SIZE: 12954104
+# REQUIRES: *readline7 Host_Libraries

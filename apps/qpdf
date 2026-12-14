@@ -6,3 +6,5 @@ QPDF is a command-line tool and C++ library that performs  content-preserving tr
 # SITES: https://github.com/qpdf/qpdf
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 9968120

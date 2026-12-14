@@ -6,3 +6,6 @@ QmidiNet is a MIDI Network Gateway via UDP/IP Multicast
 # SITES: https://qmidinet.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14350280
+# REQUIRES: *X11-xcb1 *asound2 *jack *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries
