@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sigmasd/stimulator
+# KIND: AppImage
+# SIZE: 42538176
+# REQUIRES: FUSE2 Host_Libraries

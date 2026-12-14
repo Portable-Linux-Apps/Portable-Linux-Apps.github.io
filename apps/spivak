@@ -6,3 +6,6 @@ Portable free Karaoke Player
 # SITES: https://github.com/gyunaev/spivak
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33085112
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstreamer-1.0 Host_Libraries

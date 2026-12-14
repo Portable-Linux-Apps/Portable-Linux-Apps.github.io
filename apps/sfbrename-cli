@@ -6,3 +6,6 @@ Bulk file renamer.
 # SITES: https://github.com/karwler/sfbrename
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 2057408
+# REQUIRES: FUSE2

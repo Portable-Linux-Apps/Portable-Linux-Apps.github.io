@@ -6,3 +6,6 @@ Lightweight Spotify client using Qt
 # SITES: https://github.com/kraxarn/spotify-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33409528
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

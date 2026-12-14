@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dividebysandwich/rust-dos
+# KIND: AppImage
+# SIZE: 32549368
+# REQUIRES: *asound2 Host_Libraries

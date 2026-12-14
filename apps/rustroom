@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wladikrin/rustroom
+# KIND: AppImage
+# SIZE: 41355768
+# REQUIRES: Host_Libraries

@@ -6,3 +6,6 @@ Make Portable AppImages from Distro Packages
 # SITES: https://github.com/universe-software/shradiko
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4322496
+# REQUIRES: FUSE2

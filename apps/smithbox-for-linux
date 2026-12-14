@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/srdets/smithbox-for-linux
+# KIND: AppImage
+# SIZE: 266775032
+# REQUIRES: *glib-2.0 *gobject-2.0 *gomp1 *gtk-3 *lttng-ust Host_Libraries

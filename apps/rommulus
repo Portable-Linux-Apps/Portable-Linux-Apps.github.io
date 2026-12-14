@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dev-duford/rommulus
+# KIND: AppImage
+# SIZE: 151775736
+# REQUIRES: *GLESv22 Host_Libraries

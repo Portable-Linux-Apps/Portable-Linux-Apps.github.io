@@ -6,3 +6,6 @@ DB Browser for SQLite is a light GUI editor for SQLite databases.
 # SITES: https://sqlitebrowser.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36705472
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

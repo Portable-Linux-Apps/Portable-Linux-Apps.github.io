@@ -6,3 +6,6 @@ Rubik's cube in OpenGL.
 # SITES: https://github.com/theoden8/rubikscube
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 925672
+# REQUIRES: OpenGL FUSE2

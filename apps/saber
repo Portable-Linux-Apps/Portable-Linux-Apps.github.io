@@ -6,3 +6,6 @@ A (work-in-progress) cross-platform libre handwritten notes app
 # SITES: https://github.com/adil192/saber
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34413048
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

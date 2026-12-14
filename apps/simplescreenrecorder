@@ -8,3 +8,6 @@ SimpleScreenRecorder is a screen recorder for Linux. Despite the name,  this pro
 # SITES: https://www.maartenbaert.be/simplescreenrecorder
 # SOURCES: https://github.com/ivan-hc/SimpleScreenRecorder-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56353729
+# REQUIRES: OpenGL

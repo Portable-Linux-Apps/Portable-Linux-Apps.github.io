@@ -6,3 +6,6 @@ Next-gen Pipewire audio routing tool.
 # SITES: https://codeberg.org/sonusmix/sonusmix
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26653888
+# REQUIRES: FUSE2 *pipewire-0.3 Host_Libraries

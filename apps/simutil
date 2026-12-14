@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dungngminh/simutil
+# KIND: AppImage
+# SIZE: 74422776
+# REQUIRES: *drm2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rustcraftmc/rustcraft-public
+# KIND: AppImage
+# SIZE: 20636864
+# REQUIRES: FUSE2 *asound2 Host_Libraries

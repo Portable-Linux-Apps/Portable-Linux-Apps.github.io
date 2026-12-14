@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/NagyD/SDLPoP
 # SOURCES: https://github.com/pkgforge-dev/SDLPoP-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19181802
+# REQUIRES: OpenGL

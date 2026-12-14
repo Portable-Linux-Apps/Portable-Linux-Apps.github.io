@@ -15,3 +15,6 @@ Shotwell supports JPEG, PNG, TIFF, and a variety of RAW file formats.
 # SITES: https://github.com/pkgforge-dev/Shotwell-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 79656661
+# REQUIRES: OpenGL

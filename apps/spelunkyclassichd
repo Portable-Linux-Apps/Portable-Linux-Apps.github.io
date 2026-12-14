@@ -6,3 +6,6 @@ A modified version of Derek Yu's game Spelunky Classic.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/s/spelunkyclassichd/1.avif https://pla-shots.mrcreamy112233.workers.dev/s/spelunkyclassichd/2.avif
 # SITES: https://yancharkin.github.io/SpelunkyClassicHDhtml5/
+# KIND: AppImage
+# SIZE: 17340920
+# REQUIRES: *GL1 *com_err2 *gpg-error Host_Libraries

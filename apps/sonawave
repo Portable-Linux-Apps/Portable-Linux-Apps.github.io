@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tlntin/sonawave-release
+# KIND: AppImage
+# SIZE: 115227128
+# REQUIRES: *atk-1.0 *fribidi *gdk-3 *gtk-3 *harfbuzz *secret-1 Host_Libraries

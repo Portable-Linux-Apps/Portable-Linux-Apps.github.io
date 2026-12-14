@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/eugenesflanagin-spec/srs-sysinfo
+# KIND: AppImage
+# SIZE: 59517432
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

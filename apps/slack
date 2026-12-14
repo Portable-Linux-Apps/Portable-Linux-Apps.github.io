@@ -20,3 +20,6 @@ This is an unofficial community AppImage repackaging, not affiliated with or end
 # SITES: https://github.com/pkgforge-dev/slack-appimage
 # SOURCES: https://github.com/pkgforge-dev/slack-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 138566041
+# REQUIRES: OpenGL Vulkan

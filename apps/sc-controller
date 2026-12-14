@@ -6,3 +6,6 @@ User-mode driver and GTK3 based GUI for Steam Controller
 # SITES: https://github.com/kozec/sc-controller
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38019976
+# REQUIRES: FUSE2 *cairo-gobject2 *cairo2 *crypto11 *gdbm6 *gdbm_compat4 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *ncursesw6 *nsl2 *panelw6 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *readline7 *ssl11 *tcl8.6 *tirpc3 *tk8.6 Host_Libraries

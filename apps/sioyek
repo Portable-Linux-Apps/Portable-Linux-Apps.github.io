@@ -6,3 +6,6 @@ A PDF viewer designed for reading research papers and technical books.
 # SITES: https://github.com/ahrm/sioyek
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94998922
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz Host_Libraries

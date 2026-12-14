@@ -6,3 +6,6 @@ DSP Simulator
 # SITES: https://github.com/lmcapacho/SimDSP
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25308496
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *Xi6 *asound2 *asyncns *fftw33 *glib-2.0 *gthread-2.0 *json-c2 *sndfile1 *wrap Host_Libraries

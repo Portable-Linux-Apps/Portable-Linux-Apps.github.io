@@ -6,3 +6,6 @@ Shadowsocks GUI client
 # SITES: https://github.com/shadowsocks/shadowsocks-qt5
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13970800
+# REQUIRES: FUSE2 *ICE6 *SM6 *glib-2.0 Host_Libraries

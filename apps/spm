@@ -6,3 +6,6 @@ spm is a command line package manager that mainly  provides AppImages. spm uses 
 # SITES: https://github.com/simoniz0r/spm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 546744
+# REQUIRES: FUSE2

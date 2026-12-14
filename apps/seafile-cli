@@ -6,3 +6,6 @@ Seafile CLI version. Beyond just syncing and sharing files, it lets you add cust
 # SITES: https://github.com/haiwen/seafile-client
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14382272
+# REQUIRES: FUSE2 *com_err2 *gpg-error Host_Libraries

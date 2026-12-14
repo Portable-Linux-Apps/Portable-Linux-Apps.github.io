@@ -6,3 +6,6 @@ A re-imagining of the classic game Spacewar! in Rust using the Amethyst game eng
 # SITES: https://github.com/spotzero/spacewars
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49676264
+# REQUIRES: FUSE2 *asound2 *gpg-error Host_Libraries

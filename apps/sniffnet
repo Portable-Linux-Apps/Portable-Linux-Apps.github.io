@@ -6,3 +6,6 @@ Sniffnet is a network monitoring tool to help you easily keep track of your Inte
 # SITES: https://github.com/GyulyVGC/sniffnet
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18721272
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ssh-kitty/stalker-commander
+# KIND: AppImage
+# SIZE: 120052216
+# REQUIRES: *EGL1 *GL1 *Qt63DCore6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DRender6 *Qt6Lottie6 *Qt6LottieVectorImageGenerator6 *Qt6Pdf6 *Qt6Positioning6 *Qt6PositioningQuick6 *Qt6Quick3D6 *Qt6Quick3DAssetImport6 *Qt6Quick3DRuntimeRender6 *Qt6Quick3DUtils6 *Qt6Scxml6 *Qt6SerialPort6 *Qt6ShaderTools6 *Qt6Sql6 *Qt6WebSockets6 *X11-xcb1 *Xrandr2 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gthread-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *pulse *va-drm2 *va2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

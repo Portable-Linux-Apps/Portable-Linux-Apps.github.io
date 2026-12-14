@@ -6,3 +6,6 @@ SmallBASIC is a fast and easy to learn BASIC language interpreter ideal for ever
 # SITES: https://github.com/smallbasic/SmallBASIC
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5358784
+# REQUIRES: FUSE2

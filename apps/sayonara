@@ -6,3 +6,6 @@ Music player and music library admininstration
 # SITES: : https://sayonara-player.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 49947840
+# REQUIRES: FUSE2 *GL1 *gpg-error *harfbuzz Host_Libraries

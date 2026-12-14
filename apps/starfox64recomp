@@ -13,3 +13,6 @@ Features:
 # SITES: https://gitlab.com/sonicdcer/Starfox64Recomp
 # SOURCES: https://github.com/pkgforge-dev/Starfox64Recomp-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44441452
+# REQUIRES: Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pedryvo/rrt2-decomp
+# KIND: AppImage
+# SIZE: 12294648
+# REQUIRES: *asound2 Host_Libraries

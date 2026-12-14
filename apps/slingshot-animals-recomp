@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/berny23/slingshot-animals-recomp
+# KIND: AppImage
+# SIZE: 42052088
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

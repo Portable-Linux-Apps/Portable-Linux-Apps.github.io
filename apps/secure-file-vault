@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jeerovan/secure_file_vault
+# KIND: AppImage
+# SIZE: 52132344
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jvankatwijk/sdr-j-fm
+# KIND: AppImage
+# SIZE: 35154424
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *gpg-error *jack Host_Libraries

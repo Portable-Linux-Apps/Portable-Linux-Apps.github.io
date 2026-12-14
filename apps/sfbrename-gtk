@@ -6,3 +6,6 @@ Bulk file renamer.
 # SITES: https://github.com/karwler/sfbrename
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25965760
+# REQUIRES: FUSE2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries

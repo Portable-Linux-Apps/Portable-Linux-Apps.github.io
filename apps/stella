@@ -18,3 +18,6 @@ and we hope you enjoy our effort.
 # SITES: https://github.com/pkgforge-dev/Stella-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20330171
+# REQUIRES: OpenGL

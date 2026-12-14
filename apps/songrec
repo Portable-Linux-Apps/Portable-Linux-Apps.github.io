@@ -20,3 +20,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/SongRec-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38058091
+# REQUIRES: OpenGL

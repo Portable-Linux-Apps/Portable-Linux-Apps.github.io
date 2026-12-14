@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kai-jungsthoefel/soma
+# KIND: AppImage
+# SIZE: 800726518
+# REQUIRES: FUSE2 *GL1 *Mad *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *conopt4 *cups2 *curl4 *eng *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *hsl *knitro *mex *mosek64 *mx *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 *snopt7 *tbb12 *ut *worhp *xprs Host_Libraries

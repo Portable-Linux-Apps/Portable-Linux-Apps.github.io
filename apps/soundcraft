@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/storytold/soundcraft
+# KIND: AppImage
+# SIZE: 36788728
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/senzmaki/senpwai
+# KIND: AppImage
+# SIZE: 110230008
+# REQUIRES: *wayland-client Host_Libraries

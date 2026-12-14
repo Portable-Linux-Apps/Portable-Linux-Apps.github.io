@@ -6,3 +6,6 @@ Source Code Explorer
 # SITES: https://github.com/CoatiSoftware/Sourcetrail
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 138383048
+# REQUIRES: FUSE2 *EGL1 *GL1 Host_Libraries

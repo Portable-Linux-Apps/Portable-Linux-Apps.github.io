@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zealsprince/rox
+# KIND: AppImage
+# SIZE: 98777592
+# REQUIRES: *asound2 Host_Libraries

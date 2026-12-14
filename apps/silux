@@ -34,3 +34,6 @@ Source, releases and documentation: https://github.com/rcv11x/silux
 ===
 # SCREENSHOTS: Home,_a_summary_of_every_part::https://pla-shots.mrcreamy112233.workers.dev/s/silux/ce81e8d690d24cf0.avif The_CPU_test_while_it_renders::https://pla-shots.mrcreamy112233.workers.dev/s/silux/61e5f9bd3c1f016b.avif Sensors::https://pla-shots.mrcreamy112233.workers.dev/s/silux/04399d1ab8bd5996.avif
 # SITES: https://github.com/rcv11x/silux
+# KIND: AppImage
+# SIZE: 46971384
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

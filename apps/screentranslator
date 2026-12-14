@@ -4,3 +4,6 @@ Screen capture, OCR and translation tool.
 ===
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://github.com/OneMoreGres/ScreenTranslator
+# KIND: AppImage
+# SIZE: 110032064
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *com_err2 *gpg-error *p11-kit *xcb-dri3 Host_Libraries

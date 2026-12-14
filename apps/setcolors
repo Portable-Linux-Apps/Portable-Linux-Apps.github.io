@@ -6,3 +6,6 @@ Another way to set colors in Linux shells.
 # SITES: https://github.com/Lateralus138/setcolors
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1303744
+# REQUIRES: FUSE2

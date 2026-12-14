@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dividebysandwich/stealth-mission-89
+# KIND: AppImage
+# SIZE: 105228792
+# REQUIRES: *asound2 Host_Libraries

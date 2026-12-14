@@ -6,3 +6,6 @@ Small and simple software for plotting data from serial port
 # SITES: https://hackaday.io/project/5334-serialplot-realtime-plotting-software
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36971712
+# REQUIRES: FUSE2 *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

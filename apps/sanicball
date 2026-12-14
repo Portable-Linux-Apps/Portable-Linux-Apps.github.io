@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/BK-TN/Sanicball
 # SOURCES: https://github.com/pkgforge-dev/Sanicball-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 134887697
+# REQUIRES: OpenGL

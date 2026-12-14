@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/danielpose1996-stack/signa
+# KIND: AppImage
+# SIZE: 50510328
+# REQUIRES: *lttng-ust Host_Libraries

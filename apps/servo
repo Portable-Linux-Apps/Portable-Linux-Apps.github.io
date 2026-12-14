@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/servo/servo
 # SOURCES: https://github.com/pkgforge-dev/servo-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 103613629
+# REQUIRES: OpenGL

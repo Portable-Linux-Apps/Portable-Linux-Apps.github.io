@@ -6,3 +6,5 @@ ShellCheck, a static analysis tool for shell scripts
 # SITES: https://github.com/koalaman/shellcheck
 # SOURCES: 
 # BUTTONS: 
+# KIND: Static Binary
+# SIZE: 1446328 8428483

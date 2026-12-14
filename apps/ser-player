@@ -6,3 +6,6 @@ A simple video player for playing SER files used for solar, lunar and planetary 
 # SITES: https://github.com/cgarry/ser-player
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21647336
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

@@ -8,3 +8,6 @@ It also includes a text-based debugger with an expression evaluator.
 # SITES: https://github.com/pkgforge-dev/sameboy-appimage
 # SOURCES: https://github.com/pkgforge-dev/sameboy-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18013314
+# REQUIRES: OpenGL

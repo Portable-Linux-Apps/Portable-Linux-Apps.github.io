@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/akhial/shpd-seed-seeker
+# KIND: AppImage
+# SIZE: 40327672
+# REQUIRES: *com_err2 *fribidi *gpg-error Host_Libraries

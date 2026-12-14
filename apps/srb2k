@@ -6,3 +6,6 @@ AppImage Packages for Sonic Robo Blast 2 Kart (SRB2Kart).
 # SITES: https://github.com/Lonsfor/srb2k-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14214336
+# REQUIRES: FUSE2 *asound2 *com_err2 *gpg-error *jack *p11-kit Host_Libraries

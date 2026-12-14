@@ -6,3 +6,6 @@ Open Source toolpath generator for 3D printers
 # SITES: https://slic3r.org/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25380704
+# REQUIRES: FUSE2 *GL1 *GLU1 *SM6 *Xi6 *Xxf86vm1 *cairo2 *crypto1 *gdk-x11-2.0 *gdk_pixbuf-2.0 *glib-2.0 *gobject-2.0 *gtk-x11-2.0 *pango-1.0 *pangocairo-1.0 *ssl1 Host_Libraries

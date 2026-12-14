@@ -6,3 +6,6 @@ Spek is an acoustic spectrum analyser written in C++. It uses FFmpeg libraries f
 # SITES: https://github.com/pkgforge-dev/spek-appimage
 # SOURCES: https://github.com/pkgforge-dev/spek-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 56019257
+# REQUIRES: OpenGL

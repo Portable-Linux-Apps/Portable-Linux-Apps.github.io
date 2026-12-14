@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alexwest1981/sonix
+# KIND: AppImage
+# SIZE: 15751672
+# REQUIRES: *asound2 Host_Libraries

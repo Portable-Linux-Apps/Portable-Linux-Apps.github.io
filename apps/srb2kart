@@ -10,3 +10,6 @@ available in the game.
 # SITES: https://github.com/pkgforge-dev/srb2kart-appimage
 # SOURCES: https://github.com/pkgforge-dev/srb2kart-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 222751602
+# REQUIRES: Host_Libraries

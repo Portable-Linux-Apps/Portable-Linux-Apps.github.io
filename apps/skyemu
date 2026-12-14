@@ -6,3 +6,6 @@ Game Boy Advance, Game Boy, Game Boy Color, and DS Emulator
 # SITES: https://github.com/skylersaleh/SkyEmu
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 36050473 69675207
+# REQUIRES: *OpenGL *Xcursor1 *Xi6 *asound2 Host_Libraries

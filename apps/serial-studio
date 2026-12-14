@@ -6,3 +6,6 @@ Multi-purpose serial data visualization & processing program.
 # SITES: https://github.com/Serial-Studio/Serial-Studio
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 303774200
+# REQUIRES: OpenGL

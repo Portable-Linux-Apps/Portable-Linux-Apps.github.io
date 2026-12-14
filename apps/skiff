@@ -6,3 +6,6 @@ A local cross-platform disk cleanup tool for inspecting caches, applications, du
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/s/skiff/1.avif https://pla-shots.mrcreamy112233.workers.dev/s/skiff/2.avif
 # SITES: https://github.com/DrizzleTime/Skiff
+# KIND: AppImage
+# SIZE: 82725368
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

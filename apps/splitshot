@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jklock/splitshot
+# KIND: AppImage
+# SIZE: 334864998
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *drm2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gthread-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *pcsclite1 *pulse *smime3 *tcl9.0 *tcl9tk9.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 *xcb-randr *xcb-sync1 *xcb-xfixes *xkbfile1 Host_Libraries

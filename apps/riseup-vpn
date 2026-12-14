@@ -13,3 +13,6 @@ Features:
 # SITES: https://riseup.net/vpn
 # SOURCES: https://github.com/pkgforge-dev/Riseup-VPN-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52698840
+# REQUIRES: OpenGL

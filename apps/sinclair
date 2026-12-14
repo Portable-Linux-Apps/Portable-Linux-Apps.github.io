@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wess/sinclair
+# KIND: AppImage
+# SIZE: 22751736
+# REQUIRES: OpenGL Vulkan

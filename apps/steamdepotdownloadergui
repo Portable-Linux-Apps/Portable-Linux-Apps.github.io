@@ -6,3 +6,6 @@ Easily download older versions of games from Steam using DepotDownloader.
 # SITES: https://github.com/mmvanheusden/SteamDepotDownloaderGUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 83638776
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

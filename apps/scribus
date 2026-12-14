@@ -6,3 +6,6 @@ Powerful desktop publishing software.
 # SITES: https://sourceforge.net/projects/scribus
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 133274104
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rompemu/romp
+# KIND: AppImage
+# SIZE: 31918584
+# REQUIRES: *EGL1 *pulse Host_Libraries

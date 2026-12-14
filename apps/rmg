@@ -6,3 +6,6 @@ Rosalie's Mupen GUI
 # SITES: https://github.com/Rosalie241/RMG
 # SOURCES: https://github.com/pkgforge-dev/RMG-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 175000056
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/selkies-project/selkies
+# KIND: AppImage
+# SIZE: 44382712
+# REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *xcb-dri3 *xcb-present Host_Libraries

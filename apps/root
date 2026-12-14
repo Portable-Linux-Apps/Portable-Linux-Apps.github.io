@@ -6,3 +6,6 @@ Voice, video, and chat plus powerful apps that help your community organize, gro
 # SITES: https://www.rootapp.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 258890232
+# REQUIRES: *Xinerama1 *Xt6 *Xtst6 Host_Libraries

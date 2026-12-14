@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mbezruchko/snowhush
+# KIND: AppImage
+# SIZE: 30153208
+# REQUIRES: *wayland-client *wayland-egl1 Host_Libraries

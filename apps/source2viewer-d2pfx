@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/j0nathan550/source2viewer-d2pfx
+# KIND: AppImage
+# SIZE: 81218040
+# REQUIRES: *lttng-ust Host_Libraries

@@ -6,3 +6,6 @@ Matrix client for desktop written in Kotlin and using the Matrix Rust SDK.
 # SITES: https://github.com/SchildiChat/schildi-revenge
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 199657976
+# REQUIRES: Host_Libraries

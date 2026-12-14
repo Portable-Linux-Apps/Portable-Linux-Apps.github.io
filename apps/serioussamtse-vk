@@ -6,3 +6,6 @@ Open source game engine version developed by Croteam for Serious Sam Classic wit
 # SITES: https://github.com/tx00100xt/SeriousSamClassic-VK
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 95376576
+# REQUIRES: FUSE2 *asound2 Host_Libraries

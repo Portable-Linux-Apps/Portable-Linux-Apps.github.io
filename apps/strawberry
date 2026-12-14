@@ -6,3 +6,6 @@ Unofficial AppImage of the strawberry music player
 # SITES: https://github.com/Samueru-sama/strawberry-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 99988003
+# REQUIRES: OpenGL

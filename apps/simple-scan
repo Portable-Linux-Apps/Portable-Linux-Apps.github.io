@@ -8,3 +8,6 @@
 # SITES: https://apps.gnome.org/en/SimpleScan
 # SOURCES: https://github.com/ivan-hc/GNOME3-appimages
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 42002936
+# REQUIRES: *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gtk-3 Host_Libraries

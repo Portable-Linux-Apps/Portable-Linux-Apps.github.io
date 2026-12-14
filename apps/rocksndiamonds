@@ -9,3 +9,6 @@ Be careful not to get crushed by falling rocks or killed by an enemy.
 # SITES: https://github.com/pkgforge-dev/RocksnDiamonds-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 131589634
+# REQUIRES: OpenGL

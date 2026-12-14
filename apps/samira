@@ -6,3 +6,6 @@ Steam achievement manager for Linux written with Tauri and Rust.
 # SITES: https://github.com/jsnli/Samira
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 139490496
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries
