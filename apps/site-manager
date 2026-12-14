@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/danidoble/site-manager
+# KIND: AppImage
+# SIZE: 45679808
+# REQUIRES: FUSE2 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

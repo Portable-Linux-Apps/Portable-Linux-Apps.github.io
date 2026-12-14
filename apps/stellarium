@@ -6,3 +6,6 @@ Stellarium is a free GPL software which renders realistic skies in real time wit
 # SITES: https://stellarium.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 577864896
+# REQUIRES: FUSE2

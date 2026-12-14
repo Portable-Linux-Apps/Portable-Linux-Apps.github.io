@@ -6,3 +6,6 @@ An open-source PlayStation 3 emulator/debugger written in C++.
 # SITES: https://github.com/RPCS3/rpcs3-binaries-linux
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 83977297
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *vulkan1 Host_Libraries

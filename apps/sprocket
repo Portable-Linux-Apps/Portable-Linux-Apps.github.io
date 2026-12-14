@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sprocketvideo/sprocket
+# KIND: AppImage
+# SIZE: 153311736
+# REQUIRES: *lttng-ust Host_Libraries

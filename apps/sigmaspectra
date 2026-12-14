@@ -6,3 +6,6 @@ Semi-automated selection and scaling of time series
 # SITES: https://github.com/arkottke/sigmaspectra
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25354144
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

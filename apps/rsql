@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rust-dd/rsql
+# KIND: AppImage
+# SIZE: 43743736
+# REQUIRES: *fribidi *gpg-error *harfbuzz Host_Libraries

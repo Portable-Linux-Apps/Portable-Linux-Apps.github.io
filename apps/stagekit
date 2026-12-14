@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sn4k3/stagekit
+# KIND: AppImage
+# SIZE: 45099512
+# REQUIRES: *lttng-ust Host_Libraries

@@ -6,3 +6,6 @@ Performs string manipulation tasks by learning from the provided example(s), ins
 # SITES: https://github.com/Inventitech/strans
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 32632552
+# REQUIRES: FUSE2 *curl4 *gssapi_krb52 *lttng-ust Host_Libraries

@@ -9,3 +9,6 @@ Chroot with ease featuring:
 # SITES: https://github.com/BobyMCbobs/simplechroot
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 105464
+# REQUIRES: FUSE2

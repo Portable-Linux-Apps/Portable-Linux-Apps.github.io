@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/leovan/scihubeva
+# KIND: AppImage
+# SIZE: 102450368
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt63DCore6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6LabsAnimation6 *Qt6LabsWavefrontMesh6 *Qt6Pdf6 *Qt6PdfQuick6 *Qt6Quick3D6 *Qt6Quick3DRuntimeRender6 *Qt6Quick3DUtils6 *Qt6QuickTimeline6 *Qt6QuickTimelineBlendTrees6 *Qt6ShaderTools6 *Qt6Sql6 *Qt6StateMachine6 *Qt6StateMachineQml6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *Qt6VirtualKeyboardSettings6 *drm2 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

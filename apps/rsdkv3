@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation
 # SOURCES: https://github.com/pkgforge-dev/RSDKv3-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18567127
+# REQUIRES: OpenGL

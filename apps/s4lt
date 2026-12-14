@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/museshift/s4lt
+# KIND: AppImage
+# SIZE: 189674688
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *pulse-mainloop-glib *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

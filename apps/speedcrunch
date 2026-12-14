@@ -10,3 +10,6 @@ SpeedCrunch is available for several platforms in a number of languages.
 # SITES: http://speedcrunch.org
 # SOURCES: https://github.com/pkgforge-dev/SpeedCrunch-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30564761
+# REQUIRES: OpenGL

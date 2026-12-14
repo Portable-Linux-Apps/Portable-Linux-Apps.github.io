@@ -25,3 +25,6 @@ Rnote is an open-source vector-based drawing app for sketching, handwritten note
 # SITES: https://github.com/pkgforge-dev/Rnote-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44620877
+# REQUIRES: OpenGL

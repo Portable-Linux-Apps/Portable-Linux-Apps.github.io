@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/blurite/rsprox
+# KIND: AppImage
+# SIZE: 54211776
+# REQUIRES: FUSE2 Host_Libraries

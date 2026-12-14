@@ -6,3 +6,6 @@ Shotcut - A powerful Video Editor.
 # SITES: https://www.shotcut.org
 # SOURCES: https://github.com/mltframework/shotcut
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 216413376
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *Qt6LabsAnimation6 *Qt6LabsPlatform6 *Qt6LabsQmlModels6 *Qt6LabsSettings6 *Qt6LabsSharedImage6 *Qt6LabsSynchronizer6 *Qt6LabsWavefrontMesh6 *Qt6QmlCore6 *Qt6QmlLocalStorage6 *Qt6QmlXmlListModel6 *Qt6QuickEffects6 *Qt6QuickParticles6 *Qt6QuickShapesDesignHelpers6 *Qt6QuickTest6 *Qt6QuickVectorImage6 *Qt6QuickVectorImageHelpers6 *Qt6Test6 *Qt6WlShellIntegration6 *X11-xcb1 *asound2 *atk-1.0 *avcodec61 *avformat61 *avutil59 *cairo2 *com_err2 *drm2 *fribidi *gbm1 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *harfbuzz *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *swresample5 *swscale8 *va-drm2 *va-x112 *va2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

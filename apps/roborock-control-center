@@ -6,3 +6,6 @@ Control Your Xiaomi Vacuum
 # SITES: https://github.com/LazyT/rrcc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43761704
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error Host_Libraries

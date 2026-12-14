@@ -16,3 +16,6 @@ SEGA Mega Drive & Genesis Classics collection installed on Steam.
 # SITES: https://github.com/pkgforge-dev/Sonic-3-AIR-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29358568
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bytespiller/sidplaywx
+# KIND: AppImage
+# SIZE: 26548728
+# REQUIRES: *SM6 *X11-xcb1 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *jack *wayland-client Host_Libraries

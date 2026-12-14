@@ -6,3 +6,6 @@ RuneLite is a free, open source OldSchool RuneScape client.
 # SITES: https://runelite.net/
 # SOURCES: https://github.com/runelite/launcher
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44784120
+# REQUIRES: Host_Libraries

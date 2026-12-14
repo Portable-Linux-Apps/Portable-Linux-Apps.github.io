@@ -6,3 +6,6 @@ SmartServoGui helps you scan for servo devices easily view and tweak their
 # SITES: https://github.com/emericg/SmartServoFramework
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23214008
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

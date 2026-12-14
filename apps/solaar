@@ -10,3 +10,5 @@ Solaar's GUI normally uses an icon in the system tray and starts with its main w
 # SITES: https://github.com/pkgforge-dev/solaar-appimage
 # SOURCES: https://github.com/pkgforge-dev/solaar-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31742757

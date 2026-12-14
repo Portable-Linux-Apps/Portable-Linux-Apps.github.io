@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hultwl/rufux
+# KIND: AppImage
+# SIZE: 34601464
+# REQUIRES: *com_err2 *gdk-3 *gpg-error *gtk-3 *javascriptcoregtk-4.1 *soup-3.0 *webkit2gtk-4.1 Host_Libraries

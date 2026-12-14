@@ -6,3 +6,6 @@ OBS Studio with RPAN integration
 # SITES: https://github.com/reddit/rpan-studio
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 113238056
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *p11-kit *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

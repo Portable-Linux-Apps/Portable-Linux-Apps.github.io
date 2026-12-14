@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/skwir-org/skwir
+# KIND: AppImage
+# SIZE: 219929080
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *drm2 *gbm1 Host_Libraries

@@ -21,3 +21,6 @@ This is the portable official version converted to an AppImage by the Portable L
 # SITES: https://github.com/ruffle-rs/ruffle
 # SOURCES: https://github.com/Portable-Linux-Apps/ruffle-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13428864
+# REQUIRES: *asound2 Host_Libraries

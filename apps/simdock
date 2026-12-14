@@ -6,3 +6,6 @@ Small dock with pseudo-transparency and good window handling.
 # SITES: https://github.com/onli/simdock
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35964096
+# REQUIRES: FUSE2 *SM6 *X11-xcb1 *fribidi *gpg-error *harfbuzz Host_Libraries

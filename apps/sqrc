@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/koutoftimer/sqrc
+# KIND: AppImage
+# SIZE: 58057920
+# REQUIRES: FUSE2 *graphite23 Host_Libraries

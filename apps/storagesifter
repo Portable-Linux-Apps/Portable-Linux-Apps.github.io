@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fopull-llc/storagesifter
+# KIND: AppImage
+# SIZE: 8292856
+# REQUIRES: *asound2 Host_Libraries

@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/RHY3756547/Simitone
 # SOURCES: https://github.com/pkgforge-dev/Simitone-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 122332847
+# REQUIRES: OpenGL

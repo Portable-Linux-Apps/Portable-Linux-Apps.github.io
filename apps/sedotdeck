@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: Installed_games_with_update_status::https://pla-shots.mrcreamy112233.workers.dev/s/sedotdeck/98bf663a343c6eb6.avif Browsing_the_Recomp_Haven_catalog::https://pla-shots.mrcreamy112233.workers.dev/s/sedotdeck/b4c7c120c8fd5476.avif Searching_GitHub_for_a_port::https://pla-shots.mrcreamy112233.workers.dev/s/sedotdeck/a8d61921419996fb.avif
 # SITES: https://github.com/intermission88/sedotdeck
+# KIND: AppImage
+# SIZE: 80218616
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A graphical processor simulator and assembly editor for the RISC-V ISA.
 # SITES: https://github.com/mortbopet/Ripes
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34400760
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

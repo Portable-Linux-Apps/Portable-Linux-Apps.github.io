@@ -6,3 +6,6 @@ Tiny, but powerful mathematical program with WYSIWYG editor and complete units o
 # SITES: https://github.com/gntech/smath-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12235968
+# REQUIRES: FUSE2

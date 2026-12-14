@@ -6,3 +6,6 @@ Simutrans is a freeware and open-source transportation simulator. Your goal is t
 # SITES: https://github.com/pkgforge-dev/Simutrans-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 62614823
+# REQUIRES: OpenGL

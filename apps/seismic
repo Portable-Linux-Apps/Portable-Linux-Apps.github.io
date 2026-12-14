@@ -6,3 +6,6 @@ A taskbar app for displaying USGS magnitude 2.5+ earthquakes from the past day.
 # SITES: https://github.com/breadthe/seismic
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 77792448
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

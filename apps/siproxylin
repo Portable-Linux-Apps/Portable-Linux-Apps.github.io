@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/confund0/siproxylin
+# KIND: AppImage
+# SIZE: 281797824
+# REQUIRES: FUSE2 *Qt63DAnimation6 *Qt63DCore6 *Qt63DExtras6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DRender6 *Qt6Charts6 *Qt6DataVisualization6 *Qt6Designer6 *Qt6EglFsKmsGbmSupport6 *Qt6Graphs6 *Qt6GraphsWidgets6 *Qt6Multimedia6 *Qt6MultimediaWidgets6 *Qt6Network6 *Qt6NetworkAuth6 *Qt6OpenGL6 *Qt6OpenGLWidgets6 *Qt6Pdf6 *Qt6PdfWidgets6 *Qt6Positioning6 *Qt6PositioningQuick6 *Qt6PrintSupport6 *Qt6Qml6 *Qt6QmlCompiler6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6Quick3D6 *Qt6Quick3DAssetImport6 *Qt6Quick3DIblBaker6 *Qt6Quick3DRuntimeRender6 *Qt6Quick3DUtils6 *Qt6QuickControls26 *Qt6QuickControls2Impl6 *Qt6QuickShapes6 *Qt6QuickTemplates26 *Qt6QuickTest6 *Qt6QuickVectorImageGenerator6 *Qt6QuickWidgets6 *Qt6Sensors6 *Qt6SerialPort6 *Qt6ShaderTools6 *Qt6Sql6 *Qt6Svg6 *Qt6SvgWidgets6 *Qt6Test6 *Qt6UiTools6 *Qt6WebEngineCore6 *Qt6WebEngineQuick6 *Qt6WebEngineWidgets6 *Qt6Xml6 *X11-xcb1 *avcodec61 *avformat61 *avutil59 *drm2 *gbm1 *pcsclite1 *speechd2 *swresample5 *swscale8 *xcb-sync1 Host_Libraries

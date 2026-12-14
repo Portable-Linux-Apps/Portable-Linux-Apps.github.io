@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Interrupt/systemshock
 # SOURCES: https://github.com/pkgforge-dev/shockolate-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21878129
+# REQUIRES: OpenGL

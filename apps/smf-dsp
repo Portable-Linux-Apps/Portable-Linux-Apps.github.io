@@ -6,3 +6,6 @@ Standard MIDI file player
 # SITES: https://github.com/jpcima/smf-dsp
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17534952
+# REQUIRES: FUSE2 *asound2 *gpg-error *jack Host_Libraries

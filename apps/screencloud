@@ -6,3 +6,6 @@ Capture and share screenshots easily
 # SITES: https://github.com/olav-st/screencloud
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 101844160
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

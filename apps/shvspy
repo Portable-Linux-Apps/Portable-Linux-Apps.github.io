@@ -6,3 +6,6 @@ Qt GUI tool for shvbroker administration and browsing.
 # SITES: https://github.com/silicon-heaven/shvspy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29166072
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 Host_Libraries

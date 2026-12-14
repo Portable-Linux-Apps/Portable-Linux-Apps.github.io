@@ -6,3 +6,6 @@ A dictionary CLI tool written in Rust inspired by BetaPictoris' dict  as well as
 # SITES: https://github.com/Idontknow13/rustdict
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 8349888 8359007
+# REQUIRES: *crypto11 *ssl11 Host_Libraries

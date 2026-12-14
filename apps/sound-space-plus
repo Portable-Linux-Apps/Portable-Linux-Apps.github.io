@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/David20122/sound-space-plus
 # SOURCES: https://github.com/pkgforge-dev/sound-space-plus-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 113845597
+# REQUIRES: OpenGL

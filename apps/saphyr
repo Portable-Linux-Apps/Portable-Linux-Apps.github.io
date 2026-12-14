@@ -6,3 +6,6 @@ A C++ like compiler.
 # SITES: https://github.com/jdm64/saphyr
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1361088
+# REQUIRES: FUSE2 *crypto11 Host_Libraries

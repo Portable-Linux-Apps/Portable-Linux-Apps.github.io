@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/evtest-hash/rockchip-flash-tool
+# KIND: AppImage
+# SIZE: 83319288
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zecoxao/spu_iso_tool
+# KIND: AppImage
+# SIZE: 29723128
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 Host_Libraries

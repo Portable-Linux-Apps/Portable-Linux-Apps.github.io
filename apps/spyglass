@@ -6,3 +6,6 @@ A personal search engine:  Create a searchable library from your personal docume
 # SITES: https://github.com/spyglass-search/spyglass
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 115430592
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

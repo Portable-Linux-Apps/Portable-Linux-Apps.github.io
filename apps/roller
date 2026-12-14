@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/FatalDecomp/ROLLER
 # SOURCES: https://github.com/pkgforge-dev/ROLLER-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52714429
+# REQUIRES: OpenGL

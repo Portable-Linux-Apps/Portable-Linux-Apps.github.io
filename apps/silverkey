@@ -6,3 +6,6 @@ The best Qt Application Ever
 # SITES: https://github.com/metacoma/silverkey
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 25442232
+# REQUIRES: FUSE2 *GL1 *drm2 *glib-2.0 Host_Libraries

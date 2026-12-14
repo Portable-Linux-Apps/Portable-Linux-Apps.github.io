@@ -6,3 +6,6 @@ A free open-source audio editor based on Audacity focusing on general  improveme
 # SITES: https://github.com/tenacityteam/saucedacity
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26895552
+# REQUIRES: FUSE2 *asound2 *atk-1.0 *fribidi *harfbuzz *thai Host_Libraries

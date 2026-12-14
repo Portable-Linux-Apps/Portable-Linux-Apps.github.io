@@ -6,3 +6,6 @@
 # SITES: https://github.com/oskardolch/SteamCAD
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4845608
+# REQUIRES: FUSE2 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

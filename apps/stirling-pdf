@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Stirling-Tools/Stirling-PDF
 # SOURCES: https://github.com/pkgforge-dev/Stirling-PDF-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 315862986
+# REQUIRES: OpenGL

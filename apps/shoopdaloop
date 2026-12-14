@@ -6,3 +6,6 @@ A (live) looping application with DAW elements.
 # SITES: https://github.com/SanderVocke/shoopdaloop
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 73546232
+# REQUIRES: *EGL1 *GLX *OpenGL *asound2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

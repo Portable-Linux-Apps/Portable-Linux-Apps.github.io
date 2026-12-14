@@ -6,3 +6,6 @@ Simplex for optimization problems.
 # SITES: https://github.com/xeland314/simplex
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 142292160
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -6,3 +6,6 @@ Unity Roguelike tutorial Game.
 # SITES: https://github.com/RomainL972/Scavengers
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33275848
+# REQUIRES: OpenGL FUSE2

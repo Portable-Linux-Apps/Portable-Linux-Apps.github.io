@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nsaintot/stemd
+# KIND: AppImage
+# SIZE: 1067104760
+# REQUIRES: *cuda1 Host_Libraries

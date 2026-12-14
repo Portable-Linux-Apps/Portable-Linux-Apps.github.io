@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/Rubberduckycooly/Sonic-Mania-Decompilation
 # SOURCES: https://github.com/pkgforge-dev/Sonic-Mania-Decompilation-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20433519
+# REQUIRES: OpenGL

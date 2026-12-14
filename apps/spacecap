@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mgerb/spacecap
+# KIND: AppImage
+# SIZE: 26999288
+# REQUIRES: *fribidi *harfbuzz *vulkan1 *wayland-client Host_Libraries

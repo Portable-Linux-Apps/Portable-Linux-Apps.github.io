@@ -6,3 +6,6 @@ A Spotify player in the terminal with full feature parity.
 # SITES: https://github.com/aome510/spotify-player
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 48100399 211660999
+# REQUIRES: *asound2 Host_Libraries

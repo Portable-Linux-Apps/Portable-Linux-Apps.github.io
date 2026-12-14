@@ -6,3 +6,6 @@ A simple plotting utility for dynamical systems.
 # SITES: https://github.com/babaissarkar/ssplot
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34204152
+# REQUIRES: Host_Libraries

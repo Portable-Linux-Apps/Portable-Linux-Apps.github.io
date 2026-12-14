@@ -6,3 +6,6 @@ View runs from your Garmin brand watch
 # SITES: https://github.com/cprevallet/siliconsneaker
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 74953920
+# REQUIRES: OpenGL FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thefixinhixon/splosionmanrecomp
+# KIND: AppImage
+# SIZE: 57661944
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *gpg-error *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

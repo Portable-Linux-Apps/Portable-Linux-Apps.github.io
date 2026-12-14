@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tvyrval/spoon-save-editor
+# KIND: AppImage
+# SIZE: 36472000
+# REQUIRES: FUSE2 *EGL1 *GLX *GLdispatch *glib-2.0 *harfbuzz Host_Libraries

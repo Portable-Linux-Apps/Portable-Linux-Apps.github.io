@@ -6,3 +6,5 @@ Reverse engineered port of \"3D Pinball for Windows – Space Cadet\" to Linux.
 # SITES: https://github.com/ivan-hc/Spacecadetpinball-git-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61803000

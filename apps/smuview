@@ -6,3 +6,6 @@ A Qt based source measure unit GUI for sigrok
 # SITES: https://github.com/knarfS/smuview
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47917560
+# REQUIRES: *GL1 *com_err2 *gpg-error *harfbuzz *usb-1.0 Host_Libraries

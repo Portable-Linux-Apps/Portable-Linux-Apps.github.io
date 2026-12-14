@@ -11,3 +11,6 @@ games provided.
 # SITES: https://github.com/pkgforge-dev/SRB2-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 193467363
+# REQUIRES: OpenGL

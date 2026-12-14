@@ -6,3 +6,6 @@ I/Q recorder and processor using SoapySDR as backend
 # SITES: https://github.com/mryndzionek/composable-sdr
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4349928
+# REQUIRES: FUSE2 Host_Libraries

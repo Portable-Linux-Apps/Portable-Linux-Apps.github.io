@@ -6,3 +6,6 @@ A challenging tower conquest board game inspired by "Mixtour".
 # SITES: https://github.com/ElTh0r0/stackandconquer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29862392
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

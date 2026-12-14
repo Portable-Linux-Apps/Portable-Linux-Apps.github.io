@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/0xpd33/sonori
+# KIND: AppImage
+# SIZE: 32274936
+# REQUIRES: *asound2 *vulkan1 Host_Libraries

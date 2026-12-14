@@ -6,3 +6,6 @@ SimpleX - the first messaging platform operating without user identifiers  of an
 # SITES: https://github.com/simplex-chat/simplex-chat
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 294898168
+# REQUIRES: Host_Libraries

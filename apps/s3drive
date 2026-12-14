@@ -6,3 +6,6 @@ Convert S3, SFTP, WebDAV or Rclone back-end into your encrypted storage.
 # SITES: https://github.com/s3drive/app
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 284083392
+# REQUIRES: FUSE2 *wayland-cursor Host_Libraries

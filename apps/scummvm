@@ -18,3 +18,6 @@ some really obscure adventures and truly hidden gems to explore.
 # SITES: https://github.com/pkgforge-dev/ScummVM-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 146899184
+# REQUIRES: OpenGL

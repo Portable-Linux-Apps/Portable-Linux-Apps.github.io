@@ -6,3 +6,6 @@ Virtual / remote desktop infrastructure for everyone!  Open source TeamViewer / 
 # SITES: https://github.com/rustdesk/rustdesk
 # SOURCES: https://github.com/pkgforge-dev/RustDesk-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 89033208
+# REQUIRES: OpenGL

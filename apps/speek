@@ -6,3 +6,6 @@ Privacy focused messenger that doesn't trust anyone  with your identity, your co
 # SITES: https://github.com/Speek-App/Speek
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 152241344
+# REQUIRES: OpenGL FUSE2

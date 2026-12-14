@@ -6,3 +6,6 @@ RSS Guard is simple feed reader which supports RSS/ATOM/JSON and many web-based 
 # SITES: https://github.com/martinrotter/rssguard
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 161843413
+# REQUIRES: OpenGL

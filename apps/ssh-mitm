@@ -6,3 +6,5 @@ ssh mitm server for security audits supporting public key  authentication, sessi
 # SITES: https://github.com/ssh-mitm/ssh-mitm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 57768440

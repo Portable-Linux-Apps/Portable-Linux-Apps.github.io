@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thetrackercouncil/smz3randomizer
+# KIND: AppImage
+# SIZE: 107219448
+# REQUIRES: *Xinerama1 *Xt6 *Xtst6 *lttng-ust Host_Libraries
