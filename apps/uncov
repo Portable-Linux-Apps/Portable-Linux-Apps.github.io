@@ -7,3 +7,6 @@ uncov(er) is a tool that collects and processes
 # SITES: https://github.com/xaizek/uncov
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17994944
+# REQUIRES: FUSE2

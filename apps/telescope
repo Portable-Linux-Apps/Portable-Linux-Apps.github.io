@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/stardustxr/telescope
+# KIND: AppImage
+# SIZE: 112171512
+# REQUIRES: *asound2 *wayland-client Host_Libraries

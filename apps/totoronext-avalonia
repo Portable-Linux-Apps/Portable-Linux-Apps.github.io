@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/insomniachi/totoronext-avalonia
+# KIND: AppImage
+# SIZE: 139176440
+# REQUIRES: *lttng-ust Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mdomangue26/thebigs2
+# KIND: AppImage
+# SIZE: 13101560
+# REQUIRES: *SDL3 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/clwury/tiny-player
+# KIND: AppImage
+# SIZE: 34834936
+# REQUIRES: *asound2 *drm2 *va-drm2 *va2 *vulkan1 Host_Libraries

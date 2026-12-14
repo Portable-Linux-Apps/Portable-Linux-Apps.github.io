@@ -10,3 +10,6 @@ This is an unofficial community AppImage repackaging, not affiliated with or end
 # SITES: https://github.com/pkgforge-dev/unityhub-appimage
 # SOURCES: https://github.com/pkgforge-dev/unityhub-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 206640636
+# REQUIRES: OpenGL Vulkan

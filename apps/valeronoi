@@ -6,3 +6,6 @@ Valeronoi is a companion app for Valetudo for generating WiFi heat maps.
 # SITES: https://github.com/ccoors/Valeronoi
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33921528
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

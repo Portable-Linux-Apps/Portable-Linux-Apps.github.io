@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/enapt/swarmllm
+# KIND: AppImage
+# SIZE: 748009976
+# REQUIRES: *cuda1 Host_Libraries

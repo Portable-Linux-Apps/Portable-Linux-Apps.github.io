@@ -9,3 +9,6 @@ The source code is freely available under the terms of the GNU General Public Li
 # SITES: https://github.com/pkgforge-dev/Supermodel-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 19827636
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shulc/vibe3d
+# KIND: AppImage
+# SIZE: 21828800
+# REQUIRES: FUSE2 *GL1 *gpg-error *wayland-client Host_Libraries

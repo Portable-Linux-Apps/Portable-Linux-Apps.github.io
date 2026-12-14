@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/tombarecomp
+# KIND: AppImage
+# SIZE: 86010360
+# REQUIRES: *GL1 Host_Libraries

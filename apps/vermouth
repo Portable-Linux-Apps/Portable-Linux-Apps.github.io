@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dekomote/vermouth
+# KIND: AppImage
+# SIZE: 58644984
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz *wayland-client Host_Libraries

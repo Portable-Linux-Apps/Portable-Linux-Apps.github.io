@@ -6,3 +6,6 @@ Tile map editor
 # SITES: https://github.com/bjorn/tiled
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47286776
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *python3.101 Host_Libraries

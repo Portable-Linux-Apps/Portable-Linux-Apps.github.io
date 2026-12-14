@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/code3-dev/vandcloud
+# KIND: AppImage
+# SIZE: 26839544
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

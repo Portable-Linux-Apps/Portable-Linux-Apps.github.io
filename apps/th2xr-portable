@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ripdog/th2xr-portable
+# KIND: AppImage
+# SIZE: 63449592
+# REQUIRES: *X11-xcb1 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *xcb-dri3 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/toddler-boy/ultraview
+# KIND: AppImage
+# SIZE: 15419896
+# REQUIRES: *EGL1 *GL1 *asound2 Host_Libraries

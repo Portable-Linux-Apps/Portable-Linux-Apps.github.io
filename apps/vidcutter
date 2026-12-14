@@ -6,3 +6,6 @@ VidCutter - the simplest + fastest video cutter & joiner.
 # SITES: https://github.com/ozmartian/vidcutter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 158535656
+# REQUIRES: FUSE2 *EGL1 *GL1 *asound2 *cairo2 *com_err2 *drm2 *fribidi *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *gssapi_krb52 *harfbuzz *jack *ndr-krb5pac *p11-kit *pango-1.0 *pangocairo-1.0 *tasn16 *usb-1.0 Host_Libraries

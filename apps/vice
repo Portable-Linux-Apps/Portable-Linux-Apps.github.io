@@ -6,3 +6,6 @@ VICE is a free and cross-platform emulator for Commodore's 8-bit computers.
 # SITES: https://github.com/pkgforge-dev/vice-appimage
 # SOURCES: https://github.com/pkgforge-dev/vice-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37654615
+# REQUIRES: OpenGL

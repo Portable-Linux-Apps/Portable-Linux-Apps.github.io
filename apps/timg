@@ -6,3 +6,6 @@ A terminal image and video viewer.
 # SITES: https://github.com/hzeller/timg
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4908224
+# REQUIRES: FUSE2

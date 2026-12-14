@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/james-honeybadger/time_warp_studio
+# KIND: AppImage
+# SIZE: 44308984
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

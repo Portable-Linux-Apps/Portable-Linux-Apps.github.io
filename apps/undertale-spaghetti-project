@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/USPAssets/Installer
+# KIND: AppImage
+# SIZE: 61331960
+# REQUIRES: *lttng-ust Host_Libraries

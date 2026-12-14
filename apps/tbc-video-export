@@ -6,3 +6,6 @@ Tool for exporting S-Video and CVBS-type TBCs to video files.
 # SITES: https://github.com/JuniorIsAJitterbug/tbc-video-export
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22728680
+# REQUIRES: FUSE2

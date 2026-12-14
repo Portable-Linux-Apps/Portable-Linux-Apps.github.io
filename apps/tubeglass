@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/flawlesscode254/tubeglass
+# KIND: AppImage
+# SIZE: 39385592
+# REQUIRES: *asound2 Host_Libraries

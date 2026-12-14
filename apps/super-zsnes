@@ -13,3 +13,6 @@ Features:
 # SITES: https://zsnes.com/
 # SOURCES: https://github.com/pkgforge-dev/super-zsnes-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 113799023
+# REQUIRES: OpenGL

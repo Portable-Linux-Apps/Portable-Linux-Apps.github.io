@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.sview.ru/ https://www.sview.ru
 # SOURCES: https://github.com/pkgforge-dev/sView-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 46697335
+# REQUIRES: OpenGL

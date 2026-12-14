@@ -6,3 +6,6 @@ An easy-to-use, cross-platform multi-track audio editor/recorder.
 # SITES: https://tenacityaudio.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53041656
+# REQUIRES: *SM6 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

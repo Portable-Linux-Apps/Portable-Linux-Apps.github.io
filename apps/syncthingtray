@@ -6,3 +6,6 @@ Tray application and Dolphin/Plasma integration for Syncthing.
 # SITES: https://github.com/Martchus/syncthingtray
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36535308
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 Host_Libraries

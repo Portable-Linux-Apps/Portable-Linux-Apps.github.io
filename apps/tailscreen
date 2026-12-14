@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/middle-management/tailscreen
+# KIND: AppImage
+# SIZE: 93178360
+# REQUIRES: *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *pipewire-0.3 *wayland-client Host_Libraries

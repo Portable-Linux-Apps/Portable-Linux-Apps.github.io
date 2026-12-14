@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wicanr2/u2-cht
+# KIND: AppImage
+# SIZE: 15131840
+# REQUIRES: FUSE2 *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

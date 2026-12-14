@@ -6,3 +6,6 @@ TidyBit is a simple handy tool that can organize messy collection of files and m
 # SITES: https://github.com/Veda-Swaroop/TidyBit
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 66382328
+# REQUIRES: *EGL1 *GL1 *drm2 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

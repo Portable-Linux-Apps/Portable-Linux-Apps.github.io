@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/atac-helicopter/vaultsync
+# KIND: AppImage
+# SIZE: 52966592
+# REQUIRES: FUSE2 *lttng-ust Host_Libraries

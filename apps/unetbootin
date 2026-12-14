@@ -4,3 +4,6 @@ UNetbootin installs Linux/BSD distributions to a partition or USB drive
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/u/unetbootin/1.avif https://pla-shots.mrcreamy112233.workers.dev/u/unetbootin/2.avif https://pla-shots.mrcreamy112233.workers.dev/u/unetbootin/3.avif
 # SITES: http://unetbootin.github.io
+# KIND: Static Binary
+# SIZE: 5373532 5389069
+# REQUIRES: *wayland-cursor Host_Libraries

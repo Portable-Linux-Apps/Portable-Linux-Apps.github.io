@@ -6,3 +6,6 @@ Vial is an open-source cross-platform (Windows, Linux and Mac)  GUI and a QMK fo
 # SITES: https://get.vial.today/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 40045048
+# REQUIRES: *EGL1 *GL1 *Qt5EglFSDeviceIntegration5 *X11-xcb1 *Xi6 *atk-1.0 *cairo-gobject2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *gpg-error *gtk-3 *harfbuzz *usb-1.0 Host_Libraries

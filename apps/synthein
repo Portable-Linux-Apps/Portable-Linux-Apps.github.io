@@ -6,3 +6,6 @@ A space ship building and combat game
 # SITES: https://github.com/synthein/synthein
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3890760
+# REQUIRES: OpenGL FUSE2

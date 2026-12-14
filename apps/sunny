@@ -6,3 +6,6 @@ Simple and beautiful screenshot software that supports Windows, macOS, and Linux
 # SITES: https://github.com/XMuli/SunnyPages
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43541696
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

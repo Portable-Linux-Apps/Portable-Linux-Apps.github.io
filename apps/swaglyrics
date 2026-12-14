@@ -6,3 +6,6 @@ SwagLyrics AppImage (unofficial)
 # SITES: https://github.com/srevinsaju/swaglyrics-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23863336
+# REQUIRES: FUSE2

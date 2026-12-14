@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zunath/swlor_nwn
+# KIND: AppImage
+# SIZE: 79526392
+# REQUIRES: *lttng-ust Host_Libraries

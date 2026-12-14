@@ -18,3 +18,6 @@
 # SITES: https://github.com/pkgforge-dev/Tagger-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61510203
+# REQUIRES: OpenGL

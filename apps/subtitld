@@ -6,3 +6,6 @@ Transform your video content creation with Subtitld, the open source software th
 # SITES: https://subtitld.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 407689720
+# REQUIRES: *EGL1 *GL1 *asound2 *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

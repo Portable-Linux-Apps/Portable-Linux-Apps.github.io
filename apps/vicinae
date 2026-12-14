@@ -6,3 +6,6 @@ A high-performance, native launcher for your desktop built with C++ and Qt. Nati
 # SITES: https://github.com/vicinaehq/vicinae
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 129636856
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

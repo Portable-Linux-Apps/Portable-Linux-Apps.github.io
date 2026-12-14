@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/verzeta/verzeta-studio
+# KIND: AppImage
+# SIZE: 226671096
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *wayland-client *xcb-dri3 Host_Libraries

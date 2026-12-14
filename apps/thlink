@@ -6,3 +6,6 @@ Touhou Project Game Netplay Tool 支持非想天则和凭依华观战的 通用�
 # SITES: https://github.com/weilinfox/youmu-thlink
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37668032
+# REQUIRES: FUSE2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries

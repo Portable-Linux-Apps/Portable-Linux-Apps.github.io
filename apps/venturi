@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/venturivideo/venturi
+# KIND: AppImage
+# SIZE: 38525432
+# REQUIRES: *asound2 Host_Libraries

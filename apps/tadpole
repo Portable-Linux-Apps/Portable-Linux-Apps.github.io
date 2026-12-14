@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bubbletoptag/tadpole
+# KIND: AppImage
+# SIZE: 25852408
+# REQUIRES: */tree/deps/python/lib/../lib/libpython3.121 *GL1 *Xcursor1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *Xss1 *Xxf86vm1 *asound2 *decor-0 *drm2 *gbm1 *pulse *tcl9.0 *tcl9tk9.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

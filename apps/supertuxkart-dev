@@ -14,3 +14,6 @@ Karts. Nitro. Action!
 # SITES: https://supertuxkart.net
 # SOURCES: https://supertuxkart.net https://github.com/ivan-hc/SuperTuxKart-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 685304312
+# REQUIRES: OpenGL

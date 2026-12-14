@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/moaref1/surface3d
+# KIND: AppImage
+# SIZE: 78850552
+# REQUIRES: *vulkan1 Host_Libraries

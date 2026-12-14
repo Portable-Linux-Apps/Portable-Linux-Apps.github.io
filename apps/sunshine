@@ -6,3 +6,6 @@ Sunshine is a Gamestream host for Moonlight.
 # SITES: https://github.com/LizardByte/Sunshine
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 47606264
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz *pipewire-0.3 *va-drm2 *va2 *wayland-client Host_Libraries

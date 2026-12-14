@@ -6,3 +6,6 @@ Todo list for the Bash command line.
 # SITES: https://github.com/Lateralus138/todo-bash
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 204840
+# REQUIRES: FUSE2

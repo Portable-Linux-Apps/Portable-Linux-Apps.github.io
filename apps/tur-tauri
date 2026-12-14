@@ -15,3 +15,6 @@ Say goodbye to bloated, ad-filled download managers. Tur is fully open-source, d
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/t/tur-tauri/1.avif https://pla-shots.mrcreamy112233.workers.dev/t/tur-tauri/2.avif
 # SITES: https://github.com/greykaizen/tur-tauri
 # BUTTONS: tur-rs::https://github.com/greykaizen/tur-rs
+# KIND: AppImage
+# SIZE: 86497784
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

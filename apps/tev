@@ -6,3 +6,6 @@ High dynamic range (HDR) image viewer for people who care about colors.
 # SITES: https://github.com/tom94/tev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14875128
+# REQUIRES: *GL1 *gpg-error *wayland-client Host_Libraries

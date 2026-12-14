@@ -24,3 +24,6 @@ The included CLI works on the same file-backed notes so shell scripts, automatio
 # SITES: https://github.com/pkgforge-dev/swiftynotes-appimage
 # SOURCES: https://github.com/pkgforge-dev/swiftynotes-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 63627627
+# REQUIRES: OpenGL

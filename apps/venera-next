@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cyrilpeng/venera-next
+# KIND: AppImage
+# SIZE: 126437880
+# REQUIRES: *EGL1 *GL1 *drm2 *gbm1 Host_Libraries

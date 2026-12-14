@@ -6,3 +6,6 @@ TrenchBroom is a modern cross-platform level editor for Quake-engine based games
 # SITES: https://github.com/kduske/TrenchBroom
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 59073728
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

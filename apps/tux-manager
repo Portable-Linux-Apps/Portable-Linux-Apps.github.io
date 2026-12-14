@@ -6,3 +6,6 @@
 # SITES: https://github.com/benapetr/TuxManager
 # SOURCES: https://github.com/benapetr/TuxManager
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29104632
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

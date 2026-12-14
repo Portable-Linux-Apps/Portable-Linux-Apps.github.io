@@ -6,3 +6,6 @@ A transport stream muxer for remuxing/muxing elementary streams, EVO/VOB/MPG, MK
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://github.com/justdan96/tsMuxer
+# KIND: AppImage
+# SIZE: 32150720
+# REQUIRES: FUSE2 *GL1 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ This tool parses a JSON config file and loads a highly customizable menu of shel
 # SITES: https://github.com/Lateralus138/UniShellect
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 946216
+# REQUIRES: FUSE2

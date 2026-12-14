@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pystoyplayer/subvost-vpn
+# KIND: AppImage
+# SIZE: 87120376
+# REQUIRES: *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

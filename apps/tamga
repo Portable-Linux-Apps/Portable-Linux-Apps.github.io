@@ -6,3 +6,6 @@ A 3D sculpting, sketching, and stylized rendering app.
 # SITES: https://github.com/galata-ink/tamga-releases
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 94337528
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

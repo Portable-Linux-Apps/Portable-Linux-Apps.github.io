@@ -6,3 +6,6 @@ SuperTux is a open-source classic 2D jump'n run sidescroller game in a style sim
 # SITES: https://www.supertux.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 304126456
+# REQUIRES: *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries

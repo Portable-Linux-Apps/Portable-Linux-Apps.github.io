@@ -6,3 +6,6 @@ A tag-based filesystem written in Rust.
 # SITES: https://github.com/amoffat/supertag
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4247528
+# REQUIRES: FUSE2

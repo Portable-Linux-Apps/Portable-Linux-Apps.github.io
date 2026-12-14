@@ -6,3 +6,6 @@ A cross-platform NES emulator written in Rust using wgpu.
 # SITES: https://github.com/lukexor/tetanes
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13056504
+# REQUIRES: *asound2 Host_Libraries

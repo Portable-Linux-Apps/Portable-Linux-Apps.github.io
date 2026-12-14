@@ -16,3 +16,6 @@ direction as the ball makes it dip towards the ground.
 # SITES: https://github.com/pkgforge-dev/Tux-Football-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35343698
+# REQUIRES: OpenGL

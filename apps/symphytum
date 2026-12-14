@@ -6,3 +6,6 @@ Personal Database Software.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/s/symphytum/1.avif https://raw.githubusercontent.com/giowck/symphytum/master/stuff/screenshots/dynamic_layout.gif https://pla-shots.mrcreamy112233.workers.dev/s/symphytum/2.avif https://pla-shots.mrcreamy112233.workers.dev/s/symphytum/3.avif
 # SITES: https://git.io/fxdRt
+# KIND: AppImage
+# SIZE: 42496040
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error *p11-kit Host_Libraries

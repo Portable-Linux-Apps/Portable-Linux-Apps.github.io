@@ -7,3 +7,6 @@ firmware image into a tree structure, verifies image integrity and provides a GU
 # SITES: https://github.com/pkgforge-dev/UEFITool-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 23811608
+# REQUIRES: OpenGL

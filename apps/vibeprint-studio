@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/crenedecotret/vibeprint
 # SOURCES: https://github.com/pkgforge-dev/vibeprint-studio-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33684403
+# REQUIRES: OpenGL

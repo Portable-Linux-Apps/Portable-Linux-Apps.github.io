@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vladkioladki/ulbox360
+# KIND: AppImage
+# SIZE: 14308544
+# REQUIRES: FUSE2 *Qt6Core6 *Qt6Gui6 *Qt6Widgets6 *fuse34 Host_Libraries

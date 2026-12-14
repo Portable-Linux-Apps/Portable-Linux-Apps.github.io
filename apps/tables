@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wess/tables
+# KIND: AppImage
+# SIZE: 20863480
+# REQUIRES: *gpg-error Host_Libraries

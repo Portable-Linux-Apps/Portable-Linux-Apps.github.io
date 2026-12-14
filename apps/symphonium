@@ -6,3 +6,6 @@ A tool to help when learning to play the piano
 # SITES: https://github.com/ttdm/Symphonium
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20488232
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 Host_Libraries

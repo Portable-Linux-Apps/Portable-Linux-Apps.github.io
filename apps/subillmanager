@@ -6,3 +6,6 @@ A simple Flutter app to manage electricity bill.
 # SITES: https://github.com/prateekmedia/subillmanager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 9135296
+# REQUIRES: FUSE2 *atk-1.0 *cairo-gobject2 *cairo2 *epoxy *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/techinfo-apps/unitctrl
+# KIND: AppImage
+# SIZE: 36076024
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz *pulse-simple *pulse Host_Libraries
