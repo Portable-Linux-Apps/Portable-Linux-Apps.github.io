@@ -1,9 +1,0 @@
-# Tari Universe
-===
- Tari Universe is a desktop application that allows users to mine Tari tokens (XTM) using their Mac or PC. The application features a user-friendly interface with one-click mining setup.
-===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/tari-project/universe
-# KIND: AppImage
-# SIZE: 314594496
-# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries
