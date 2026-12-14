@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/touchHLE/touchHLE
 # SOURCES: https://github.com/pkgforge-dev/TouchHLE-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31751524
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/slicke/trndi
+# KIND: AppImage
+# SIZE: 4404416
+# REQUIRES: FUSE2 *Qt6Pas6 *curl4 Host_Libraries

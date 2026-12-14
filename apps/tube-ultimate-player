@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/davidchiu66/tube_ultimate_player
+# KIND: AppImage
+# SIZE: 425564664
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client Host_Libraries

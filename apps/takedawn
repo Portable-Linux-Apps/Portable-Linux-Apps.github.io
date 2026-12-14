@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/xenophobentx/takedawn
+# KIND: AppImage
+# SIZE: 81750520
+# REQUIRES: *gomp1 *vulkan1 Host_Libraries

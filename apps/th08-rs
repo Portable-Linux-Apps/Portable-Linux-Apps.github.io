@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kauri-off/th08-rs
+# KIND: AppImage
+# SIZE: 10828280
+# REQUIRES: *asound2 Host_Libraries

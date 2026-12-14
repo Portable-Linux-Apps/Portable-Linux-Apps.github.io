@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sn4k3/uvtools
+# KIND: AppImage
+# SIZE: 87255544
+# REQUIRES: *lttng-ust Host_Libraries

@@ -6,3 +6,6 @@ A commandline tool for creating, inspecting and modifying  bittorrent metafiles.
 # SITES: https://github.com/fbdtemme/torrenttools
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35390656
+# REQUIRES: FUSE2

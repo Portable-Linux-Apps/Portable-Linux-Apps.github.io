@@ -6,3 +6,6 @@ A DLNA, UPnP and HTTP(S) Media Server.
 # SITES: https://github.com/UniversalMediaServer/UniversalMediaServer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 220314104
+# REQUIRES: *Xi6 *Xtst6 *asound2 Host_Libraries

@@ -6,3 +6,6 @@ This is the official upstream of the Subsurface divelog program.
 # SITES: https://github.com/subsurface/subsurface
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39407592
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *com_err2 *glib-2.0 *gpg-error *keyutils1 *p11-kit *usb-1.0 Host_Libraries

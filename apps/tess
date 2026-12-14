@@ -6,3 +6,6 @@ A hackable, simple, rapid and beautiful terminal for the new era of technology.
 # SITES: https://github.com/SquitchYT/Tess
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 4540024 4547001
+# REQUIRES: *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *javascriptcoregtk-4.1 *soup-3.0 *webkit2gtk-4.1 Host_Libraries

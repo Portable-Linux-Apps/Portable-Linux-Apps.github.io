@@ -6,3 +6,6 @@ A secure and cost-effective solution for the camera  systems of gas and fuel sta
 # SITES: https://github.com/quocson95/vCloudcam
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 130704576
+# REQUIRES: FUSE2 *GL1 *asound2 *com_err2 *drm2 *gpg-error *p11-kit *xcb-dri3 Host_Libraries

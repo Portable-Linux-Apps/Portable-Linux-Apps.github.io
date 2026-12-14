@@ -6,3 +6,6 @@ A simple and powerful tool to deploy auto update for qt applications with a sing
 # SITES: https://github.com/antony-jr/updatedeployqt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 425960
+# REQUIRES: FUSE2 *Qt5Core5 *Qt5Gui5 *Qt5Network5 *Qt5Widgets5 *Qt5XcbQpa5 Host_Libraries

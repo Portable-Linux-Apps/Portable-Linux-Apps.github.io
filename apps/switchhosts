@@ -6,3 +6,6 @@ Switch hosts quickly!
 # SITES: https://github.com/oldj/SwitchHosts
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 83823096
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

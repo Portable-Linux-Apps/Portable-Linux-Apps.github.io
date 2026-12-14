@@ -6,3 +6,6 @@ theWeb - A simple Web Browser.
 # SITES: https://github.com/vicr123/theweb
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 102076456
+# REQUIRES: FUSE2 *GL1 *Qt5Test5 *asound2 *glib-2.0 *gpg-error Host_Libraries

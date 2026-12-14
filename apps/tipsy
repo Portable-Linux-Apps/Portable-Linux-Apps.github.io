@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/32bitx64bit/tipsy
+# KIND: AppImage
+# SIZE: 116455928
+# REQUIRES: *EGL1 *GL1 *GLESv22 *GLX *OpenGL *drm2 *gbm1 Host_Libraries

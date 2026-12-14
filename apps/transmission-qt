@@ -15,3 +15,6 @@ DHT, µTP, PEX and Magnet links.
 # SITES: https://github.com/pkgforge-dev/transmission-qt-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 27509568
+# REQUIRES: OpenGL

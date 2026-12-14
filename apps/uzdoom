@@ -6,3 +6,6 @@ UZDoom is a feature centric port for all Doom engine games, based on GZDoom, add
 # SITES: https://github.com/UZDoom/UZDoom
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 51202552
+# REQUIRES: *asound2 *gpg-error Host_Libraries

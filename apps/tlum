@@ -6,3 +6,6 @@ Tlum - open-source cross-platform language learning application leverages the po
 # SITES: https://github.com/lyskouski/app-language
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 320051704
+# REQUIRES: OpenGL

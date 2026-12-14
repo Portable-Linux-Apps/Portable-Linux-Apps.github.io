@@ -6,3 +6,6 @@ Private, ad-free task lists. Optional sync with Google Tasks, CalDAV or EteSync.
 # SITES: https://github.com/tasks/tasks
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 127670776
+# REQUIRES: Host_Libraries

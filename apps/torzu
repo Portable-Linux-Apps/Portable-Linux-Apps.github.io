@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Torzu-AppImage
 # SOURCES: https://github.com/pkgforge-dev/Torzu-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 115111197
+# REQUIRES: OpenGL

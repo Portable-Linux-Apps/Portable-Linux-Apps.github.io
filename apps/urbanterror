@@ -6,3 +6,6 @@ A team-based tactical shooter based on the Quake 3 Engine.
 # SITES: http://www.urbanterror.info
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1440169857
+# REQUIRES: *SDL-1.2 *Xxf86vm1 Host_Libraries

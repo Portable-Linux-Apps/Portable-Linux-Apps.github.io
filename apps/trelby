@@ -8,3 +8,6 @@ It can, but not limited to: import multiple formats such as plain text, trelby, 
 # SITES: https://github.com/pkgforge-dev/Trelby-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 52214316
+# REQUIRES: OpenGL

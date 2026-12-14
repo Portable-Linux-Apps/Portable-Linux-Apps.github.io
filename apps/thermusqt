@@ -6,3 +6,6 @@ A tool to calculate the particle composition of the final hadronic state
 # SITES: https://github.com/yschutz/ThermusQt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30599096
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

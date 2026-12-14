@@ -6,3 +6,6 @@ Tuxplorer is a terminal based file explorer.
 # SITES: https://github.com/Pand3ru/Tuxplorer
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 168744 178903
+# REQUIRES: *config11 *ncursesw6 *sixel1 Host_Libraries

@@ -6,3 +6,6 @@ Simple POS for minimarket
 # SITES: https://github.com/apinprastya/sultan
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30315712
+# REQUIRES: FUSE2 *harfbuzz Host_Libraries

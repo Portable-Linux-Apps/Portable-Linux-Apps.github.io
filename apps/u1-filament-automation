@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ubaccu/u1-filament-automation
+# KIND: AppImage
+# SIZE: 232985792
+# REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *pulse *va-drm2 *va2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

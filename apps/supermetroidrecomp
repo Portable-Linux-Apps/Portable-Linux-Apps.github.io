@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/supermetroidrecomp
+# KIND: AppImage
+# SIZE: 6003192
+# REQUIRES: *OpenGL Host_Libraries

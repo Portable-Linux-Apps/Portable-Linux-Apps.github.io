@@ -6,3 +6,6 @@ UltraGrid low-latency audio and video network transmission system
 # SITES: https://github.com/CESNET/UltraGrid
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 175186232
+# REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *harfbuzz Host_Libraries

@@ -6,3 +6,6 @@ A user-friendly GUI to manage systemd units.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/s/sysd-manager/1.avif https://pla-shots.mrcreamy112233.workers.dev/s/sysd-manager/2.avif https://pla-shots.mrcreamy112233.workers.dev/s/sysd-manager/3.avif https://pla-shots.mrcreamy112233.workers.dev/s/sysd-manager/4.avif
 # SITES: https://github.com/plrigaux/sysd-manager
+# KIND: AppImage
+# SIZE: 47954424
+# REQUIRES: OpenGL

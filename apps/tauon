@@ -30,3 +30,6 @@ Features:
 # SITES: https://github.com/pkgforge-dev/Tauon-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84551929
+# REQUIRES: OpenGL

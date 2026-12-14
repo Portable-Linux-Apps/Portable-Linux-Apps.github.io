@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sandlbn/ultimate64-manager
+# KIND: AppImage
+# SIZE: 15935992
+# REQUIRES: *asound2 Host_Libraries

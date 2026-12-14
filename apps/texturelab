@@ -6,3 +6,6 @@ Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/t/texturelab/1.avif
 # SITES: https://github.com/njbrown/texturelab
+# KIND: AppImage
+# SIZE: 73902584
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

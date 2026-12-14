@@ -6,3 +6,6 @@ Free and open source voxel art tools - editor, thumbnailer and format converter.
 # SITES: http://vengi-voxel.github.io/vengi/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15783104
+# REQUIRES: FUSE2 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *p11-kit Host_Libraries

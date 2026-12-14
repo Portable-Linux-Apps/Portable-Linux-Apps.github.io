@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/udayasri0/v2link-client
+# KIND: AppImage
+# SIZE: 95615480
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *wayland-client Host_Libraries

@@ -7,3 +7,6 @@ croc was created by Zack Schollz
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/s/swampswap/3469b2ea538818c2.avif https://pla-shots.mrcreamy112233.workers.dev/s/swampswap/5bbe5d123cc1139b.avif https://pla-shots.mrcreamy112233.workers.dev/s/swampswap/d1ba2ebe31f412c0.avif
 # SITES: https://github.com/Ferase/SwampSwap
 # BUTTONS: croc::https://github.com/schollz/croc
+# KIND: AppImage
+# SIZE: 106662392
+# REQUIRES: *EGL1 *GL1 *drm2 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

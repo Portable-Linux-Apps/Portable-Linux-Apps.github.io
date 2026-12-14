@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yapel/torchlight-recomp
+# KIND: AppImage
+# SIZE: 28133880
+# REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

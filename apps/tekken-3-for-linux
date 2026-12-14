@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mabec-games/tekken-3-for-linux
+# KIND: AppImage
+# SIZE: 81394168
+# REQUIRES: *GLX *OpenGL Host_Libraries

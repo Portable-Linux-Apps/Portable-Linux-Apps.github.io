@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gabytz777/vcraft
+# KIND: AppImage
+# SIZE: 1186296
+# REQUIRES: *EGL1 *GL1 *SDL2-2.0 Host_Libraries

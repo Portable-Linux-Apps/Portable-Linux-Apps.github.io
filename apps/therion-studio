@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ladislavb/therion-studio
+# KIND: AppImage
+# SIZE: 46664184
+# REQUIRES: *EGL1 *GLX *OpenGL *atomic1 Host_Libraries

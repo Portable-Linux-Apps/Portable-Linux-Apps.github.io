@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/monscriser/ufc3mons
+# KIND: AppImage
+# SIZE: 78375416
+# REQUIRES: *X11-xcb1 *vulkan1 *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ A cross-platform multi monitor wallpaper manager.
 # SITES: https://github.com/hhannine/superpaper
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 122621928
+# REQUIRES: FUSE2

@@ -6,3 +6,5 @@ Tray control application and Dolphin/Plasma integration for Syncthing.
 # SITES: https://github.com/Martchus/syncthingtray
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13493996

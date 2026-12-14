@@ -11,3 +11,5 @@ Thunderbird is an mail client suitable for free distribution, using the XUL user
 # SITES: https://www.thunderbird.net
 # SOURCES: https://github.com/ivan-hc/Thunderbird-appimage
 # BUTTONS: 
+# KIND: Portable Bundle
+# SIZE: 102062768 425234124

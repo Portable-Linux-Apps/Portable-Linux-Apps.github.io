@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mrfragger/substitcher
+# KIND: AppImage
+# SIZE: 462789112
+# REQUIRES: *atk-1.0 *cairo-gobject2 *cairo2 *epoxy *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gomp1 *gtk-3 *harfbuzz *mpv2 *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-egl1 *whisper1 Host_Libraries

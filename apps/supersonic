@@ -6,3 +6,6 @@ A lightweight and full-featured cross-platform desktop client for self-hosted mu
 # SITES: https://github.com/dweymouth/supersonic
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84236792
+# REQUIRES: *EGL1 *GL1 *SDL2-2.0 *Xinerama1 *Xrandr2 *Xv1 *aom3 *archive13 *asound2 *cairo2 *cdio19 *drm2 *epoxy *fribidi *gbm1 *gcrypt20 *glib-2.0 *gnutls30 *gobject-2.0 *gomp1 *gpg-error *gssapi_krb52 *harfbuzz *iec61883 *lcms22 *mp3lame *mpg123 *ogg *openjp27 *opus *pulse *raw139411 *rom1394 *rsvg-22 *samplerate *slang2 *speex1 *twolame *usb-1.0 *va-drm2 *va-x112 *vdpau1 *vorbis *vorbisenc2 *vorbisfile3 *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 *webp7 *webpmux3 *xcb-xfixes Host_Libraries

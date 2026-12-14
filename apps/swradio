@@ -6,3 +6,6 @@ A shortwave receiver for use with sdrplay, hackrf, dabsticks and pmsdr.
 # SITES: https://github.com/JvanKatwijk/swradio-8
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44500160
+# REQUIRES: FUSE2 *GL1 *asound2 *harfbuzz *jack Host_Libraries

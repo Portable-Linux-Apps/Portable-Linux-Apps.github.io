@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nisfeb/talon
+# KIND: AppImage
+# SIZE: 272049344
+# REQUIRES: FUSE2 Host_Libraries

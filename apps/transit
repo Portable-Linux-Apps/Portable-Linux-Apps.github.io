@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/transit-audio/transit
+# KIND: AppImage
+# SIZE: 20625912
+# REQUIRES: *asound2 Host_Libraries

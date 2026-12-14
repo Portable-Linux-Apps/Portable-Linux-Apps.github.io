@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bluecherrydvr/unity
+# KIND: AppImage
+# SIZE: 327431360
+# REQUIRES: FUSE2 *secret-1 Host_Libraries

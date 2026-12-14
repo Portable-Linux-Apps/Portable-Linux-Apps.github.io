@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/progzone122/umbrage
+# KIND: AppImage
+# SIZE: 56191480
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *wayland-client *wayland-egl1 Host_Libraries

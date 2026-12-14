@@ -6,3 +6,5 @@ Tmux AppImage build via Docker.
 # SITES: https://github.com/nelsonenzo/tmux-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5749240

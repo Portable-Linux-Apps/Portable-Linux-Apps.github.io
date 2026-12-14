@@ -26,3 +26,6 @@ Control a remote aria2 instance running on any server through Remote Mode
 # SITES: https://github.com/pkgforge-dev/Varia-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 85580726
+# REQUIRES: OpenGL

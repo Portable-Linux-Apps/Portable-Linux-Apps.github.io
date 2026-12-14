@@ -6,3 +6,6 @@ Supercell Wx is a free, open source advanced weather radar viewer.
 # SITES: https://github.com/dpaulat/supercell-wx
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 67127800
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *wayland-client *wayland-egl1 Host_Libraries

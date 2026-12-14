@@ -6,3 +6,6 @@ Remake of the old game Stunt Car Racer
 # SITES: https://github.com/ptitSeb/stuntcarremake
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3371048
+# REQUIRES: FUSE2 *GL1 *asound2 Host_Libraries

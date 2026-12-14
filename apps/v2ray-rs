@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/victorzhuk/v2ray-rs
+# KIND: AppImage
+# SIZE: 33896952
+# REQUIRES: *com_err2 *fribidi *harfbuzz *wayland-client Host_Libraries

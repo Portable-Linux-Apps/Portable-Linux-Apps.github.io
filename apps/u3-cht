@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wicanr2/u3-cht
+# KIND: AppImage
+# SIZE: 37698040
+# REQUIRES: *drm2 *gbm1 Host_Libraries

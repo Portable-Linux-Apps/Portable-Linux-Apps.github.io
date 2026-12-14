@@ -8,3 +8,6 @@ Basically, it is a shoot ’em up game with lots of bullets (the genre is litera
 # SITES: https://github.com/pkgforge-dev/Taisei-Project-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 230191361
+# REQUIRES: OpenGL

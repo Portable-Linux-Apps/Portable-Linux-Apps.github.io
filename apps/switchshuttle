@@ -6,3 +6,6 @@ SwitchShuttle is a cross-platform system tray application that allows users to r
 # SITES: https://github.com/s00d/switchshuttle
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 84892152
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries

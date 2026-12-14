@@ -6,3 +6,6 @@ An application for data analysis and plotting built in Python using the PySide2/
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/t/tablexplore/1.avif
 # SITES: https://github.com/dmnfarrell/tablexplore
+# KIND: AppImage
+# SIZE: 232137920
+# REQUIRES: FUSE2 Host_Libraries

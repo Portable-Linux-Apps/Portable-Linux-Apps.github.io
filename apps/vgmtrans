@@ -6,3 +6,6 @@ A tool to convert proprietary, sequenced videogame music  to industry-standard f
 # SITES: https://github.com/vgmtrans/vgmtrans
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 28714176
+# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries

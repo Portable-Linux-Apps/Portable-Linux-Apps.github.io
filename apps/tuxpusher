@@ -6,3 +6,6 @@ Coin pusher game featuring Tux.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/t/tuxpusher/1.avif
 # SITES: https://tuxpusher.github.io
+# KIND: AppImage
+# SIZE: 361664
+# REQUIRES: FUSE2 *SDL2-2.0 Host_Libraries

@@ -6,3 +6,6 @@ The * Clipboard Manager.
 # SITES: https://github.com/dyslechtchitect/tfcbm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55683576
+# REQUIRES: Host_Libraries

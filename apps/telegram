@@ -8,3 +8,6 @@ Official desktop client of Telegram messaging app.
 # SITES: https://desktop.telegram.org
 # SOURCES: https://github.com/telegramdesktop/tdesktop https://github.com/Portable-Linux-Apps/Telegram-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110053504
+# REQUIRES: *cairo2 *gio-2.0 *glib-2.0 *gobject-2.0 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 Host_Libraries

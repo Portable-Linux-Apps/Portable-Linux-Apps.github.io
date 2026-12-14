@@ -6,3 +6,6 @@ TNT - computer-assisted translation tool.
 # SITES: https://github.com/foolo/tnt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 81121256
+# REQUIRES: FUSE2

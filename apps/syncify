@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/madmanjohnsmith/syncify
+# KIND: AppImage
+# SIZE: 475601400
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gomp1 *gpg-error *harfbuzz *tbb12 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

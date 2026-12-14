@@ -10,3 +10,6 @@ Deliver remote IT support that’s even more supportive.
 # SITES: https://www.teamviewer.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: Script
+# SIZE: 137537556 574325563
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *Xi6 *glib-2.0 *gthread-2.0 *nspr4 *nss3 *nssutil3 *plc4 *plds4 *smime3 *wayland-client *wayland-server *xkbfile1 *xshmfence1 Host_Libraries

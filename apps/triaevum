@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/coccofresco/triaevum
+# KIND: AppImage
+# SIZE: 450992632
+# REQUIRES: *GL1 *vulkan1 Host_Libraries

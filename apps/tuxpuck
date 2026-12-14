@@ -8,3 +8,6 @@ After either party has reached 15 points, the match is over.
 # SITES: https://github.com/pkgforge-dev/Tuxpuck-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18170727
+# REQUIRES: OpenGL
