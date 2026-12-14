@@ -8,3 +8,6 @@ This is a simple graphical user interface for Neovim (an aggressively refactored
 # SITES: https://neovide.dev
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 11225592
+# REQUIRES: Host_Libraries

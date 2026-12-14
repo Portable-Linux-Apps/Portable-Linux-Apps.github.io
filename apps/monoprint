@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ozanvos/monoprint
+# KIND: AppImage
+# SIZE: 64322040
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://mymusik.app
+# KIND: AppImage
+# SIZE: 211896824
+# REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *xcb-dri3 Host_Libraries

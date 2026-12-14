@@ -6,3 +6,6 @@ Download Twitter videos using your terminal!
 # SITES: https://github.com/Sazzo/nazuna
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 4178219 13281302
+# REQUIRES: *crypto11 *ssl11 Host_Libraries

@@ -6,3 +6,6 @@ Notetaking and blackboard replacement application. Inspired by Xournal. Written 
 # SITES: https://github.com/unruhschuh/MrWriter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29225000
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

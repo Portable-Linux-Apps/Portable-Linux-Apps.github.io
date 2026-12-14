@@ -6,3 +6,6 @@ Command Line (or minimalist GUI) usenet poster for binaries developped in C++/QT
 # SITES: https://github.com/mbruel/ngPost
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 34946760
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *glib-2.0 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ssttkkl/mahjong-utils-app
+# KIND: AppImage
+# SIZE: 91145408
+# REQUIRES: FUSE2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/joske/mergers
+# KIND: AppImage
+# SIZE: 37517816
+# REQUIRES: *wayland-client Host_Libraries

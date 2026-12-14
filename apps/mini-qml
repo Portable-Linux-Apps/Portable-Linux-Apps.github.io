@@ -6,3 +6,6 @@ Minimal Qt deployment for Linux, Windows, macOS and WebAssembly.
 # SITES: https://github.com/patrickelectric/mini-qml
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 31223848
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

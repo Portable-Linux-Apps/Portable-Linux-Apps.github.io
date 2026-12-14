@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zhou1844/md3l
+# KIND: AppImage
+# SIZE: 132973760
+# REQUIRES: FUSE2 *GL1 *Xi6 *Xtst6 *asound2 *gif7 *harfbuzz *jpeg62 *lcms22 Host_Libraries

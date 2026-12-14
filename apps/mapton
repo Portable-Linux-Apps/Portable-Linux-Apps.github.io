@@ -6,3 +6,6 @@ Some kind of map application
 # SITES: https://github.com/trixon/mapton
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 211945976
+# REQUIRES: Host_Libraries

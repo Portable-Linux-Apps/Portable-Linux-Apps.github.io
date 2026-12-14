@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/flectar/mail
+# KIND: AppImage
+# SIZE: 57543160
+# REQUIRES: *gpg-error Host_Libraries

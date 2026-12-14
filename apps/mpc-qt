@@ -6,3 +6,6 @@ Media Player Classic Qute Theater.
 # SITES: https://github.com/mpc-qt/mpc-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 77801976
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *wayland-client *xcb-dri3 Host_Libraries

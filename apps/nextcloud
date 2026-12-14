@@ -13,3 +13,6 @@ Nextcloud Hub is the first completely integrated on-premises  content collaborat
 # SITES: https://nextcloud.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 63298040
+# REQUIRES: *X11-xcb1 Host_Libraries

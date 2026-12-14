@@ -6,3 +6,6 @@ MeowSQL is an attempt to port HeidiSQL to C++/Qt (Linux/Windows)
 # SITES: https://github.com/ragnar-lodbrok/meow-sql
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33570856
+# REQUIRES: FUSE2 *GL1 *com_err2 *glib-2.0 *p11-kit Host_Libraries

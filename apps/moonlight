@@ -6,3 +6,6 @@ Stream games from your NVIDIA GameStream-enabled PC
 # SITES: https://github.com/moonlight-stream/moonlight-qt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 54032888
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *harfbuzz *xcb-dri3 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mel0nabc/mlncommander
+# KIND: AppImage
+# SIZE: 17988088
+# REQUIRES: *cairo-gobject2 *cairo2 *ffi8 *gdbm6 *gdbm_compat4 *girepository-2.0 *glib-2.0 *gobject-2.0 *mpdec4 *ncursesw6 *panelw6 *tcl8.6 *tk8.6 *yaml-02 Host_Libraries

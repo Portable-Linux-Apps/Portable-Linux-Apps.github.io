@@ -6,3 +6,6 @@ MaPic is a Image Viewer with AI Metadata Reader.
 # SITES: https://github.com/Majika007/MaPic
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69560824
+# REQUIRES: OpenGL

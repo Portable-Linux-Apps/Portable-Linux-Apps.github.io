@@ -6,3 +6,6 @@ Can edit field from Final Fantasy VII (PS & PC)
 # SITES: https://github.com/myst6re/makoureactor
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 38685176
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

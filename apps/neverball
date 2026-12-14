@@ -14,3 +14,6 @@ miniature golf game, built on the physics and graphics engine of Neverball.
 # SITES: https://github.com/pkgforge-dev/Neverball-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 77603966
+# REQUIRES: OpenGL

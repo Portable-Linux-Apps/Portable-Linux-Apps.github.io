@@ -6,3 +6,6 @@ An extremely simple lofi player.
 # SITES: https://github.com/talwat/lowfi
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 10205392 10223891
+# REQUIRES: *asound2 Host_Libraries

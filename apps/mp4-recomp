@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/linuxopt/mp4-recomp
+# KIND: AppImage
+# SIZE: 70822392
+# REQUIRES: *GL1 Host_Libraries

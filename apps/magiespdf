@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zhangwei930/magiespdf
+# KIND: AppImage
+# SIZE: 821143245
+# REQUIRES: FUSE2 *ICE6 *KF5ConfigCore5 *KF5CoreAddons5 *KF5I18n5 *KF5KIOCore5 *KF5KIOFileWidgets5 *KF5KIOWidgets5 *KF5WindowSystem5 *Qt5Core5 *Qt5Gui5 *Qt5Widgets5 *Qt5X11Extras5 *Qt6Core6 *Qt6Gui6 *Qt6Multimedia6 *Qt6MultimediaWidgets6 *Qt6Widgets6 *SM6 *X11-xcb1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xinerama1 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *avahi-client3 *avahi-common3 *cairo-gobject2 *cairo2 *com_err2 *crypt2 *cups2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *graphene-1.0 *gssapi_krb52 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *gtk-41 *harfbuzz *jawt *krb53 *nspr4 *nss3 *nssutil3 *pango-1.0 *pangocairo-1.0 *plc4 *plds4 *smime3 *ssl3 Host_Libraries

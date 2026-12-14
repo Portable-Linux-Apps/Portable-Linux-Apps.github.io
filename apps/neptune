@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zevem/neptune
+# KIND: AppImage
+# SIZE: 173476344
+# REQUIRES: *gbm1 Host_Libraries

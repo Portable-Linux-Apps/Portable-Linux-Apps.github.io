@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.gryphel.com/c/minivmac/
 # SOURCES: https://github.com/pkgforge-dev/Mini-vMac-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 18703431
+# REQUIRES: OpenGL

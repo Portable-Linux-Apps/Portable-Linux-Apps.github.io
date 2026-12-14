@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ka1-s/lynx-share
+# KIND: AppImage
+# SIZE: 51448312
+# REQUIRES: *GL1 *asound2 Host_Libraries

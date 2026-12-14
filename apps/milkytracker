@@ -6,3 +6,6 @@ An FT2 compatible music tracker
 # SITES: https://github.com/milkytracker/MilkyTracker
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4764864
+# REQUIRES: FUSE2 *SDL2-2.0 *asound2 *jack Host_Libraries

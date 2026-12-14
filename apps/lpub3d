@@ -6,3 +6,6 @@ An LDraw Building Instruction Editor
 # SITES: https://github.com/trevorsandy/lpub3d
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 311190720
+# REQUIRES: FUSE2 *GL1 *asound2 *glapi *gpg-error *harfbuzz *wayland-client Host_Libraries

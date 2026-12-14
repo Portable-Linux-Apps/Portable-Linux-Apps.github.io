@@ -8,3 +8,6 @@ This project allows you to launch Minecraft: Bedrock Edition (as in the edition 
 # SITES: https://github.com/minecraft-linux/appimage-builder
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 118121664
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

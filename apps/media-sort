@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lolle2000la/media-sort
+# KIND: AppImage
+# SIZE: 49969656
+# REQUIRES: *asound2 *drm2 Host_Libraries

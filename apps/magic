@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/RTimothyEdwards/magic
+# KIND: AppImage
+# SIZE: 11033080
+# REQUIRES: *GL1 *GLU1 *cairo2 Host_Libraries

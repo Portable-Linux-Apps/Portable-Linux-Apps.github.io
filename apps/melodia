@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kenansalar/melodia
+# KIND: AppImage
+# SIZE: 27642360
+# REQUIRES: *asound2 Host_Libraries

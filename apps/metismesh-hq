@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/digitalexpl0it/metismesh-hq
+# KIND: AppImage
+# SIZE: 53066232
+# REQUIRES: *com_err2 *fribidi *harfbuzz *javascriptcoregtk-4.1 *wayland-client *webkit2gtk-4.1 Host_Libraries

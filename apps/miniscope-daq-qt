@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/aharoni-lab/miniscope-daq-qt-software
+# KIND: AppImage
+# SIZE: 156637688
+# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *asound2 *drm2 *fribidi *harfbuzz *xcb-dri3 Host_Libraries

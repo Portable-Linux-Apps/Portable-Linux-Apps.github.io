@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/stigmergic-org/neomist
+# KIND: AppImage
+# SIZE: 27077112
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

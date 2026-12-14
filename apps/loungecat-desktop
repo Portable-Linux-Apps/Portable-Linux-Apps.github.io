@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/binkiewka/loungecat-desktop
+# KIND: AppImage
+# SIZE: 36215288
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

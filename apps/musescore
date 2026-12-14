@@ -6,3 +6,6 @@ MuseScore is an open source and free music notation software.  For support, cont
 # SITES: https://musescore.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 192752120
+# REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *X11-xcb1 *asound2 *atk-1.0 *com_err2 *fribidi *gdk-3 *gpg-error *gtk-3 *harfbuzz *wayland-client *wayland-egl1 Host_Libraries

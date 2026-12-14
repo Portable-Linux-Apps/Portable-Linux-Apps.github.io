@@ -6,3 +6,6 @@ A free online multi-player realtime roguelike game based on Angband
 # SITES: https://github.com/mangband/mangband
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 3321832
+# REQUIRES: FUSE2

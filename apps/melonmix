@@ -6,3 +6,6 @@ KH Melon Mix (DS Emulator) DS emulator, sorta DS emulator, sorta.
 # SITES: https://github.com/vitor251093/KHMelonMix
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 127011066
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -6,3 +6,6 @@ Screen{shot,cast} and perform ImageOps on the command line 🌱 🏞️
 # SITES: https://github.com/orhun/menyoki
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 2304382 6168691
+# REQUIRES: *Xrandr2 Host_Libraries

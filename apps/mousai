@@ -24,3 +24,6 @@ Why you will love Mousai?
 # SITES: https://github.com/pkgforge-dev/Mousai-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 55314009
+# REQUIRES: OpenGL

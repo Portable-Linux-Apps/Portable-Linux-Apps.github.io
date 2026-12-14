@@ -42,3 +42,6 @@ controllers. Key features include:
 # SITES: https://github.com/pkgforge-dev/Mixxx-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 83586513
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/harbourmasters/neoretro
+# KIND: AppImage
+# SIZE: 19715264
+# REQUIRES: FUSE2 *com_err2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries

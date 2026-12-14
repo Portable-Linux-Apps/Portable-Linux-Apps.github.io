@@ -6,3 +6,6 @@ Subscribe, listen and (in the future) download your favorite podcasts, quickly a
 # SITES: https://github.com/son-link/minimal-podcasts-player
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 90395840
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt53DAnimation5 *Qt53DCore5 *Qt53DExtras5 *Qt53DInput5 *Qt53DLogic5 *Qt53DQuick5 *Qt53DQuickScene2D5 *Qt53DRender5 *Qt5EglFSDeviceIntegration5 *Qt5EglFsKmsSupport5 *Qt5Gamepad5 *Qt5MultimediaQuick5 *Qt5WebEngine5 *Qt5WebEngineCore5 *X11-xcb1 *Xcomposite1 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gssapi_krb52 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gstvideo-1.0 *gthread-2.0 *gtk-3 *odbc2 *pango-1.0 *pangocairo-1.0 *pq5 *pulse-mainloop-glib *pulse *speechd2 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

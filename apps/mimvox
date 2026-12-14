@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tarpetos/mimvox
+# KIND: AppImage
+# SIZE: 49814008
+# REQUIRES: *asound2 Host_Libraries

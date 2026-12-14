@@ -6,3 +6,6 @@ Multiplayer infinite-world block sandbox.
 # SITES: https://github.com/rollerozxa/luanti-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14244344
+# REQUIRES: *OpenGL *asound2 *curl4 Host_Libraries

@@ -6,3 +6,6 @@ Qt5/C++ FFmpeg Media Converter
 # SITES: https://github.com/swl-x/MystiQ
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110383144
+# REQUIRES: OpenGL FUSE2

@@ -10,3 +10,6 @@ and having access to all your articles for as long as you like.
 # SITES: https://github.com/pkgforge-dev/NewsFlash-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 122895224
+# REQUIRES: OpenGL

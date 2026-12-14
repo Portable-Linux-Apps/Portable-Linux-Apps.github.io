@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gamboozino/ng2recomp
+# KIND: AppImage
+# SIZE: 85776888
+# REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

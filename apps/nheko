@@ -6,3 +6,6 @@ Desktop client for Matrix
 # SITES: https://github.com/Nheko-Reborn/nheko
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65647808
+# REQUIRES: OpenGL FUSE2

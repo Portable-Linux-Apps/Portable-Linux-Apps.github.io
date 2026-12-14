@@ -16,3 +16,5 @@ Due to the nature of the Matrix specification development NeoChat also supports 
 # SITES: https://github.com/pkgforge-dev/neochat-appimage
 # SOURCES: https://github.com/pkgforge-dev/neochat-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 176270613

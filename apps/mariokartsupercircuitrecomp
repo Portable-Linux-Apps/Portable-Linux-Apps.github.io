@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/mariokartsupercircuitrecomp
+# KIND: AppImage
+# SIZE: 19438072
+# REQUIRES: *GL1 *glib-2.0 Host_Libraries

@@ -21,3 +21,6 @@ Features:
 # SITES: https://github.com/melo-foundation/melo https://melo-foundation.github.io/melo/
 # SOURCES: 
 # BUTTONS: Discord::https://discord.gg/T2jHMX6AcG Report_a_bug::https://github.com/melo-foundation/melo/issues/new?template=bug_report.yml
+# KIND: AppImage
+# SIZE: 153612064
+# REQUIRES: OpenGL

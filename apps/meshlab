@@ -6,3 +6,6 @@ Processor and editor of large 3D triangular meshes
 # SITES: https://www.meshlab.net/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 86152384
+# REQUIRES: FUSE2 *EGL1 *GL1 *OpenGL *com_err2 *gpg-error Host_Libraries

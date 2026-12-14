@@ -6,3 +6,6 @@ A fancy, customizable, keyboard-operable Qt/QML & Python Matrix chat client for 
 # SITES: https://github.com/mirukana/mirage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 93503528
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 *gpg-error Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nekromoff/mailove
+# KIND: AppImage
+# SIZE: 220727800
+# REQUIRES: *harfbuzz Host_Libraries

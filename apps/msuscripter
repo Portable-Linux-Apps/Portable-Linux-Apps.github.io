@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mattequalscoder/msuscripter
+# KIND: AppImage
+# SIZE: 57625080
+# REQUIRES: *lttng-ust Host_Libraries

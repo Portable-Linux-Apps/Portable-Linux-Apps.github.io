@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mittelmark/microemacs
+# KIND: AppImage
+# SIZE: 4078072
+# REQUIRES: *Xft2 Host_Libraries

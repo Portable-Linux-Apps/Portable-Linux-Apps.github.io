@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/loreggia/micser
+# KIND: AppImage
+# SIZE: 66185720
+# REQUIRES: *lttng-ust Host_Libraries

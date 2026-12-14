@@ -8,3 +8,6 @@ Mandelbulber creatively generates three-dimensional fractals. Explore trigonomet
 # SITES: https://github.com/buddhi1980/mandelbulber2
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 332888568
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *harfbuzz Host_Libraries

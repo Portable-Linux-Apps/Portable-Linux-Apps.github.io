@@ -13,3 +13,6 @@ games that were its initial focus.
 # SITES: https://github.com/pkgforge-dev/MAME-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 202947142
+# REQUIRES: OpenGL

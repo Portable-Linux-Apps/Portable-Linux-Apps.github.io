@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/helpmeeadice/netodia
+# KIND: AppImage
+# SIZE: 34515448
+# REQUIRES: *asound2 Host_Libraries

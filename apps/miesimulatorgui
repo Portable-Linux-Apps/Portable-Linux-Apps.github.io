@@ -6,3 +6,6 @@ MieSimulatorGUI by Virtual Photonics
 # SITES: https://github.com/VirtualPhotonics/MieSimulatorGUI
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29903352
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

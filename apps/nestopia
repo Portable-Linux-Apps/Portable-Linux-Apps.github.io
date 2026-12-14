@@ -9,3 +9,6 @@ support for new platforms, and bug fixes in the emulator core.
 # SITES: https://github.com/pkgforge-dev/Nestopia-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 29774448
+# REQUIRES: OpenGL

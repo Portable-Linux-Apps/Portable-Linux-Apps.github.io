@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/habib256/neost
+# KIND: AppImage
+# SIZE: 20882624
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

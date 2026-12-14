@@ -6,3 +6,6 @@ Lua Virtual Reality Framework
 # SITES: https://github.com/bjornbytes/lovr
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4852216
+# REQUIRES: *X11-xcb1 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/shuren81/mediatidy
+# KIND: AppImage
+# SIZE: 94939640
+# REQUIRES: *EGL1 *GL1 *drm2 *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstpbutils-1.0 *gstvideo-1.0 *pulse-mainloop-glib *pulse *speechd2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

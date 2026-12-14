@@ -6,3 +6,6 @@ Minecraft Launcher is the game downloader and launcher for Minecraft.
 # SITES: https://www.minecraft.net
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 1102510 2947569
+# REQUIRES: *gdk-3 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gtk-3 Host_Libraries

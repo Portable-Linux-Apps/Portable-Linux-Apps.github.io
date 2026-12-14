@@ -6,3 +6,6 @@ Software for loop and cue handling in .wav files.
 # SITES: https://sourceforge.net/projects/loopauditioneer/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 40162496
+# REQUIRES: FUSE2 *SM6 *asound2 *fribidi *glib-2.0 *gpg-error *harfbuzz *thai Host_Libraries

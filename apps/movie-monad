@@ -6,3 +6,6 @@ Movie Monad is a free and simple to use video player made with Haskell.
 # SITES: https://github.com/lettier/movie-monad
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36038872
+# REQUIRES: FUSE2 *atk-1.0 *cairo-gobject2 *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *girepository-1.01 *glib-2.0 *gobject-2.0 *gstbase-1.0 *gstreamer-1.0 *gstvideo-1.0 *gtk-3 *pango-1.0 *pangocairo-1.0 Host_Libraries

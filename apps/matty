@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/karyalabs/matty
+# KIND: AppImage
+# SIZE: 25598456
+# REQUIRES: OpenGL Vulkan

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/myth-ii-appimage
+# KIND: AppImage
+# SIZE: 60623500
+# REQUIRES: OpenGL

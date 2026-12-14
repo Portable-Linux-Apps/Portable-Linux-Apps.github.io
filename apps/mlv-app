@@ -6,3 +6,6 @@ Magic Lantern Video Processing Application.
 # SITES: https://github.com/ilia3101/MLV-App
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 64461304
+# REQUIRES: *GL1 *X11-xcb1 *com_err2 *gpg-error *harfbuzz Host_Libraries

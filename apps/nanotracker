@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/savannah-i-g/nanotracker
+# KIND: AppImage
+# SIZE: 6617592
+# REQUIRES: *asound2 *sndio7 Host_Libraries

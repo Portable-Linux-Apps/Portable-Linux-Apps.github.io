@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sepulous/lunacraft
+# KIND: AppImage
+# SIZE: 15631552
+# REQUIRES: FUSE2 *GLX *OpenGL *openal1 Host_Libraries

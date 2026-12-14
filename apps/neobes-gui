@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dhterech/neobes-gui
+# KIND: AppImage
+# SIZE: 70261240
+# REQUIRES: *EGL1 *GLX *ICE6 *OpenGL *SM6 *X11-xcb1 *com_err2 *harfbuzz Host_Libraries

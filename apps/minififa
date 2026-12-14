@@ -6,3 +6,6 @@ OpenGL-powered third-person football (soccer) game.
 # SITES: https://github.com/theoden8/mini-fifa
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 12395712
+# REQUIRES: FUSE2 *assimp5 *epoxy *glfw3 *jpeg62 *tiff5 Host_Libraries

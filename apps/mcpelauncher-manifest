@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/minecraft-linux/mcpelauncher-manifest
+# KIND: AppImage
+# SIZE: 156267712
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

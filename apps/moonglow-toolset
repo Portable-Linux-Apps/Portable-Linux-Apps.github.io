@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jadzziaa/moonglow-toolset
+# KIND: AppImage
+# SIZE: 51153400
+# REQUIRES: *asound2 Host_Libraries
