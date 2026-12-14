@@ -20,3 +20,6 @@ Features
 # SITES: https://github.com/pkgforge-dev/Haruna-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 98646693
+# REQUIRES: OpenGL

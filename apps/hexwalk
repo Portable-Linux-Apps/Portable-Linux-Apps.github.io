@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gcarmix/hexwalk
+# KIND: AppImage
+# SIZE: 31193592
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

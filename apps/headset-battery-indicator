@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ruflas/headset-battery-indicator
+# KIND: AppImage
+# SIZE: 328628728
+# REQUIRES: *EGL1 *GL1 *ICE6 *Qt6EglFsKmsGbmSupport6 *Qt6WaylandCompositorIviapplication6 *Qt6WaylandCompositorPresentationTime6 *Qt6WaylandCompositorWLShell6 *Qt6WaylandCompositorXdgShell6 *SM6 *X11-xcb1 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *com_err2 *cups2 *drm2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gpg-error *gtk-3 *mimerapi *mysqlclient21 *nspr4 *nss3 *nssutil3 *odbc2 *pango-1.0 *pangocairo-1.0 *pcsclite1 *plc4 *plds4 *pq5 *smime3 *speechd2 *wayland-client *wayland-cursor *wayland-egl1 *xcb-dri3 *xkbfile1 *xshmfence1 Host_Libraries

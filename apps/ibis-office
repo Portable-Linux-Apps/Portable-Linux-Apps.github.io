@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ibisjp/ibis-office
+# KIND: AppImage
+# SIZE: 81987376
+# REQUIRES: OpenGL Vulkan

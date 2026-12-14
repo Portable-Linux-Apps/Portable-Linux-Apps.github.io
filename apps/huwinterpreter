@@ -6,3 +6,6 @@ HuwCode interpreter
 # SITES: https://github.com/huwdp/huwinterpreter
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 45421760
+# REQUIRES: FUSE2 *com_err2 *p11-kit Host_Libraries

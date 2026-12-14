@@ -6,3 +6,6 @@ Qt app that automates fractional scaling configuration on X11 desktops
 # SITES: https://github.com/alex-spataru/HiDPI-Fixer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 26928320
+# REQUIRES: FUSE2 *EGL1 *GL1 *gpg-error Host_Libraries

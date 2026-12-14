@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rgroesslinger/hashcat-gui
+# KIND: AppImage
+# SIZE: 40094200
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz Host_Libraries

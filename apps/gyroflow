@@ -6,3 +6,6 @@ Video stabilization using gyroscope data
 # SITES: https://gyroflow.xyz
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 161851896
+# REQUIRES: *asound2 Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/salehgnutux/gt-stacer
+# KIND: AppImage
+# SIZE: 55155192
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz Host_Libraries

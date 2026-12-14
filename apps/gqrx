@@ -6,3 +6,6 @@ Gqrx is an open source software defined radio receiver (SDR) powered by the GNU 
 # SITES: https://gqrx.dk
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 65520832
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 Host_Libraries

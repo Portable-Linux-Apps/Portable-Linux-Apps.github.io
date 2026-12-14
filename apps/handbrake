@@ -8,3 +8,5 @@ HandBrake is an open-source multiplatform video transcoder.
 # SITES: https://handbrake.fr
 # SOURCES: https://github.com/ivan-hc/Handbrake-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 274176504

@@ -6,3 +6,6 @@ GNAT Studio is a powerful and lightweight IDE for Ada and SPARK.
 # SITES: https://github.com/AdaCore/gnatstudio
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 550196416
+# REQUIRES: FUSE2 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *gdbm4 *gdbm_compat4 Host_Libraries

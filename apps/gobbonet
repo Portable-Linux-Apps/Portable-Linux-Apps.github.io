@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/elodineofficial/gobbonet
+# KIND: AppImage
+# SIZE: 39324152
+# REQUIRES: *gomp1 *vulkan1 Host_Libraries

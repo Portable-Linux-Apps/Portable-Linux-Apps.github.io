@@ -6,3 +6,6 @@ A feature-rich dictionary lookup program, supporting multiple dictionary formats
 # SITES: https://github.com/Abs62/goldendict
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 57836736
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *com_err2 *gpg-error *p11-kit Host_Libraries

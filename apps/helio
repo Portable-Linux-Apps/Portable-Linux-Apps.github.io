@@ -6,3 +6,6 @@ One music sequencer for all major platforms, desktop and mobile.
 # SITES: https://helio.fm
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4446712
+# REQUIRES: *GL1 *asound2 Host_Libraries

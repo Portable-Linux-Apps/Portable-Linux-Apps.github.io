@@ -6,3 +6,6 @@ Manage your GnuPG keys with ease! 🔐
 # SITES: https://github.com/orhun/gpg-tui
 # SOURCES: 
 # BUTTONS: 
+# KIND: Binary
+# SIZE: 1509877 3328628
+# REQUIRES: *gpg-error *gpgme11 Host_Libraries

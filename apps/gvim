@@ -6,3 +6,6 @@ Edit text files
 # SITES: https://github.com/vim/vim-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 48355832
+# REQUIRES: *ICE6 *SM6 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

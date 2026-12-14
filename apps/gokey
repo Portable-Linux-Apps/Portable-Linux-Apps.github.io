@@ -6,3 +6,5 @@ A simple vaultless password manager in Go
 # SITES: https://github.com/cloudflare/gokey
 # SOURCES: 
 # BUTTONS: 
+# KIND: Static Binary
+# SIZE: 4776944 4784499

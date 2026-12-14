@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/baitisj/glissando
+# KIND: AppImage
+# SIZE: 39741944
+# REQUIRES: *SM6 *X11-xcb1 *fribidi *gpg-error *harfbuzz *usb-1.0 *wayland-client Host_Libraries

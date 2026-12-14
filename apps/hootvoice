@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/agata/hootvoice
+# KIND: AppImage
+# SIZE: 14054592
+# REQUIRES: FUSE2 *asound2 *openblas *vulkan1 Host_Libraries

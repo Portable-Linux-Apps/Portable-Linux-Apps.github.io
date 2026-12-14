@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ruxnhq/guesthouse
+# KIND: AppImage
+# SIZE: 272144888
+# REQUIRES: *drm2 *drm_amdgpu1 *epoxy *gbm1 *pipewire-0.3 Host_Libraries

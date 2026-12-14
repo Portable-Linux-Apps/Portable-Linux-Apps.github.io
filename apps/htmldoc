@@ -6,3 +6,6 @@ HTML and Markdown Conversion Software to output PostScript and PDF
 # SITES: https://github.com/KurtPfeifle/htmldoc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4794128
+# REQUIRES: FUSE2 *gpg-error *p11-kit Host_Libraries

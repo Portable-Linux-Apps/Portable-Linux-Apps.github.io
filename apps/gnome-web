@@ -11,3 +11,5 @@ Web is often referred to by its code name, Epiphany.
 # SITES: https://github.com/pkgforge-dev/gnome-web-appimage
 # SOURCES: https://github.com/pkgforge-dev/gnome-web-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 146465128

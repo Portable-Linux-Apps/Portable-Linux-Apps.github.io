@@ -6,3 +6,6 @@ An Unofficial Desktop Client for Google Tasks
 # SITES: https://github.com/codad5/google-task-tauri
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 85263552
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

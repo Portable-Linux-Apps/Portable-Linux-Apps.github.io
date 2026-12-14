@@ -6,3 +6,6 @@ Probe for hardware and upload result to the Linux hardware database
 # SITES: https://github.com/linuxhw/hw-probe
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 5900304
+# REQUIRES: *GL1 *GLU1 *Xrandr2 *drm2 *glib-2.0 *usb-1.0 Host_Libraries

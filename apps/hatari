@@ -22,3 +22,6 @@ currently still in development and experimental.
 # SITES: https://github.com/pkgforge-dev/Hatari-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 24240009
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/g0orx/hpsdr-rs
+# KIND: AppImage
+# SIZE: 30865912
+# REQUIRES: *asound2 Host_Libraries

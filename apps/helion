@@ -6,3 +6,6 @@ A modern fast paced Doom FPS engine.
 # SITES: https://github.com/Helion-Engine/Helion
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 22600184
+# REQUIRES: *sndfile1 Host_Libraries

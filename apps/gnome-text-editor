@@ -6,3 +6,6 @@ GNOME Text Editor is a simple text editor focused on a pleasing default experien
 # SITES: https://github.com/pkgforge-dev/Gnome-Text-Editor-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33686596
+# REQUIRES: OpenGL
