@@ -6,3 +6,6 @@ A very small, very simple, yet very secure encryption tool.
 # SITES: https://github.com/Picocrypt-NG/Picocrypt-NG
 # SOURCES: 
 # BUTTONS: 
+# KIND: Static Binary
+# SIZE: 11256572 11265517
+# REQUIRES: *GL1

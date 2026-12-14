@@ -6,3 +6,6 @@ All your EVE Online intel in one place.
 # SITES: https://riftforeve.online
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 262064632
+# REQUIRES: Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/baitisj/ragtime
+# KIND: AppImage
+# SIZE: 27298296
+# REQUIRES: *SM6 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

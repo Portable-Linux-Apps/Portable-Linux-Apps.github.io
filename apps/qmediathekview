@@ -6,3 +6,6 @@ An alternative front-end to the MediathekView database
 # SITES: https://github.com/adamreichold/QMediathekView
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30435832
+# REQUIRES: *GL1 *com_err2 *harfbuzz Host_Libraries

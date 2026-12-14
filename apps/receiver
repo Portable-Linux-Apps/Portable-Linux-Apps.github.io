@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/meehow/receiver
+# KIND: AppImage
+# SIZE: 49383928
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

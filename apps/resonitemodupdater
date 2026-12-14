@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hazre/resonitemodupdater
+# KIND: AppImage
+# SIZE: 36811968
+# REQUIRES: FUSE2 *lttng-ust Host_Libraries

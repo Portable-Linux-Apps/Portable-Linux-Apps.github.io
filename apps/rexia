@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hackrdotsh/rexia
+# KIND: AppImage
+# SIZE: 18283000
+# REQUIRES: OpenGL Vulkan

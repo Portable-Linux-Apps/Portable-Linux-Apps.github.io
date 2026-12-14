@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/habib256/pom1
+# KIND: AppImage
+# SIZE: 18355392
+# REQUIRES: FUSE2 *OpenGL Host_Libraries

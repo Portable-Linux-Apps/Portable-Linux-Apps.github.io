@@ -6,3 +6,6 @@ Write beautifully. Effortlessly. A note-taking app written in Qt C++ and QML.
 # SITES: https://github.com/nuttyartist/plume-public
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 61326528
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

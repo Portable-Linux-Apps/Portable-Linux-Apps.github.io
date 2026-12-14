@@ -6,3 +6,6 @@ MIDI Remote Controller via UDP/IP Multicast
 # SITES: https://qmidictl.sourceforge.io
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 14333896
+# REQUIRES: *X11-xcb1 *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

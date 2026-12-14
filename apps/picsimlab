@@ -6,3 +6,6 @@ PICsimLab - Programmable IC Simulator Laboratory
 # SITES: https://github.com/lcgamboa/picsimlab
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 67115512
+# REQUIRES: *SM6 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/genxster1998/pixeldrain-rust
+# KIND: AppImage
+# SIZE: 7496896
+# REQUIRES: FUSE2 Host_Libraries

@@ -6,3 +6,6 @@ Android real-time display control software.
 # SITES: https://blog.csdn.net/rankun1/article/details/87970523
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36583928
+# REQUIRES: *EGL1 *GL1 *Qt5EglFSDeviceIntegration5 *Qt5WaylandClient5 *X11-xcb1 *Xcomposite1 *asound2 *com_err2 *drm2 *gpg-error *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -6,3 +6,6 @@ Securely share files with your friends
 # SITES: https://github.com/RetroShare/RetroShare
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53290176
+# REQUIRES: FUSE2 *GL1 *gcrypt20 *harfbuzz Host_Libraries

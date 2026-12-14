@@ -8,3 +8,6 @@ Red Eclipse is a fun-filled new take on the first person arena shooter, featurin
 # SITES: https://www.redeclipse.net
 # SOURCES: https://github.com/redeclipse/deploy
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 904718008
+# REQUIRES: FUSE2 *GL1 *asound2 *glib-2.0 Host_Libraries

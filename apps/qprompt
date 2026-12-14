@@ -6,3 +6,6 @@ Personal teleprompter software for all video creators.  Built with ease of use, 
 # SITES: https://github.com/Cuperino/QPrompt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 115643584
+# REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *Xcomposite1 *com_err2 *drm2 *gbm1 *p11-kit *wayland-egl1 Host_Libraries

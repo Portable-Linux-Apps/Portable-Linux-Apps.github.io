@@ -6,3 +6,6 @@ A user- and resources-friendly signatures-based malware scanner.
 # SITES: https://github.com/Raspirus/Raspirus
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 16712896
+# REQUIRES: FUSE2 Host_Libraries

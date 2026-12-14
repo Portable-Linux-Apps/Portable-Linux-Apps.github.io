@@ -6,3 +6,6 @@ A small, TortoiseGit inspired git log viewer for linux.
 # SITES: https://github.com/ballessay/quokkagit
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39254520
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries

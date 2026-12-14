@@ -6,3 +6,6 @@ Stenographic input and translation
 # SITES: https://github.com/openstenoproject/plover
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 76027072
+# REQUIRES: FUSE2 *EGL1 *GL1 *Qt6LottieVectorImageHelpers6 *Qt6OpenGL6 *Qt6OpenGLWidgets6 *Qt6Pdf6 *Qt6Qml6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6QuickControls2Impl6 *Qt6QuickShapes6 *Qt6QuickTemplates26 *Qt6QuickTimeline6 *Qt6QuickVectorImage6 *Qt6QuickVectorImageGenerator6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *gssapi_krb52 *gthread-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

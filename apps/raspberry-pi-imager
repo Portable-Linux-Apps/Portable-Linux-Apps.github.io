@@ -6,3 +6,6 @@ The home of Raspberry Pi Imager, a user-friendly tool for creating bootable medi
 # SITES: https://github.com/raspberrypi/rpi-imager
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 35154424
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

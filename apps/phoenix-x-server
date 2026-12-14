@@ -13,3 +13,6 @@ Features:
 # SITES: https://git.dec05eba.com/phoenix
 # SOURCES: https://github.com/pkgforge-dev/phoenix-x-server-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15080447
+# REQUIRES: OpenGL

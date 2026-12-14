@@ -16,3 +16,6 @@ newcomers to Qt.
 # SITES: https://github.com/pkgforge-dev/QtCreator-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 294481562
+# REQUIRES: OpenGL

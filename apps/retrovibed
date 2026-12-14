@@ -6,3 +6,6 @@ Personal Digital Archive and Media Player with at cost cloud storage backend.
 # SITES: https://github.com/retrovibed/retrovibed
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 307485176
+# REQUIRES: *wayland-egl1 Host_Libraries

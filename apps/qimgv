@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/easymodo/qimgv
 # SOURCES: https://github.com/pkgforge-dev/Qimgv-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 93649755
+# REQUIRES: OpenGL

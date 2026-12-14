@@ -6,3 +6,6 @@ A GUI tool (Mac, Windows, Linux) for doing stuff with the Analogue Pocket.
 
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/p/pocket-sync/1.avif https://pla-shots.mrcreamy112233.workers.dev/p/pocket-sync/2.avif https://pla-shots.mrcreamy112233.workers.dev/p/pocket-sync/3.avif https://pla-shots.mrcreamy112233.workers.dev/p/pocket-sync/4.avif https://pla-shots.mrcreamy112233.workers.dev/p/pocket-sync/5.avif
 # SITES: https://github.com/neil-morrison44/pocket-sync
+# KIND: AppImage
+# SIZE: 103852536
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

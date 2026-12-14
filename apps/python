@@ -8,3 +8,5 @@ AppImage distributions of Python, an interactive high-level object-oriented lang
 # SITES: https://github.com/niess/python-appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 17721848

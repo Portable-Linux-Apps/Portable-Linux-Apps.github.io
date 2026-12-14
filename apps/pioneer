@@ -6,3 +6,6 @@ A game of lonely space adventure.
 
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://pioneerspacesim.net
+# KIND: AppImage
+# SIZE: 718268920
+# REQUIRES: *GLX *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

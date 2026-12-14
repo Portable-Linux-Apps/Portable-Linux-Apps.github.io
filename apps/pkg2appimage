@@ -6,3 +6,6 @@ Utility to convert .yml recipes to AppDir (see appimagetool).
 # SITES: https://github.com/AppImage/pkg2appimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 13915328
+# REQUIRES: FUSE2 *gpg-error Host_Libraries

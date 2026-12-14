@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wolfgangxxiii/plasma-addon-manager
+# KIND: AppImage
+# SIZE: 50555384
+# REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *harfbuzz *wayland-client Host_Libraries

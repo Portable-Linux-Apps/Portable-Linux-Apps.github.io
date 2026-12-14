@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/froggy744/pic
+# KIND: AppImage
+# SIZE: 67062264
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

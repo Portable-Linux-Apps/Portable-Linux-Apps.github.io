@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jwindberg/randomcard
+# KIND: AppImage
+# SIZE: 15321592
+# REQUIRES: *asound2 Host_Libraries

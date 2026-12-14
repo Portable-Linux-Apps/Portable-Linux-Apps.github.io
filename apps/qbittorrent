@@ -8,3 +8,6 @@ qBittorrent - A powerful QT-based Bittorrent Client.
 # SITES: https://www.qbittorrent.org
 # SOURCES: https://github.com/abcfy2/qBittorrent-Enhanced-Edition
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 110471672
+# REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

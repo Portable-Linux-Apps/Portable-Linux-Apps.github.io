@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/linuxopt/plza-recomp
+# KIND: AppImage
+# SIZE: 125143544
+# REQUIRES: *tcl9.0 *tcl9tk9.0 *vulkan1 Host_Libraries

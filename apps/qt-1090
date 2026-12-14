@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jvankatwijk/qt-1090
+# KIND: AppImage
+# SIZE: 35011064
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

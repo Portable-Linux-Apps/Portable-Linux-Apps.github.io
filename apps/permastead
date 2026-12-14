@@ -6,3 +6,6 @@ Desktop software for managing a homestead using permaculture design.
 # SITES: https://github.com/curvedspace/Permastead
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 53920960
+# REQUIRES: FUSE2

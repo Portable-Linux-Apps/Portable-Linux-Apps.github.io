@@ -6,3 +6,6 @@ Linux Bash command line utility to create a process/progress  animation with tex
 # SITES: https://github.com/Lateralus138/ProcSpin
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 255168
+# REQUIRES: FUSE2

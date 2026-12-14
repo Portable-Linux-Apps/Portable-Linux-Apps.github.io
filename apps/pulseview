@@ -6,3 +6,6 @@ PulseView (sometimes abbreviated as "PV") is a Qt based logic analyzer, oscillos
 # SITES: https://github.com/sigrokproject/pulseview
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44214776
+# REQUIRES: *GL1 *gpg-error *harfbuzz *usb-1.0 Host_Libraries

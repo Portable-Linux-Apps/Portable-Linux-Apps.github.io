@@ -8,3 +8,6 @@ Microsoft PowerShell is a cross-platform task automation solution consisting  of
 # SITES: https://github.com/PowerShell/PowerShell
 # SOURCES: https://github.com/ivan-hc/PowerShell-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 62642105
+# REQUIRES: *lttng-ust Host_Libraries

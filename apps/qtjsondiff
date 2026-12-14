@@ -6,3 +6,6 @@ Some kind of json diff widget that consists of two json viewer widgets with high
 # SITES: https://github.com/coozoo/qtjsondiff
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 30167352
+# REQUIRES: *EGL1 *GLX *GLdispatch *com_err2 *glib-2.0 *gpg-error *harfbuzz Host_Libraries

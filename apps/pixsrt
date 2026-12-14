@@ -6,3 +6,6 @@ Pixel sorter
 # SITES: https://github.com/thorpelawrence/pixsrt
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 21743456
+# REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries

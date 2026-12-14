@@ -6,3 +6,6 @@ Note taking app integrated with Evernote
 # SITES: https://github.com/d1vanov/quentier
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 180278464
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *gpg-error *nss3 *nssutil3 *xcb-dri3 Host_Libraries

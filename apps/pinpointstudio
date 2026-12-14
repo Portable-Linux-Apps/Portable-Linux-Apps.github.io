@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pinpoint-golf/pinpointstudio
+# KIND: AppImage
+# SIZE: 488880632
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *cublas12 *cublasLt12 *cudart12 *cudnn9 *cufft11 *curand10 *drm2 *fribidi *harfbuzz *nvinfer10 *nvonnxparser10 *usb-1.0 *xcb-dri3 Host_Libraries

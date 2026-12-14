@@ -6,3 +6,6 @@ The practical and pragmatic code editor.
 # SITES: https://github.com/pragtical/pragtical
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6027768
+# REQUIRES: OpenGL

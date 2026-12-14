@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/DCFUKSURMOM/Phantom-Satellite
 # SOURCES: https://github.com/pkgforge-dev/Phantom-Satellite-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 71104825
+# REQUIRES: OpenGL

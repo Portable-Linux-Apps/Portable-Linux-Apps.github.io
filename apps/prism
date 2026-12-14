@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/p/prism/1.avif https://pla-shots.mrcreamy112233.workers.dev/p/prism/2.avif
 # SITES: https://github.com/CutWire-Studios/Prism
+# KIND: AppImage
+# SIZE: 187107832
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *xcb-dri3 Host_Libraries

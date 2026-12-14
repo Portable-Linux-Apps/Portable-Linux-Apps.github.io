@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/freefrank/ps5-image-forge
+# KIND: AppImage
+# SIZE: 76950008
+# REQUIRES: *SceAppInstUtil.sprx *SceFsInternalForVsh.sprx *SceHttp.sprx *SceHttp2.sprx *SceLibcInternal.sprx *SceNet.sprx *SceNetCtl.sprx *SceNotification.sprx *ScePad.sprx *SceRegMgr.sprx *SceSsl.sprx *SceSystemService.sprx *SceUserService.sprx *kernel.sprx *kernel_sys.sprx *kernel_web.sprx *wayland-client Host_Libraries

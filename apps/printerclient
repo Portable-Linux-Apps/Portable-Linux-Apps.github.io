@@ -6,3 +6,6 @@ A printer client.
 # SITES: https://github.com/DevTeamSCH/printer-client
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 45213624
+# REQUIRES: FUSE2 *GL1 *Qt5EglFSDeviceIntegration5 *xcb-dri2 Host_Libraries

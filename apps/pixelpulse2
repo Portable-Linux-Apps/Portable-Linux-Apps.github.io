@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/analogdevicesinc/pixelpulse2
 # SOURCES: https://github.com/pkgforge-dev/pixelpulse2-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 106423211
+# REQUIRES: OpenGL

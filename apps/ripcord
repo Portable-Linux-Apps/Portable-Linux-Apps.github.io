@@ -6,3 +6,6 @@ Ripcord is a desktop chat client for group-centric services like Slack and Disco
 # SITES: https://cancel.fm/ripcord
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 33701792
+# REQUIRES: FUSE2 *GL1 *asound2 *drm2 *glib-2.0 *gobject-2.0 Host_Libraries

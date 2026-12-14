@@ -6,3 +6,6 @@ Edit images from digital cameras
 # SITES: https://github.com/aferrero2707/PhotoFlow
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 131383336
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *croco-0.63 *cups2 *jasper1 *rsvg-22 Host_Libraries

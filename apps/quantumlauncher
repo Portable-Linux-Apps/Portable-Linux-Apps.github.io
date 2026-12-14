@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-dev/QuantumLauncher-AppImage-Enhanced
+# KIND: AppImage
+# SIZE: 30527360
+# REQUIRES: OpenGL

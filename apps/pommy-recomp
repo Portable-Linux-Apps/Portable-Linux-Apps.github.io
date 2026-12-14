@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bdragoncore/pommy-recomp
+# KIND: AppImage
+# SIZE: 46447096
+# REQUIRES: *ICE6 *SM6 *fribidi *gmodule-2.0 *gpg-error *harfbuzz *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

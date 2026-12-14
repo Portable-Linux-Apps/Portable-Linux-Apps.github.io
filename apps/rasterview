@@ -6,3 +6,6 @@ Raster Viewer for CUPS-Raster, Apple-Raster and PWG-Raster
 # SITES: https://github.com/KurtPfeifle/rasterview
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 1518928
+# REQUIRES: FUSE2

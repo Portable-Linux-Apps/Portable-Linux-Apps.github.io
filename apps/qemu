@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.qemu.org https://www.qemu.org/
 # SOURCES: https://github.com/pkgforge-dev/QEMU-AppImage https://github.com/lucasmz1/Qemu_Appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 173083573
+# REQUIRES: OpenGL

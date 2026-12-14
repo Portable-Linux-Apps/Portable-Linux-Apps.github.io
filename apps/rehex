@@ -6,3 +6,6 @@ Reverse Engineers' Hex Editor.
 # SITES: https://github.com/solemnwarning/rehex
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 76823032
+# REQUIRES: *SM6 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

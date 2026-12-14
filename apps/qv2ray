@@ -6,3 +6,6 @@ Cross-platform v2ray GUI Client in Qt.
 # SITES: https://github.com/lhy0403/Qv2ray
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39833288
+# REQUIRES: FUSE2 *EGL1 *GL1 *com_err2 *glib-2.0 *gpg-error *keyutils1 *p11-kit Host_Libraries

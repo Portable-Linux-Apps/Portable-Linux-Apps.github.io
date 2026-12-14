@@ -6,3 +6,6 @@ Lets you run PowerPC operating systems on 64-bit Intel Linux hosts.
 # SITES: https://github.com/probonopd/qemu-ppc
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 15091384
+# REQUIRES: FUSE2 *asound2 *com_err2 *glib-2.0 *gpg-error *k5crypto3 *keyutils1 *p11-kit Host_Libraries

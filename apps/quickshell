@@ -13,3 +13,6 @@ Features:
 # SITES: https://github.com/outfoxxed/quickshell
 # SOURCES: https://github.com/pkgforge-dev/quickshell-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 51947605
+# REQUIRES: OpenGL

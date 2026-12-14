@@ -6,3 +6,6 @@ Variant of battleships game
 # SITES: https://github.com/xxxcucus/planes
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 59364544
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *gpg-error *p11-kit Host_Libraries

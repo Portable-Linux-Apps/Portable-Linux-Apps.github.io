@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/querymt/querymt
+# KIND: AppImage
+# SIZE: 101739000
+# REQUIRES: OpenGL Vulkan

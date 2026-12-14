@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/guernica4u/pkg-master
+# KIND: AppImage
+# SIZE: 5995000
+# REQUIRES: *asound2 Host_Libraries

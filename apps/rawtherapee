@@ -6,3 +6,6 @@ An advanced raw photo development program
 # SITES: https://www.rawtherapee.com
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 129234112
+# REQUIRES: FUSE2 *fribidi *gpg-error *harfbuzz *thai Host_Libraries

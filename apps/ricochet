@@ -6,3 +6,6 @@ Anonymous peer-to-peer instant messaging
 # SITES: https://github.com/blueprint-freespeech/ricochet-refresh
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37688512
+# REQUIRES: FUSE2 *X11-xcb1 Host_Libraries

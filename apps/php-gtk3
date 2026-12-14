@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/scorninpc/php-gtk3
+# KIND: AppImage
+# SIZE: 91585016
+# REQUIRES: *fribidi *harfbuzz *phpcpp24 Host_Libraries

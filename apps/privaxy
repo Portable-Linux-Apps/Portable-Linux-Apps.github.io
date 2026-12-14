@@ -6,3 +6,6 @@ Privaxy is the next generation tracker and advertisement blocker. It blocks ads 
 # SITES: https://github.com/Barre/privaxy
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 80159936
+# REQUIRES: FUSE2 *EGL1 *GL1 *GLX *OpenGL *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *thai Host_Libraries

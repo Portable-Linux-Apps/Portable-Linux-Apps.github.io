@@ -6,3 +6,6 @@ A small cli tool to search through gitlab and clone git-repositories in one step
 # SITES: https://github.com/eckon/quick-clone
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 6395072
+# REQUIRES: FUSE2 *com_err2 *p11-kit Host_Libraries

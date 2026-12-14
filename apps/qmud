@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nodens-/qmud
+# KIND: AppImage
+# SIZE: 69376504
+# REQUIRES: *OpenGL Host_Libraries

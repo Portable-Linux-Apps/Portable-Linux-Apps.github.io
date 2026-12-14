@@ -6,3 +6,6 @@ PrimeHack is a fork of Dolphin Emulator to bring modern Mouse and Keyboard contr
 # SITES: https://github.com/pkgforge-dev/primehack-appimage
 # SOURCES: https://github.com/pkgforge-dev/primehack-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 67312705
+# REQUIRES: OpenGL

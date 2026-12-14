@@ -6,3 +6,6 @@ Automation software for Radios.
 # SITES: https://github.com/blackPantherOS/radioit
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 37557432
+# REQUIRES: FUSE2 */libbass */libbassenc */libqvumeterplug *GL1 *Qt5Core5 *Qt5Designer5 *Qt5Gui5 *Qt5Network5 *Qt5Sql5 *Qt5Widgets5 *Qt5Xml5 Host_Libraries

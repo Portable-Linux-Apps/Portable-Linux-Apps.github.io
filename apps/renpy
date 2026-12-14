@@ -13,3 +13,6 @@ Features:
 # SITES: https://www.renpy.org
 # SOURCES: https://github.com/pkgforge-dev/RenPy-AppImage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 118882037
+# REQUIRES: OpenGL

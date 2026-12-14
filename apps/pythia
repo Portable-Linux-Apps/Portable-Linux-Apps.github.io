@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ortic/pythia
+# KIND: AppImage
+# SIZE: 23177720
+# REQUIRES: OpenGL Vulkan

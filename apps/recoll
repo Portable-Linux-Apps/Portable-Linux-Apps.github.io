@@ -6,3 +6,6 @@ Full-text search for your desktop.
 # SITES: https://www.recoll.org
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 92019192
+# REQUIRES: *GL1 *com_err2 *harfbuzz Host_Libraries

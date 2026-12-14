@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ethanzhou22455663/quark-drive-linux
+# KIND: AppImage
+# SIZE: 762819776
+# REQUIRES: FUSE2 *OpenCL1 *asound2 *avcodec58 *avformat58 *avutil56 *capi203 *glib-2.0 *gobject-2.0 *gphoto26 *gphoto2_port12 *gstaudio-1.0 *gstreamer-1.0 *gsttag-1.0 *gstvideo-1.0 *pcap1 *pcsclite1 *pulse *sane1 *usb-1.0 *wayland-client *wayland-egl1 *xkbregistry Host_Libraries

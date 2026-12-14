@@ -6,3 +6,6 @@ Qt 5 based Tox instant messenger for secure communication.
 # SITES: https://github.com/qTox/qTox-nightly-releases
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 91874552
+# REQUIRES: FUSE2 *GL1 *ICE6 *SM6 *asound2 *com_err2 *drm2 *fribidi *glib-2.0 *gpg-error *harfbuzz *p11-kit *usb-1.0 Host_Libraries

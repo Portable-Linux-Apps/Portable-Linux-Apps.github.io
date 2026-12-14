@@ -6,3 +6,6 @@ A relaxing game for children and adults alike, with  absolutely no fail state an
 # SITES: https://github.com/themarlboroman/pigs-n-cows
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 4932800
+# REQUIRES: FUSE2 *asound2 *glib-2.0 *gpg-error *jack Host_Libraries

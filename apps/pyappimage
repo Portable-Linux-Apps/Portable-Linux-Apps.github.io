@@ -6,3 +6,6 @@ Python app generated using PyAppImage
 # SITES: https://github.com/srevinsaju/pyappimage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 36283584
+# REQUIRES: FUSE2

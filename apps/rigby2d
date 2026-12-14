@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/r/rigby2d/fd98dcc9b1ddf83c.avif https://pla-shots.mrcreamy112233.workers.dev/r/rigby2d/b30031f17aefe7db.avif https://pla-shots.mrcreamy112233.workers.dev/r/rigby2d/e827a0cf44789f10.avif
 # SITES: https://github.com/jaisurya-dev-art/rigby2d
+# KIND: AppImage
+# SIZE: 98093560
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

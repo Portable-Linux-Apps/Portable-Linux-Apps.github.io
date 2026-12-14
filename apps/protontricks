@@ -8,3 +8,5 @@ that are not included with Proton.
 # SITES: https://github.com/pkgforge-dev/protontricks-appimage
 # SOURCES: https://github.com/pkgforge-dev/protontricks-appimage
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 43656757

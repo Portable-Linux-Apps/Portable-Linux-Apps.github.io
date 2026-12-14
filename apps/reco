@@ -22,3 +22,6 @@ Features include:
 # SITES: https://github.com/pkgforge-dev/Reco-AppImage
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 69839979
+# REQUIRES: OpenGL

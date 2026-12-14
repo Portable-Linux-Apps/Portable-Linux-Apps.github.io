@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/techspecs/ray-headless
+# KIND: AppImage
+# SIZE: 476600824
+# REQUIRES: *EGL1 *GL1 *GLdispatch *asound2 *drm2 *gbm1 *pulse-simple *pulse *vulkan1 Host_Libraries

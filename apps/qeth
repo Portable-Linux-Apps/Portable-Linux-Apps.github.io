@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/qeth-wallet/qeth
+# KIND: AppImage
+# SIZE: 139225592
+# REQUIRES: *Qt63DAnimation6 *Qt63DCore6 *Qt63DExtras6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DRender6 *Qt6Designer6 *Qt6DesignerComponents6 *Qt6Help6 *Qt6Location6 *Qt6MultimediaQuick6 *Qt6Pdf6 *Qt6Positioning6 *Qt6PositioningQuick6 *Qt6Quick3D6 *Qt6QuickControls26 *Qt6QuickControls2Impl6 *Qt6QuickLayouts6 *Qt6QuickShapes6 *Qt6QuickTemplates26 *Qt6QuickTimeline6 *Qt6QuickVectorImage6 *Qt6QuickWidgets6 *Qt6Scxml6 *Qt6SerialBus6 *Qt6SerialPort6 *Qt6SpatialAudio6 *Qt6Sql6 *Qt6UiTools6 *Qt6WebSockets6 *Qt6WebView6 *atk-1.0 *cairo-gobject2 *cairo2 *crypt2 *cups2 *gdbm6 *gdbm_compat4 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *gobject-2.0 *gtk-3 *ncursesw6 *panelw6 *pango-1.0 *pangocairo-1.0 *sqlite3 *tcl8.6 *tk8.6 *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx Host_Libraries

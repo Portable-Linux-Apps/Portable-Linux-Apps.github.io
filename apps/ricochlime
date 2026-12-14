@@ -6,3 +6,6 @@ Satisfying slime shooter
 # SITES: https://github.com/adil192/ricochlime
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 20576760
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

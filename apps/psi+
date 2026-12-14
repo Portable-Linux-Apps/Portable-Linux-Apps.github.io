@@ -6,3 +6,6 @@ Communicate over the XMPP network
 # SITES: : https://psi-plus.com/
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 44273704
+# REQUIRES: FUSE2 *GL1 *ICE6 *Qt5Qml5 *Qt5Quick5 *Qt5Sensors5 *SM6 *Xss1 *gpg-error Host_Libraries

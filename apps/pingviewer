@@ -6,3 +6,6 @@ ping viewer interface
 # SITES: https://github.com/bluerobotics/ping-viewer
 # SOURCES: 
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 39889400
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

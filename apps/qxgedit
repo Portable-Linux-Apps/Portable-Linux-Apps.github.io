@@ -6,3 +6,6 @@ QXGEdit is a Qt GUI XG editor application
 # SITES: https://qxgedit.sourceforge.io/
 # SOURCES: https://download.opensuse.org/repositories
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 24205256
+# REQUIRES: *X11-xcb1 *asound2 *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

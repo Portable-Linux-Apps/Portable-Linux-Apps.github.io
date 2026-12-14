@@ -8,3 +8,6 @@ Prism Launcher is a custom launcher for Minecraft that allows you to easily mana
 # SITES: https://prismlauncher.org
 # SOURCES: https://github.com/pkgforge-dev/PrismLauncher-AppImage-Enhanced
 # BUTTONS: 
+# KIND: AppImage
+# SIZE: 98427192
+# REQUIRES: Host_Libraries

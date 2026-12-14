@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/alanhj/qemby
+# KIND: AppImage
+# SIZE: 102337016
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
