@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/slimture/dopeiptv
 # KIND: AppImage
-# SIZE: 130992632
+# SIZE: 131258872
 # REQUIRES: *EGL1 *GL1 *drm2 *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
