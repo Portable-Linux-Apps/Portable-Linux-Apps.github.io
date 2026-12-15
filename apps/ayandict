@@ -6,5 +6,6 @@ Simple yet advanced multi-lingual cross-platform offline dictionary for desktop,
 # SITES: https://github.com/ilius/ayandict
 # SOURCES: 
 # BUTTONS: 
-# KIND: other
-# SIZE: 14385212 14400681
+# KIND: Binary
+# SIZE: 14385212 71834129
+# REQUIRES: *Qt6Core6 *Qt6Gui6 *Qt6Multimedia6 *Qt6MultimediaWidgets6 *Qt6Network6 *Qt6Widgets6 Host_Libraries

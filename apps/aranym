@@ -7,5 +7,5 @@ ARAnyM is a software virtual machine (similar to VirtualBox or Bochs) designed a
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 6060536
+# SIZE: 6068728
 # REQUIRES: *X11-xcb1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *Xxf86vm1 *asound2 *drm2 *gpg-error *usb-1.0 Host_Libraries
