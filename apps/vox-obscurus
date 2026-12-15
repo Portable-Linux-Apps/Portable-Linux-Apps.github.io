@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/obscuratea/vox-obscurus
+# KIND: AppImage
+# SIZE: 53750264
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *wayland-client Host_Libraries

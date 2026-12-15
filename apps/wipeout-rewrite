@@ -13,5 +13,6 @@ Features:
 # SITES: https://github.com/phoboslab/wipeout-rewrite
 # SOURCES: https://github.com/pkgforge-dev/wipEout-Rewrite-AppImage
 # BUTTONS: 
-# KIND: other
-# SIZE: 157831559 5130
+# KIND: AppImage
+# SIZE: 157831559
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/matthewprince/zbq
+# KIND: AppImage
+# SIZE: 186182136
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client *xcb-dri3 Host_Libraries

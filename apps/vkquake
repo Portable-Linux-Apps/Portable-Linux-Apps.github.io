@@ -7,4 +7,5 @@ Vulkan Quake game port based on QuakeSpasm.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 9538040
+# SIZE: 15682040
+# REQUIRES: *com_err2 Host_Libraries

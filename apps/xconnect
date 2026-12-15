@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ai-workspace-xstream/xconnect-app
+# KIND: AppImage
+# SIZE: 38746616
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

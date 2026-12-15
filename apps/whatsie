@@ -45,4 +45,4 @@ Note: Whatsie is an unofficial third-party client and is not affiliated with, en
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 177853261
-# REQUIRES: OpenGL
+# REQUIRES: OpenGL Vulkan

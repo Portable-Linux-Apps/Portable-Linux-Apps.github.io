@@ -10,5 +10,6 @@ Ventoy is an open source tool to create bootable USB drive for ISO/WIM/IMG/VHD(x
 # SITES: https://www.ventoy.net
 # SOURCES: 
 # BUTTONS: 
-# KIND: other
+# KIND: Binary
 # SIZE: 20287824 24055982
+# REQUIRES: *Qt5Core5 *Qt5Gui5 *Qt5Widgets5 *atk-1.0 *cairo-gobject2 *cairo2 *gdk-3 *gdk-x11-2.0 *gdk_pixbuf-2.0 *gio-2.0 *glade-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *gtk-x11-2.0 *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *xml22 Host_Libraries

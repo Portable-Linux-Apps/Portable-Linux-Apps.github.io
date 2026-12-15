@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kuchisofts/vlc-redesign
 # KIND: AppImage
-# SIZE: 175372792
+# SIZE: 176028152
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

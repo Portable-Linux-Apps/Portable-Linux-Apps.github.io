@@ -8,3 +8,4 @@ WhatsApp desktop application written in Pyqt6 + PyQt6-WebEngine.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 207947072
+# REQUIRES: OpenGL
