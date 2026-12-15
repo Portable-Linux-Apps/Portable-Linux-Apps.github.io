@@ -6,4 +6,4 @@
 # SITES: https://github.com/haroohie-club/serialloops
 # KIND: AppImage
 # SIZE: 253740224
-# REQUIRES: OpenGL FUSE2
+# REQUIRES: FUSE2

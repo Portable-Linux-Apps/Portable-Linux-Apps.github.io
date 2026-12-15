@@ -8,3 +8,4 @@ ArchImage for the Audio Player Rhythmbox.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 139794936
+# REQUIRES: OpenGL

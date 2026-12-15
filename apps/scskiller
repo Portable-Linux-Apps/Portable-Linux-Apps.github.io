@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/blueheisenberg/scskiller
+# KIND: AppImage
+# SIZE: 65944056
+# REQUIRES: *lttng-ust Host_Libraries
