@@ -10,3 +10,4 @@ Powerful and intuitive translation editor.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 139524600
+# REQUIRES: OpenGL

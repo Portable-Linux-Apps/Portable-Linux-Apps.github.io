@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jinghaozhao/podlocal
+# KIND: AppImage
+# SIZE: 361646584
+# REQUIRES: *EGL1 *GL1 *Qt63DAnimation6 *Qt63DCore6 *Qt63DExtras6 *Qt63DInput6 *Qt63DLogic6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6EglFsKmsSupport6 *Qt6QmlCompiler6 *Qt6QmlDesignSupport6 *Qt6QmlLocalStorage6 *Qt6QmlNetwork6 *Qt6QmlXmlListModel6 *Qt6Quick3DParticleEffects6 *Qt6QuickShapesDesignHelpers6 *Qt6Scxml6 *Qt6WebView6 *Qt6WebViewQuick6 *clntsh231 *drm2 *mimerapi *pcsclite1 *pulse *speechd2 *va-drm2 *va2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

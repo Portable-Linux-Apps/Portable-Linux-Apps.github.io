@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sethrobinson/patchy
 # KIND: AppImage
-# SIZE: 116439544
+# SIZE: 116709880
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

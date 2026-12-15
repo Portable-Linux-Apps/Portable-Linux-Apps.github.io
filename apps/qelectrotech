@@ -7,5 +7,5 @@ Edit electrical diagrams.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 90909176
+# SIZE: 90888696
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries
