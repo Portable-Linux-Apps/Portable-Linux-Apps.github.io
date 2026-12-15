@@ -1,9 +1,21 @@
-# ftpeach
+# FTPeach
 ===
- A desktop file transfer client for Windows, macOS, and Linux..
+A desktop file transfer client for Linux, Windows, and macOS.
+
+Open a local folder or a server in two panes and drag files between them. Supports **FTP, FTPS, SFTP, and WebDAV**, with tabs, saved connections, a resumable queue, and a built-in SSH terminal.
+
+## Features
+- **Two panes and multiple tabs** — open local folders or remote servers in either pane, with search and sorting.
+- **Drag-and-drop and server-to-server transfers** — upload, download, or copy files between two servers, or drag directly into and out of your OS file manager.
+- **Built-in SSH terminal** — open a shell inside any SFTP connection without re-entering credentials.
+- **Transfer queue and speed limits** — run concurrent transfers, pause, resume, or cancel items, and set speed limits.
+- **External editor** — open remote files in your local editor and upload saved changes back to the server.
+- **Saved connections and vault** — store bookmarks with OS keyring protection or an optional master-password vault.
+- **Customizable shortcuts, themes, and languages** — 20 light and dark color schemes and 27 languages.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/smooveemaan/ftpeach
+# SCREENSHOTS: FTPeach_dark_theme_showing_local_and_remote_panes_and_transfer_queue::https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/site/images/palettes/peach-dark.webp FTPeach_light_theme_showing_local_and_remote_panes_and_transfer_queue::https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/site/images/palettes/peach-light.webp FTPeach_color_schemes_in_dark_mode::https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/assets/screenshots/ftpeach-palettes-dark.webp
+# SITES: https://ftpeach.com https://github.com/Smooveemaan/FTPeach
+# BUTTONS: Website::https://ftpeach.com Documentation::https://github.com/Smooveemaan/FTPeach/blob/master/docs/README.md Discord::https://discord.gg/3AXgJH7naW Ko-fi::https://ko-fi.com/smooveemaan Patreon::https://www.patreon.com/Smooveemaan
 # KIND: AppImage
 # SIZE: 89991672
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
