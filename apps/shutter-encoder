@@ -6,6 +6,6 @@ Professional converter & compression tool designed by video editors.
 # SITES: https://www.shutterencoder.com/
 # SOURCES: 
 # BUTTONS: 
-# KIND: AppImage
-# SIZE: 198130168
+# KIND: other
+# SIZE: 230244 252561
 # REQUIRES: *gomp1 *sndfile1 *vulkan1 *xml22 Host_Libraries

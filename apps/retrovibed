@@ -7,5 +7,4 @@ Personal Digital Archive and Media Player with at cost cloud storage backend.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 307485176
-# REQUIRES: *wayland-egl1 Host_Libraries
+# SIZE: 308070904
