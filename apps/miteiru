@@ -7,5 +7,5 @@ An open source Electron video player to learn Japanese.  It has main language di
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 169937400
+# SIZE: 169273848
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

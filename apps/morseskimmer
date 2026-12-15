@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/goodspeed34/morseskimmer
+# KIND: AppImage
+# SIZE: 11097008
+# REQUIRES: *EGL1 *GL1 *SM6 *asound2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/metric-ambient/luxtunes
 # KIND: AppImage
-# SIZE: 116857336
+# SIZE: 116890104
 # REQUIRES: *EGL1 *GL1 *drm2 *pulse *tiff5 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

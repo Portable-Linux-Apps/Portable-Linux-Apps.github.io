@@ -7,5 +7,5 @@ Your Chief Agent Operator, organizing your agents into 7×24 operations by hirin
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/l/lobehub/1.avif
 # SITES: https://lobehub.com
 # KIND: AppImage
-# SIZE: 187666749
+# SIZE: 187719611
 # REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *lept5 *nspr4 *nss3 *nssutil3 *pango-1.0 *pipewire-0.3 *smime3 *tesseract5 Host_Libraries
