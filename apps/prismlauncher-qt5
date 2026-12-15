@@ -8,3 +8,4 @@ A custom launcher for Minecraft that allows you to easily manage multiple instal
 # BUTTONS: 
 # KIND: Script
 # SIZE: 34592616 86681065
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *glib-2.0 *gssapi_krb52 *gthread-2.0 *wayland-client *wayland-cursor Host_Libraries

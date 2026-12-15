@@ -10,3 +10,4 @@ Pinta is a image editing, drawing and painting application with a simple yet pow
 # BUTTONS: 
 # KIND: Portable Bundle
 # SIZE: 36607804 84897561
+# REQUIRES: *lttng-ust Host_Libraries
