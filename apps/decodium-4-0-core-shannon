@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/iu8lmc/decodium-4.0-core-shannon
 # KIND: AppImage
-# SIZE: 105441784
+# SIZE: 105523704
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6WaylandClient6 *Qt6WlShellIntegration6 *X11-xcb1 *com_err2 *drm2 *gpg-error *usb-1.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

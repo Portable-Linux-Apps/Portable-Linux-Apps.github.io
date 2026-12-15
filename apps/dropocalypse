@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/allenrobberson/dropocalypse
 # KIND: AppImage
-# SIZE: 10922488
+# SIZE: 10926584
 # REQUIRES: *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

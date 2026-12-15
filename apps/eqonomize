@@ -7,5 +7,5 @@ Eqonomize! is a personal accounting software, with focus on efficiency and ease 
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 29257768
+# SIZE: 29290536
 # REQUIRES: FUSE2 *GL1 *glib-2.0 Host_Libraries
