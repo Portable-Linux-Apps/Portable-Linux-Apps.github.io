@@ -7,5 +7,5 @@ FlightGear Flight Simulator (often shortened to FlightGear or FGFS) is a free, o
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 328976888
+# SIZE: 171555320
 # REQUIRES: *GL1 *GLX *OpenGL *asound2 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries
