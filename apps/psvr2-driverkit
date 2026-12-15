@@ -1,0 +1,6 @@
+# psvr2-driverkit
+===
+ Native PlayStation VR2 (PSVR2) driver for Linux, based on Monado. SteamVR and OpenXR support, 6DoF Sense controllers, eye tracking, hand tracking, passthrough, haptics and Wayland integration..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/mkooner/psvr2-driverkit

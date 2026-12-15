@@ -1,0 +1,6 @@
+# kevrai-omni
+===
+ One-click local AI workstation: model market (multi-source speed test + breakpoint resume), llama.cpp + MNN dual engine, multi-chip detection (NVIDIA/AMD ROCm/Huawei Ascend), LLM/TTS/image/video/3D/super-resolution, Agent assistant; Electron + native JS + Python sidecar, data defaults to local, One-stop local AI workstation..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/bullobis/kevrai-omni

@@ -1,0 +1,6 @@
+# cadrs
+===
+ A parametric, feature-based CAD app in Rust, with a Bevy UI and rust nurbs b-rep kernel..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/netrondev/cadrs

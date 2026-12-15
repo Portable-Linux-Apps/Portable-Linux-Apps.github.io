@@ -1,0 +1,6 @@
+# wasteland-recomp
+===
+ Native Linux (x86_64) static recompilation port of Tony Hawk's American Wasteland (Xbox 360) powered by ReXGlue and a custom Vulkan renderer (4K/120+ FPS, ultrawide, post-processing & web Mod Studio). Requires a legal Xbox 360 copy — no game assets included..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/yishirou-01/wasteland-recomp

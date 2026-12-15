@@ -1,0 +1,6 @@
+# unr
+===
+ Three-platform graphics card acceleration: macOS Metal graphics is handed over to Windows independent graphics for execution via Lemon vGPU (Vulkan); Linux and Android x86-64 are hardware accelerated via VirtIO-GPU (Venus Vulkan 1.4, VirGL OpenGL 4.6 & OpenGL ES 3.2), with independent disk I/O threads and multi-plane YUV PBO streaming rendering optimization. .
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/lemon-casino/unr

@@ -1,0 +1,6 @@
+# toko
+===
+ A desktop board for ideas and prompts. Send a card to Claude Code, pi or any CLI coding agent, and get the answer back as a linked card. Local first: SQLite, works offline. Tauri app for Linux, Windows and macOS. Emacs port: toko.el..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/donovan-ratefison/toko

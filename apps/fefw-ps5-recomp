@@ -1,0 +1,6 @@
+# fefw-ps5-recomp
+===
+ - 1440p → 4K TAAU Temporal & Native 4K Output: Renders internally at 2560×1440 and reconstructs cleanly to 3840×2160 @ 60 Hz HDMI (with optional live FSR 1 EASU+RCAS, NIS spatial upscaling, and Native 4K mode), running at 55–60 FPS (16.7 ms) on real PS5 hardware..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/cloudiny/fefw-ps5-recomp
