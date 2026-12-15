@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kamleshkc2002/kestrel
+# KIND: AppImage
+# SIZE: 41073144
+# REQUIRES: *X11-xcb1 *com_err2 *fribidi *gpg-error *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 *harfbuzz *wayland-client Host_Libraries

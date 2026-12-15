@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mottipython/bookworm-breakout
+# KIND: AppImage
+# SIZE: 123279864
+# REQUIRES: *asound2 Host_Libraries

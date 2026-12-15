@@ -7,5 +7,5 @@ Kdenlive - Video Editors provided for KDE.
 # SOURCES: https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 214346232
+# SIZE: 217762296
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *Xcursor1 *drm2 *gbm1 *wayland-client *xcb-dri3 Host_Libraries

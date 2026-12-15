@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/netrondev/cadrs
+# KIND: AppImage
+# SIZE: 170125816
+# REQUIRES: *wayland-client Host_Libraries
