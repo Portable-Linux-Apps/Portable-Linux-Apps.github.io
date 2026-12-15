@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kingoftheseas56/colosseum
 # KIND: AppImage
-# SIZE: 348432888
+# SIZE: 348645880
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *drm2 *gbm1 *nspr4 *nss3 *nssutil3 *smime3 *va-drm2 *va-x112 *va2 *vulkan1 Host_Libraries
