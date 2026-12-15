@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zackb/tether
 # KIND: AppImage
-# SIZE: 42260984
+# SIZE: 40405496
 # REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

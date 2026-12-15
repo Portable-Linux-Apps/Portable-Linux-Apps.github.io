@@ -6,5 +6,5 @@ QuickSupport utility for TeamViewer. Receive instant remote support. TeamViewer 
 # SITES: https://www.teamviewer.com
 # SOURCES: 
 # BUTTONS: 
-# KIND: Script
-# SIZE: 47920972 48016898
+# KIND: Script, Static Binary
+# SIZE: 35297954 35392026

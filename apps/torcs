@@ -8,3 +8,4 @@ The Open Racing Car Simulator.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 439867896
+# REQUIRES: OpenGL

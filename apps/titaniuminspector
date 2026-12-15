@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/justcoding121/titanium-web-proxy
+# KIND: AppImage
+# SIZE: 85559800
+# REQUIRES: *lttng-ust *numa1 Host_Libraries
