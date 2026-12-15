@@ -8,3 +8,4 @@ TeamViewer Host is used for 24/7 access to remote computers, which makes it an i
 # BUTTONS: 
 # KIND: Script
 # SIZE: 134995676 560306266
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *Xi6 *glib-2.0 *gthread-2.0 *nspr4 *nss3 *nssutil3 *plc4 *plds4 *smime3 *wayland-client *wayland-server *xkbfile1 *xshmfence1 Host_Libraries
