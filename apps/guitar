@@ -7,5 +7,5 @@ Graphical git client
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 28513472
-# REQUIRES: FUSE2 *GL1 *harfbuzz Host_Libraries
+# SIZE: 42437112
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

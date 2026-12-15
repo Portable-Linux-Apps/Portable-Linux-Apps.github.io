@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/exxistancedc/fm4ever
 # KIND: AppImage
-# SIZE: 279407096
+# SIZE: 279673336
 # REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

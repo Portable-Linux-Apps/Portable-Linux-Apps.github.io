@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/xdarkzx/gigchain-keys
 # KIND: AppImage
-# SIZE: 168843768
-# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *jack *pulse-simple *pulse Host_Libraries
+# SIZE: 167315960
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gio-2.0 *glib-2.0 *gobject-2.0 *gthread-2.0 *jack *pulse-simple *pulse Host_Libraries

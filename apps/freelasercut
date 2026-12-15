@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fringuello79/freelasercut
 # KIND: AppImage
-# SIZE: 292092408
+# SIZE: 292907512
 # REQUIRES: *EGL1 *GL1 *Qt63DCore6 *Qt63DQuick6 *Qt63DQuickScene2D6 *Qt63DQuickScene3D6 *Qt63DRender6 *Qt6EglFsKmsGbmSupport6 *Qt6Multimedia6 *Qt6Pdf6 *Qt6PdfQuick6 *Qt6Positioning6 *Qt6Quick3DUtils6 *Qt6StateMachine6 *Qt6StateMachineQml6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *Qt6VirtualKeyboardSettings6 *Qt6WaylandCompositorIviapplication6 *Qt6WaylandCompositorPresentationTime6 *Qt6WaylandCompositorWLShell6 *Qt6WaylandCompositorXdgShell6 *Qt6WebChannel6 *Qt6WebEngineCore6 *Qt6WebEngineWidgets6 *X11-xcb1 *atk-1.0 *cairo-gobject2 *cairo2 *clntsh231 *cups2 *drm2 *fbclient2 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gomp1 *gssapi_krb52 *gtk-3 *harfbuzz *mimerapi *mysqlclient21 *odbc2 *pango-1.0 *pangocairo-1.0 *pq5 *tbb12 *tcl9.0 *tcl9tk9.0 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-glx Host_Libraries
