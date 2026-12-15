@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ronnypro1/nochebeat
 # KIND: AppImage
-# SIZE: 162585080
+# SIZE: 162601464
 # REQUIRES: *EGL1 *GL1 *Qt6Pdf6 *Qt6Qml6 *Qt6QmlMeta6 *Qt6QmlModels6 *Qt6QmlWorkerScript6 *Qt6Quick6 *Qt6QuickControls2Impl6 *Qt6QuickShapes6 *Qt6QuickTemplates26 *Qt6QuickTimeline6 *Qt6QuickVectorImage6 *Qt6QuickVectorImageGenerator6 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *X11-xcb1 *asound2 *atk-1.0 *com_err2 *cups2 *drm2 *fribidi *gbm1 *gdk-3 *gpg-error *gthread-2.0 *gtk-3 *harfbuzz *jack *usb-1.0 *wayland-client *xcb-glx *xcb-sync1 Host_Libraries
