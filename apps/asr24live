@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bayu242/asr24live
+# KIND: AppImage
+# SIZE: 10017272
+# REQUIRES: *pulse-simple *pulse Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/avdept/jellyboxplayer
 # KIND: AppImage
-# SIZE: 115534328
+# SIZE: 115702264
 # REQUIRES: *EGL1 *GL1 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

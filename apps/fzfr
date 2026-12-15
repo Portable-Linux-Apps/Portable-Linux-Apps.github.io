@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mcm190/fzfr
+# KIND: AppImage
+# SIZE: 232786424
+# REQUIRES: *vulkan1 Host_Libraries

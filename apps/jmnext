@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/moyingyilang/jmnext
+# KIND: AppImage
+# SIZE: 77079744
+# REQUIRES: FUSE2 Host_Libraries
