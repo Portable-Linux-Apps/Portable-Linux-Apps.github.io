@@ -8,3 +8,4 @@ Fast, easy, and free BitTorrent client (GTK+ GUI).
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 85457400
+# REQUIRES: OpenGL

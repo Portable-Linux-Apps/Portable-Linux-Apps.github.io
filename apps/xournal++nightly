@@ -11,5 +11,5 @@ Xournal++ is a handwriting notetaking software with PDF annotation  support. Wri
 # SOURCES: https://github.com/xournalpp/xournalpp
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 40139256
+# SIZE: 40135160
 # REQUIRES: *asound2 *fribidi *gpg-error *harfbuzz *jack *wayland-client Host_Libraries
