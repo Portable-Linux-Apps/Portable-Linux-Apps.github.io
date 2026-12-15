@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hlophlopgaming/mothref
+# KIND: AppImage
+# SIZE: 20806136
+# REQUIRES: *gpg-error Host_Libraries

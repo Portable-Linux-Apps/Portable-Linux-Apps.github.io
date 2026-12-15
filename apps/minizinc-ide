@@ -7,5 +7,5 @@ MiniZinc is a free and open-source constraint modeling language
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 77814264
+# SIZE: 78023160
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *atomic1 *com_err2 *gpg-error Host_Libraries
