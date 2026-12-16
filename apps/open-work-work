@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/saschb2b/open-work-work
 # KIND: AppImage
-# SIZE: 20236792
+# SIZE: 22522360
 # REQUIRES: *GL1 *X11-xcb1 *Xcursor1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *Xss1 *Xxf86vm1 *drm2 *xcb-randr Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/heartached/noctis
 # KIND: AppImage
-# SIZE: 221006328
+# SIZE: 223840760
 # REQUIRES: *ggml-base-whisper *ggml-cpu-whisper *ggml-whisper Host_Libraries
