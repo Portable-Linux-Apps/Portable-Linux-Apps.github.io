@@ -8,3 +8,4 @@ An IPTV streaming application with support for live TV.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 121616888
+# REQUIRES: OpenGL

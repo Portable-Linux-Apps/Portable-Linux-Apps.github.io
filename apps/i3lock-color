@@ -6,5 +6,6 @@ The world's most popular non-default computer lockscreen.
 # SITES: https://github.com/Raymo111/i3lock-color
 # SOURCES: 
 # BUTTONS: 
-# KIND: other
+# KIND: Binary
 # SIZE: 161160 165140
+# REQUIRES: *cairo2 *ev4 *jpeg8 *xcb-composite *xcb-randr *xcb-xrm Host_Libraries

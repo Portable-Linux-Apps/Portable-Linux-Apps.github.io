@@ -4,6 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/linsxyx/kugoumusic.net
-# KIND: AppImage
-# SIZE: 40012280
+# KIND: other
+# SIZE: 27694675 27729979
 # REQUIRES: *cairo2 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-41 *pango-1.0 *pangocairo-1.0 *wayland-client Host_Libraries

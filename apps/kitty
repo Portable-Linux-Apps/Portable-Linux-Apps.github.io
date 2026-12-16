@@ -8,3 +8,4 @@ Cross-platform, fast, feature-rich, GPU based terminal
 # BUTTONS: 
 # KIND: Portable Bundle
 # SIZE: 47155928 169496929
+# REQUIRES: *X11-xcb1 *Xcursor1 *panelw6 *sqlite3 Host_Libraries
