@@ -8,3 +8,4 @@ A Download Manager that speeds up your downloads.
 # BUTTONS: 
 # KIND: Portable Bundle
 # SIZE: 99119894 182486662
+# REQUIRES: Host_Libraries

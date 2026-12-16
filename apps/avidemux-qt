@@ -10,3 +10,4 @@ Unofficial, my custom Avidemux Video Editor built to use system themes.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 85477880
+# REQUIRES: Host_Libraries

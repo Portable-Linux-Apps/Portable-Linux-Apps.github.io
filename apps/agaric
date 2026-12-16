@@ -17,5 +17,5 @@ Think Logseq or Notion, but:
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/a/agaric/1.avif
 # SITES: https://github.com/jfolcini/agaric
 # KIND: AppImage
-# SIZE: 117598712
+# SIZE: 117725688
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

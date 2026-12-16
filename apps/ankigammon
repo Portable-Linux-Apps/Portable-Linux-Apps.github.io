@@ -6,3 +6,4 @@
 # SITES: https://github.com/deinonychus999/ankigammon
 # KIND: AppImage
 # SIZE: 235538936
+# REQUIRES: OpenGL
