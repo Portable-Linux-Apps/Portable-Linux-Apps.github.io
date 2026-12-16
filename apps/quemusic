@@ -4,5 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bronekox/quemusic
-# KIND: other
-# SIZE: 32909391 32924370
+# KIND: AppImage
+# SIZE: 69757432
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6QuickControls2Native6 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client *wayland-egl1 Host_Libraries

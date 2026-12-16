@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/teng-lin/patina-iptv
 # KIND: AppImage
-# SIZE: 81873400
+# SIZE: 84748792
 # REQUIRES: *X11-xcb1 *drm2 *gpg-error *wayland-client Host_Libraries

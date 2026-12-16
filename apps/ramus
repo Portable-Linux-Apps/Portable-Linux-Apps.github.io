@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/1337raspberry/ramus
 # KIND: AppImage
-# SIZE: 161888760
+# SIZE: 161909240
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries
