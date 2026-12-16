@@ -12,3 +12,4 @@ Document viewer for popular document formats.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 74701304
+# REQUIRES: OpenGL

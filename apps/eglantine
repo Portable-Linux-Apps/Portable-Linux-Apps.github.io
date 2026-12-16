@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/djihads80/eglantine
 # KIND: AppImage
-# SIZE: 86444536
+# SIZE: 87304696
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *drm2 *gpg-error *usb-1.0 *wayland-client *xcb-dri3 Host_Libraries
