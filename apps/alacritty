@@ -8,4 +8,3 @@ Alacritty is a modern terminal emulator that comes with sensible defaults, but a
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 20123033
-# REQUIRES: OpenGL

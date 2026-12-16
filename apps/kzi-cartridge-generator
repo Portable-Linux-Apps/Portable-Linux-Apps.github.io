@@ -6,4 +6,4 @@
 # SITES: https://github.com/the-outcaster/kzi-cartridge-generator
 # KIND: AppImage
 # SIZE: 60032192
-# REQUIRES: OpenGL FUSE2
+# REQUIRES: FUSE2

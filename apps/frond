@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/roge-rm/frond
 # KIND: AppImage
-# SIZE: 52464120
+# SIZE: 57645560
 # REQUIRES: *EGL1 *GLX *OpenGL *asound2 *drm2 *gbm1 *harfbuzz *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

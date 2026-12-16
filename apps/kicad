@@ -9,5 +9,5 @@
 # SOURCES: https://github.com/CyberCircuits/kicad-appimage
 # BUTTONS: Source_Mirror::https://github.com/KiCad/kicad-source-mirror
 # KIND: AppImage
-# SIZE: 481770496
+# SIZE: 481679360
 # REQUIRES: OpenGL

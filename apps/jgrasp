@@ -6,5 +6,6 @@ An Integrated Development Environment with Visualizations for Improving Software
 # SITES: https://www.jgrasp.org/
 # SOURCES: 
 # BUTTONS: 
-# KIND: Script
+# KIND: Script, Portable Bundle
 # SIZE: 290978638 534541163
+# REQUIRES: *Xi6 *Xtst6 *asound2 Host_Libraries

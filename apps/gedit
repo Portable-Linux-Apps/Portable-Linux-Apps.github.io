@@ -10,3 +10,4 @@
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 56609272
+# REQUIRES: Host_Libraries

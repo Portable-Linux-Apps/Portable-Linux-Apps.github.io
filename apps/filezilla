@@ -10,3 +10,4 @@ FileZilla®, the free FTP solution. The FileZilla Client not only supports FTP, 
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 86895096
+# REQUIRES: OpenGL

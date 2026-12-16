@@ -7,5 +7,5 @@ Edit text files
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 48355832
+# SIZE: 48351736
 # REQUIRES: *ICE6 *SM6 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

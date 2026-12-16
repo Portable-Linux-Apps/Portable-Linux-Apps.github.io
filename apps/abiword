@@ -10,3 +10,4 @@ Abiword is a light and free word processing software that will not make you  reg
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 82864632
+# REQUIRES: OpenGL

@@ -8,4 +8,4 @@ Another Arkanoid clone and make with Pyxel.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 18728128
-# REQUIRES: OpenGL FUSE2
+# REQUIRES: FUSE2

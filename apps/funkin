@@ -8,3 +8,4 @@ A rhythm game made with HaxeFlixel
 # BUTTONS: 
 # KIND: Binary
 # SIZE: 825099635 980915479
+# REQUIRES: *vlc5 *vlccore9 Host_Libraries

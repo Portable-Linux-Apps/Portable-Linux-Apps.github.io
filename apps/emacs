@@ -11,3 +11,4 @@ GNU Emacs is a free software text editor. It was created by GNU Project founder 
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 174664184
+# REQUIRES: Host_Libraries

@@ -10,3 +10,4 @@ A simple GNOME application to access virtual machines.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 188803576
+# REQUIRES: OpenGL

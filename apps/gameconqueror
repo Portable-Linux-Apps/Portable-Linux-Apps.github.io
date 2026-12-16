@@ -10,4 +10,3 @@ Memory scanner designed to isolate the adress of an arbitrary variable in an exe
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 46569220
-# REQUIRES: OpenGL
