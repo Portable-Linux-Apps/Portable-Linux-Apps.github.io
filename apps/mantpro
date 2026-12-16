@@ -6,4 +6,4 @@
 # SITES: https://github.com/anabasasoft/mantpro
 # KIND: AppImage
 # SIZE: 92173504
-# REQUIRES: OpenGL FUSE2
+# REQUIRES: FUSE2

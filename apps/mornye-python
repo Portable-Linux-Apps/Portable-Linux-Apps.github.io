@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mornyeapp/mornye-python
 # KIND: AppImage
-# SIZE: 261695992
+# SIZE: 261900792
 # REQUIRES: *EGL1 *GL1 *drm2 *pulse *va-drm2 *va2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries
