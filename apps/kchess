@@ -1,9 +1,6 @@
-# kchess-v2
+# kchess
 ===
  Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train. For macOS, Windows and Linux..
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/ketansingrole/kchess-v2
-# KIND: AppImage
-# SIZE: 155736568
-# REQUIRES: *asound2 Host_Libraries
+# SITES: https://github.com/ketansingrole/kchess
