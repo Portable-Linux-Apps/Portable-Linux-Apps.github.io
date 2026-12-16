@@ -7,5 +7,5 @@ Free, open-source alternative to Microsoft Office with built-in AI agents — Wo
 # SOURCES: https://github.com/genspark-ai/genoffice
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 204092563
+# SIZE: 204194858
 # REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries

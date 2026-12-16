@@ -9,3 +9,4 @@ dictionary formats and features.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 198330984
+# REQUIRES: OpenGL

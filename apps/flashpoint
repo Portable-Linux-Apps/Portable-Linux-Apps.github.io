@@ -8,3 +8,4 @@ Flashpoint Archive is a community effort to preserve games and animations from t
 # BUTTONS: 
 # KIND: Script
 # SIZE: 539001750 2749357806
+# REQUIRES: *SDL2-2.0 *Xtst6 *xkbregistry Host_Libraries

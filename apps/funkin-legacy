@@ -8,3 +8,4 @@ Legacy GLibC Linux support for Friday Night Funkin. A rhythm game made with Haxe
 # BUTTONS: 
 # KIND: Binary
 # SIZE: 811551021 944619345
+# REQUIRES: *vlc5 Host_Libraries

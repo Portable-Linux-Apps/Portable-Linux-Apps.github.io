@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gptme/gptme
 # KIND: AppImage
-# SIZE: 157739512
+# SIZE: 158837240
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries
