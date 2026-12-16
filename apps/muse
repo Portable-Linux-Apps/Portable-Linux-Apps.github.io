@@ -7,5 +7,5 @@ MusE is a digital audio workstation with support for both Audio and MIDI
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 62351864
+# SIZE: 62347768
 # REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *jack Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sobranie2406/modureader
 # KIND: AppImage
-# SIZE: 91740664
+# SIZE: 91879928
 # REQUIRES: *atk-1.0 *atk-bridge-2.0 *atomic1 *avif16 *cairo-gobject2 *cairo2 *drm2 *enchant-22 *epoxy *gbm1 *gcrypt20 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gpg-error *gstallocators-1.0 *gstapp-1.0 *gstaudio-1.0 *gstbase-1.0 *gstfft-1.0 *gstgl-1.0 *gstpbutils-1.0 *gstreamer-1.0 *gsttag-1.0 *gstvideo-1.0 *gtk-3 *harfbuzz-icu *harfbuzz *jpeg8 *lcms22 *pango-1.0 *pangocairo-1.0 *secret-1 *soup-3.0 *tasn16 *wayland-client *wayland-egl1 *wayland-server *webp7 *webpdemux2 *webpmux3 Host_Libraries
