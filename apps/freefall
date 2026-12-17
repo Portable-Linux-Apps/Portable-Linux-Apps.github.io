@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/walidboulanouar/freefall
+# KIND: AppImage
+# SIZE: 77429240
+# REQUIRES: *pipewire-0.3 Host_Libraries

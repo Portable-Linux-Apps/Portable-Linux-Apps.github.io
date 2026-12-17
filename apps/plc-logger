@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/franzhefekranz/plc_logger
+# KIND: AppImage
+# SIZE: 118471160
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

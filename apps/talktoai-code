@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/researchforumonline/talktoai-code
 # KIND: AppImage
-# SIZE: 224356856
+# SIZE: 224360952
 # REQUIRES: *EGL1 *GL1 *drm2 *speechd2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

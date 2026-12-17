@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dchau360/frozen-bubble-sdl3
+# KIND: AppImage
+# SIZE: 27302392
+# REQUIRES: *harfbuzz Host_Libraries

@@ -7,5 +7,5 @@ synthv1 is an old school polyphonic synthesizer
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 13428680
+# SIZE: 13567944
 # REQUIRES: *X11-xcb1 *asound2 *jack *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

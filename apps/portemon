@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/portemon-nitro/portemon
+# KIND: AppImage
+# SIZE: 15344832
+# REQUIRES: OpenGL FUSE2

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kxgx/remilia_pet_qt
+# KIND: AppImage
+# SIZE: 105380344
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error *harfbuzz Host_Libraries
