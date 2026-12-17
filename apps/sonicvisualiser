@@ -7,5 +7,5 @@ Viewing and analysing the contents of music audio files
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 45127608
+# SIZE: 45123512
 # REQUIRES: FUSE2 *EGL1 *GL1 *GLX *ICE6 *OpenGL *SM6 *asound2 *com_err2 *gpg-error *harfbuzz *p11-kit Host_Libraries

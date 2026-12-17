@@ -7,5 +7,5 @@ RetroArch is a free and open-source, cross-platform frontend for emulators, game
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 215213709
+# SIZE: 215467311
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
