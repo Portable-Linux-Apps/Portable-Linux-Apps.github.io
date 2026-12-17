@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ogamireii1993-source/ragudesk
+# KIND: AppImage
+# SIZE: 88181240
+# REQUIRES: *Xfixes3 *Xrandr2 *Xtst6 *cairo-gobject2 *cairo2 *drm2 *fribidi *gcrypt20 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *gtk-41 *harfbuzz *pango-1.0 *pangocairo-1.0 *pipewire-0.3 *pulse-simple *pulse *va-drm2 *va-x112 *va2 *vulkan1 *wayland-client Host_Libraries

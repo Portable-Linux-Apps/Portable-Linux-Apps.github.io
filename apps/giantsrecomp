@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thebiemgamer/giantsrecomp
+# KIND: AppImage
+# SIZE: 9456120
+# REQUIRES: *asound2 Host_Libraries

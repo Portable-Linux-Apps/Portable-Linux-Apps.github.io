@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/stellio-app/stellio
 # KIND: AppImage
-# SIZE: 303446520
+# SIZE: 303573496
 # REQUIRES: *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
