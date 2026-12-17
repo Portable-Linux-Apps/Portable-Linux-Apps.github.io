@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yshurik/ynotbit
 # KIND: AppImage
-# SIZE: 53524984
+# SIZE: 54729208
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error Host_Libraries

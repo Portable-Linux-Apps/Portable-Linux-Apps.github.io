@@ -4,5 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thor27/video-cut
-# KIND: other
-# SIZE: 205380088 20897
+# KIND: AppImage
+# SIZE: 205380088
+# REQUIRES: OpenGL
