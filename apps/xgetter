@@ -7,5 +7,5 @@ Download video on Youtube, Facebook, X(Twitter), Instagram, Tiktok, Bilibili, Do
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 238434808
+# SIZE: 238516728
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,5 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/openbfs/uncertradio
-# KIND: other
-# SIZE: 99631979 15538
+# KIND: AppImage
+# SIZE: 21731832
+# REQUIRES: *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *ltdl7 *pango-1.0 *plplotcxx15 *plplotwxwidgets1 *quadmath *wx_baseu-3.2 *wx_gtk3u_core-3.2 Host_Libraries

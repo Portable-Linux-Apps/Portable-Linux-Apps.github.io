@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/waywallen/waywallen
 # KIND: AppImage
-# SIZE: 88652280
-# REQUIRES: *EGL1 *GL1 *GLX *ICE6 *OpenGL *Qt6QuickControls26 *Qt6QuickControls2Impl6 *Qt6QuickControls2Native6 *Qt6QuickDialogs26 *Qt6QuickDialogs2QuickImpl6 *Qt6QuickParticles6 *Qt6QuickShapesDesignHelpers6 *Qt6QuickTemplates26 *SM6 *X11-xcb1 *drm2 *gbm1 *harfbuzz *wayland-client *wayland-egl1 Host_Libraries
+# SIZE: 47671800
+# REQUIRES: *drm2 *gbm1 *harfbuzz *wayland-client Host_Libraries
