@@ -1,0 +1,6 @@
+# quatrelle
+===
+ Open-source, clean-room, local-first alternative to Microsoft Outlook in pure Rust: email, calendar, contacts and tasks over IMAP, JMAP and Exchange. Linux, Windows, macOS. A fork of ZIDAN44/mailcraft..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/dgaudin/quatrelle

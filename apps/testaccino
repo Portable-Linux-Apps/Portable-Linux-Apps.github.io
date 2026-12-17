@@ -1,0 +1,6 @@
+# testaccino
+===
+ Testaccino is a modern cross-platform QA test automation desktop IDE powered by Playwright and Electron. Visually record web interactions, run real-time Exploratory Testing, build reusable & data-driven test suites, test REST/GraphQL APIs with variable chaining, and export executive reports (.xlsx, .html, .pdf, BDD Gherkin, Playwright .spec.ts, and CI/CD pipelines)..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/yaytaopik/testaccino

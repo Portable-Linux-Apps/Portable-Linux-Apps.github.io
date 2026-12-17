@@ -1,0 +1,6 @@
+# podstage
+===
+ Headless Steam Big Picture in a rootless Podman container, streamed to a Steam Deck or any Moonlight client. Shares your game library, not your desktop..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/slooock-dev/podstage
