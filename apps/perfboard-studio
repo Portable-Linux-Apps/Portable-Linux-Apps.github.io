@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/medinstech/perfboard-studio
 # KIND: AppImage
-# SIZE: 149486072
+# SIZE: 149522936
 # REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

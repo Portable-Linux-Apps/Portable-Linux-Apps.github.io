@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/movdy2/physics_optical_assistant
 # KIND: AppImage
-# SIZE: 32319992
+# SIZE: 33724920
 # REQUIRES: *EGL1 *GLX *OpenGL *gpg-error *harfbuzz Host_Libraries

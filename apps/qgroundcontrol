@@ -7,5 +7,5 @@ Ground control for unmanned vehicles.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 204663288
+# SIZE: 204761592
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

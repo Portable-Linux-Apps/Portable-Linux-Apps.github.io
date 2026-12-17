@@ -7,5 +7,5 @@ Linux & macOS system optimizer and monitor. Qt6 fork of Stacer with GPU monitori
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 39614968
+# SIZE: 39623160
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

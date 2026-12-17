@@ -8,3 +8,4 @@ A desktop client for ntfy. Allows you to subscribe to topics from any ntfy serve
 # BUTTONS: 
 # KIND: Binary
 # SIZE: 429637 1218045
+# REQUIRES: *GLX *KF6ColorScheme6 *KF6ConfigCore6 *KF6ConfigGui6 *KF6ConfigWidgets6 *KF6CoreAddons6 *KF6GuiAddons6 *KF6I18n6 *KF6Notifications6 *KF6WidgetsAddons6 *KF6XmlGui6 *OpenGL *Qt6Core6 *Qt6DBus6 *Qt6Gui6 *Qt6Sql6 *Qt6Widgets6 *Qt6Xml6 *curl4 Host_Libraries
