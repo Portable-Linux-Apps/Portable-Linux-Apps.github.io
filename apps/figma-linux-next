@@ -1,0 +1,6 @@
+# figma-linux-next
+===
+ A fork of the unofficial, unmaintained runner of Figma on Linux built on Electron. Loads figma.com directly — no private APIs, no data scraping, no account sharing. Not affiliated with or endorsed by Figma, Inc.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/arximus88/figma-linux-next
