@@ -1,8 +1,10 @@
-# yummywatch
+# YummyWatch
 ===
- Application for watching anime from the YummyAnime catalog: voiceovers, player and collection..
+YummyWatch is a desktop app for watching anime from the YummyAnime catalog. Browse seasonal releases, filter by genre and year, or search for a specific title.
+
+Choose your preferred dub in the built-in player and resume episodes where you left off. Keep track of what you're watching and what you plan to watch in your personal collection.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Anime_catalog_with_featured_title_and_seasonal_releases::https://raw.githubusercontent.com/vicimpa/yummywatch/portable-linux-screenshots/home.webp Catalog_filters_for_year_and_genre::https://raw.githubusercontent.com/vicimpa/yummywatch/portable-linux-screenshots/filters.webp Anime_details_with_synopsis_and_episode_previews::https://raw.githubusercontent.com/vicimpa/yummywatch/portable-linux-screenshots/detail.webp Personal_collection_with_watch_status_tabs::https://raw.githubusercontent.com/vicimpa/yummywatch/portable-linux-screenshots/collection.webp
 # SITES: https://github.com/vicimpa/yummywatch
 # KIND: AppImage
 # SIZE: 168811000
