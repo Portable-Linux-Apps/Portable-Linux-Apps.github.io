@@ -358,7 +358,7 @@ function homeAppHtml(app, lang_value, arch_value) {
   var html = '<div class="app-item">';
   html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
   html += '<div class="app-body">';
-  html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
+  html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml((typeof app.dName === 'string' && app.dName.trim()) ? app.dName : app.name) + '</strong></a>';
   html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
   html += '</div>';
   html += '<div class="app-links">';
@@ -514,7 +514,7 @@ function loadAndShowResults(jsonUrl, title) {
       var dataArray = [];
       for (var key in data) {
         if (data.hasOwnProperty(key)) {
-          dataArray.push({ name: key, description: data[key].description, archs: data[key].archs || [] });
+          dataArray.push({ name: key, description: data[key].description, archs: data[key].archs || [], dName: data[key].dName });
         }
       }
 
