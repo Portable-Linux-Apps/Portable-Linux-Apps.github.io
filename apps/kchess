@@ -8,7 +8,7 @@ KChess is a free, open-source chess app written in Rust, for Linux, macOS and Wi
 
 Follow friends and keep their games for offline browsing. Your Lichess and Chess.com games sync into a searchable history.
 ===
-# SCREENSHOTS: Analysis_board_reviewing_a_finished_game_against_Stockfish::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/analysis.webp Puzzle_training_with_theme,_difficulty_and_side_to_play::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/puzzles.webp Lichess_tournament_schedule_with_bullet,_blitz,_rapid_and_variant_arenas::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/play.webp
+# SCREENSHOTS: Analysis_board_reviewing_a_finished_game_against_Stockfish::https://pla-shots.mrcreamy112233.workers.dev/k/kchess/6fbb99c13b036106.avif Puzzle_training_with_theme,_difficulty_and_side_to_play::https://pla-shots.mrcreamy112233.workers.dev/k/kchess/3ff9e15c06a1fc9e.avif Lichess_tournament_schedule_with_bullet,_blitz,_rapid_and_variant_arenas::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/play.webp
 # SITES: https://github.com/ketansingrole/KChess https://ketansingrole.github.io/KChess/
 # KIND: AppImage
 # SIZE: 155736568
