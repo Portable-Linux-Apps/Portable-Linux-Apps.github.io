@@ -10,3 +10,4 @@ HandBrake is an open-source multiplatform video transcoder.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 274176504
+# REQUIRES: OpenGL
