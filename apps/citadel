@@ -7,5 +7,5 @@ Manage your ebook library without frustrations. Calibre compatible.
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/c/citadel/5de9ab743ef1e0f6.avif
 # SITES: https://citadel.page
 # KIND: AppImage
-# SIZE: 91249144
+# SIZE: 92858872
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

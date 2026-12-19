@@ -5,5 +5,5 @@
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/d/dashbeam/1.avif
 # SITES: https://github.com/tonyantony300/dashbeam
 # KIND: AppImage
-# SIZE: 97417720
+# SIZE: 97663480
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

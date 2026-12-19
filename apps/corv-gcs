@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/xarin94/corv-gcs
 # KIND: AppImage
-# SIZE: 63760888
+# SIZE: 64010744
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *drm2 *gbm1 *glib-2.0 *gssapi_krb52 *gthread-2.0 *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries

@@ -9,5 +9,5 @@ DigiKam is an advanced digital photo management application, which makes importi
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 323650752
+# SIZE: 327132352
 # REQUIRES: FUSE2 *asound2 *drm2 *glib-2.0 *gpg-error *harfbuzz *idn2 *p11-kit *xcb-dri3 Host_Libraries
