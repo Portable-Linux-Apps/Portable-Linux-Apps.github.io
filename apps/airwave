@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/quixomatic/airwave
 # KIND: AppImage
-# SIZE: 105458168
+# SIZE: 105466360
 # REQUIRES: *EGL1 *GL1 *com_err2 *drm2 *gbm1 *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

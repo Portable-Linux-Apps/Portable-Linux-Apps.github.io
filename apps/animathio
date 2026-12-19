@@ -4,5 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/animathio/animathio
-# KIND: other
-# SIZE: 106954748 106971382
+# KIND: AppImage
+# SIZE: 100743672
+# REQUIRES: *asound2 Host_Libraries
