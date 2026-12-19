@@ -1,9 +1,15 @@
-# kchess
+# KChess
 ===
- Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train. For macOS, Windows and Linux..
+KChess is a free, open-source chess app written in Rust, for Linux, macOS and Windows.
+
+- **Play** Stockfish at 12 levels from 800 Elo to full strength, or on Lichess with clocks, challenges, variants and tournaments.
+- **Review** every game with Stockfish: accuracy, mistakes, an opening explorer, and drills from your own errors.
+- **Train** with Lichess puzzles (rated, offline, Storm, Streak and Rush) and practice drills, by keyboard or voice.
+
+Follow friends and keep their games for offline browsing. Your Lichess and Chess.com games sync into a searchable history.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/ketansingrole/kchess
+# SCREENSHOTS: Analysis_board_reviewing_a_finished_game_against_Stockfish::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/analysis.webp Puzzle_training_with_theme,_difficulty_and_side_to_play::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/puzzles.webp Lichess_tournament_schedule_with_bullet,_blitz,_rapid_and_variant_arenas::https://raw.githubusercontent.com/ketansingrole/KChess/main/site/screenshots/play.webp
+# SITES: https://github.com/ketansingrole/KChess https://ketansingrole.github.io/KChess/
 # KIND: AppImage
 # SIZE: 155736568
 # REQUIRES: *asound2 Host_Libraries
