@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/inginnng/edithere
 # KIND: AppImage
-# SIZE: 53332472
+# SIZE: 53410296
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-client Host_Libraries

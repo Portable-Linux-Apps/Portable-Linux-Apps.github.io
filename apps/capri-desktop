@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lachydotmcg/capri-desktop
 # KIND: AppImage
-# SIZE: 61852152
+# SIZE: 61925880
 # REQUIRES: *lttng-ust *wayland-client Host_Libraries

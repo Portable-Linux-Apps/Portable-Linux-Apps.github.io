@@ -10,3 +10,4 @@ This is an unofficial community AppImage packaging, not affiliated with or endor
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 317526910
+# REQUIRES: OpenGL

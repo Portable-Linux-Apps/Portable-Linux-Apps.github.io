@@ -10,4 +10,5 @@ Bottles - Profile manager for WINE to easily install Windows apps.
 # SOURCES: https://github.com/bottlesdevs/Bottles https://github.com/ivan-hc/Bottles-appimage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 315906176
+# SIZE: 316156032
+# REQUIRES: OpenGL
