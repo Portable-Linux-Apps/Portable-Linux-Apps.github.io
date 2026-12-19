@@ -74,6 +74,7 @@
   <span data-key="hintTypos">_("Check for typos or try searching with different keywords.")</span>
   <span data-key="clear">_("Clear search")</span>
   <span data-key="results">_("{0} results")</span>
+    <span data-key="showMore">_("Show more ({0} remaining)")</span>
   <span data-key="loadFailed">_("Failed to load apps.")</span>
 </div>
 
@@ -347,63 +348,86 @@ only use **bold**, *italic*, ++underline++, lists markdown here
 <script src="/assets/js/casts.js"></script>
 <script src="/assets/js/carousel.js"></script>
 <script src="/assets/js/i18n.js?v=1"></script>
-<script src="/assets/js/script.js?v=4"></script>
+<script src="/assets/js/script.js?v=6"></script>
 <script>
 var homeAppCache = [];
-var homeAppNodes = [];
 
-function renderHomeApps(data) {
+// Build the markup for ONE app. Same HTML the list used before, now built
+// only for the results actually shown (see renderHomeResults).
+function homeAppHtml(app, lang_value, arch_value) {
+  var html = '<div class="app-item">';
+  html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
+  html += '<div class="app-body">';
+  html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
+  html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
+  html += '</div>';
+  html += '<div class="app-links">';
+  var suiteMatch = app.description && app.description.match(/This is part of "([^"]+)"/);
+  var scriptName = suiteMatch ? suiteMatch[1] : app.name;
+  html += '<div class="app-script-links">';
+  html += '<a href="https://github.com/ivan-hc/AM/blob/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-blob" data-script="' + encodeURIComponent(scriptName) + '">blob</a>';
+  html += '<a href="https://raw.githubusercontent.com/ivan-hc/AM/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-raw" data-script="' + encodeURIComponent(scriptName) + '">raw</a>';
+  html += '</div>';
+  html += '<a class="app-install-btn" href="pla-install://' + encodeURIComponent(app.name) + '" title="' + tr('installHint') + '">' + tr('install') + '</a>';
+  html += '</div>';
+  html += '</div>';
+  return html;
+}
+
+// Display data of the loaded file, its lowercase search cache, the ordered
+// matches of the current filter, and how many of them are in the DOM.
+// PAGE_SIZE lives in script.js (shared with the apps page).
+var homeDataArray = [];
+var homeMatched = [];
+var homeShown = 0;
+var homeTerms = [];
+
+function renderHomeResults() {
   var container = document.getElementById('app-list');
   var lang = document.getElementById('lang');
   var lang_value = lang ? lang.innerHTML : 'en';
   var arch = document.getElementById('home-arch-select');
   var arch_value = arch && arch.value ? arch.value : 'x86_64';
+  var n = Math.min(homeShown, homeMatched.length);
   var html = '<div class="app-list">';
-  for (var i = 0; i < data.length; i++) {
-    var app = data[i];
-    html += '<div class="app-item" data-index="' + i + '">';
-    html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
-    html += '<div class="app-body">';
-    html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
-    html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
-    html += '</div>';
-    html += '<div class="app-links">';
-    var suiteMatch = app.description && app.description.match(/This is part of "([^"]+)"/);
-    var scriptName = suiteMatch ? suiteMatch[1] : app.name;
-    html += '<div class="app-script-links">';
-    html += '<a href="https://github.com/ivan-hc/AM/blob/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-blob" data-script="' + encodeURIComponent(scriptName) + '">blob</a>';
-    html += '<a href="https://raw.githubusercontent.com/ivan-hc/AM/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-raw" data-script="' + encodeURIComponent(scriptName) + '">raw</a>';
-    html += '</div>';
-    html += '<a class="app-install-btn" href="pla-install://' + encodeURIComponent(app.name) + '" title="' + tr('installHint') + '">' + tr('install') + '</a>';
-    html += '</div>';
-    html += '</div>';
+  var lastLabel = null;
+  for (var m = 0; m < n; m++) {
+    var entry = homeMatched[m];
+    if (homeTerms.length) {
+      var label = tr(RANK_KEYS[entry.rank]);
+      if (label !== lastLabel) {
+        html += '<div class="app-group-heading">' + escapeHtml(label) + '</div>';
+        lastLabel = label;
+      }
+    }
+    html += homeAppHtml(homeDataArray[entry.index], lang_value, arch_value);
+  }
+  if (homeMatched.length > n) {
+    html += '<button type="button" class="recent-show-all">' +
+      escapeHtml(tr('showMore', homeMatched.length - n)) + '</button>';
   }
   html += '</div>';
   container.innerHTML = html;
-
-  homeAppNodes = [];
-  var items = container.querySelectorAll('.app-item');
-  for (var j = 0; j < items.length; j++) {
-    homeAppNodes.push(items[j]);
+  var btn = container.querySelector('.recent-show-all');
+  if (btn) {
+    btn.addEventListener('click', function() {
+      homeShown += PAGE_SIZE;
+      renderHomeResults();
+    });
   }
 }
 
 function filterHomeApps() {
   var container = document.getElementById('app-list');
-  var list = container ? container.querySelector('.app-list') : null;
-  if (!list) return;
+  if (!container) return;
   var input = document.getElementById('home-search-input');
   var arch = document.getElementById('home-arch-select');
   var terms = input ? input.value.toLowerCase().split(/\s+/).filter(Boolean) : [];
   var selectedArch = arch ? arch.value : '';
-  var matched = [];
+  homeMatched = [];
+  homeTerms = terms;
 
-  var oldHeadings = list.querySelectorAll('.app-group-heading');
-  for (var h = 0; h < oldHeadings.length; h++) oldHeadings[h].remove();
-  var oldEmpty = container.querySelector('.search-empty-state');
-  if (oldEmpty) oldEmpty.remove();
-
-  for (var k = 0; k < homeAppNodes.length; k++) {
+  for (var k = 0; k < homeAppCache.length; k++) {
     var matchesSearch = !terms.length ||
       terms.every(function(t) {
         return homeAppCache[k].name.indexOf(t) !== -1 ||
@@ -411,16 +435,21 @@ function filterHomeApps() {
       });
     var matchesArch = !selectedArch ||
       homeAppCache[k].archs.some(function(a) { return a === selectedArch; });
-    var visible = matchesSearch && matchesArch;
-    homeAppNodes[k].style.display = visible ? '' : 'none';
-    if (visible) matched.push({ index: k, rank: terms.length ? matchRank(homeAppCache, terms, k) : 0 });
+    if (matchesSearch && matchesArch) homeMatched.push({ index: k, rank: terms.length ? matchRank(homeAppCache, terms, k) : 0 });
   }
 
+  if (terms.length) {
+    homeMatched.sort(function(a, b) {
+      return a.rank !== b.rank ? a.rank - b.rank : homeAppCache[a.index].name.localeCompare(homeAppCache[b.index].name);
+    });
+  }
+
+  homeShown = PAGE_SIZE;
   var countEl = document.getElementById('results-count');
 
-  if (matched.length === 0) {
+  if (homeMatched.length === 0) {
     if (countEl) countEl.textContent = '';
-    list.style.display = 'none';
+    container.innerHTML = '<div class="app-list" style="display:none"></div>';
 
     var emptyDiv = document.createElement('div');
     emptyDiv.className = 'search-empty-state';
@@ -463,30 +492,8 @@ function filterHomeApps() {
     return;
   }
 
-  list.style.display = '';
-  if (countEl) countEl.textContent = tr('results', matched.length);
-
-  if (terms.length) {
-    matched.sort(function(a, b) {
-      return a.rank !== b.rank ? a.rank - b.rank : homeAppCache[a.index].name.localeCompare(homeAppCache[b.index].name);
-    });
-  }
-
-  var lastLabel = null;
-  for (var m = 0; m < matched.length; m++) {
-    var entry = matched[m];
-    if (terms.length) {
-      var label = tr(RANK_KEYS[entry.rank]);
-      if (label !== lastLabel) {
-        var heading = document.createElement('div');
-        heading.className = 'app-group-heading';
-        heading.textContent = label;
-        list.appendChild(heading);
-        lastLabel = label;
-      }
-    }
-    list.appendChild(homeAppNodes[entry.index]);
-  }
+  if (countEl) countEl.textContent = tr('results', homeMatched.length);
+  renderHomeResults();
 }
 
 var currentLoadedUrl = '';
@@ -520,7 +527,7 @@ function loadAndShowResults(jsonUrl, title) {
         });
       }
 
-      renderHomeApps(dataArray);
+      homeDataArray = dataArray;
       filterHomeApps();
     })
     .catch(function(err) {
