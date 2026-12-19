@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wicanr2/fd2_re
 # KIND: AppImage
-# SIZE: 6765048
-# REQUIRES: *asound2 Host_Libraries
+# SIZE: 37722616
+# REQUIRES: *asound2 *wayland-client Host_Libraries
