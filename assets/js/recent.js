@@ -31,7 +31,7 @@ function appHtml(app, lang, arch) {
   var html = '<div class="app-item">';
   html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
   html += '<div class="app-body">';
-  html += '<a href="/' + lang + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
+  html += '<a href="/' + lang + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml((typeof app.dName === 'string' && app.dName.trim()) ? app.dName : app.name) + '</strong></a>';
   html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
   html += '</div>';
   html += '<div class="app-links">';
@@ -78,7 +78,8 @@ document.addEventListener('DOMContentLoaded', function() {
             name: name,
             date: recent[name],
             description: apps[name].description || '',
-            archs: apps[name].archs || []
+            archs: apps[name].archs || [],
+            dName: apps[name].dName
           });
         }
       }
