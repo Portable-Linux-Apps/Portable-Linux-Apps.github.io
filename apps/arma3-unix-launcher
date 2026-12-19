@@ -7,5 +7,5 @@ ArmA 3 Launcher for Linux and Mac.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 35568120
+# SIZE: 35531256
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries

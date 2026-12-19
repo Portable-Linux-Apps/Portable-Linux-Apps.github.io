@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fastrepl/anarlog
 # KIND: AppImage
-# SIZE: 300366328
+# SIZE: 301832696
 # REQUIRES: *X11-xcb1 *asound2 *fribidi *harfbuzz *pipewire-0.3 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
