@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/walkerkiller/coursive
 # KIND: AppImage
-# SIZE: 125856248
+# SIZE: 126069240
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *atk-1.0 *com_err2 *drm2 *fribidi *gbm1 *gdk-3 *gpg-error *gtk-3 *harfbuzz *jack *usb-1.0 *wayland-client Host_Libraries

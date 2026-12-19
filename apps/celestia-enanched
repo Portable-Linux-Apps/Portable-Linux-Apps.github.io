@@ -10,3 +10,4 @@ Celestia is a Real-time 3D space simulator.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 294930936
+# REQUIRES: OpenGL
