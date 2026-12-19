@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ingelibre/ingetrazo
 # KIND: AppImage
-# SIZE: 169581048
+# SIZE: 172972536
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *drm2 *glib-2.0 *pulse *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx Host_Libraries

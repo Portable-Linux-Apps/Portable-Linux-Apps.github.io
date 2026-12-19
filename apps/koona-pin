@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/andmetoo/koona-pin
 # KIND: AppImage
-# SIZE: 101595640
-# REQUIRES: *EGL1 *GLX *X11-xcb1 *asound2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
+# SIZE: 113519096
+# REQUIRES: *EGL1 *GLX *X11-xcb1 *asound2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/abdelmoumendeghbouche/knack_pc
 # KIND: AppImage
-# SIZE: 137177592
+# SIZE: 137185784
 # REQUIRES: *OpenCL1 *drm2 *va-drm2 *va-x112 *va2 *vdpau1 *vpl2 *vulkan1 Host_Libraries

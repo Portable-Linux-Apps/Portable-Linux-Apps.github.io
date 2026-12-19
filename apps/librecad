@@ -7,5 +7,5 @@ LibreCAD is a cross-platform 2D CAD program written  in C++11 using the Qt frame
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 83202360
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error Host_Libraries
+# SIZE: 122069304
+# REQUIRES: OpenGL
