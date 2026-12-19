@@ -461,6 +461,96 @@ section {
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
+/* "Show more" / "Show all": reveals more of the list already in the DOM.
+   Shared by the New page and the search results (see renderResults()). */
+.recent-show-all {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 1rem;
+  background: var(--color-surface);
+  color: var(--color-accent);
+  border: none;
+  border-bottom: 1px solid var(--color-border-subtle);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.recent-show-all:hover {
+  background: var(--color-surface-hover);
+}
+
+/* === Pagination (apps/category pages) === */
+.pagination-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.pagination-nav-top {
+  margin-bottom: 0.75rem;
+}
+
+.pagination-nav-bottom {
+  margin-top: 0.75rem;
+}
+
+.pagination-info {
+  margin-right: auto;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.pagination-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.25rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  background: var(--color-accent-subtle);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+  border-color: var(--color-accent);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.pagination-btn.is-current {
+  opacity: 1;
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+  border-color: var(--color-accent);
+}
+
+.pagination-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.pagination-ellipsis {
+  color: var(--color-text-muted);
+  padding: 0 0.15rem;
+}
+
 /* Info Callouts (e.g. installer scripts note) */
 section > p:has(i) {
   background: rgba(88, 166, 255, 0.06);

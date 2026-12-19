@@ -1,5 +1,81 @@
-var appNodes = [];
+// Pagination (apps/category pages): only the current page's slice of the
+// matches is put in the DOM. Building DOM for every match (up to all ~11k
+// apps) is what made search sluggish, not the text scan itself.
+// PAGE_SIZE stays for the homepage, which still pages its results in
+// cumulative "Show more" chunks using it as the chunk size.
+var PAGE_SIZE = 100;
+var DEFAULT_PER = 100;
+var PER_OPTIONS = [25, 50, 100, 200];
 var RANK_KEYS = ['rankExact', 'rankName', 'rankName', 'rankDesc'];
+
+function parsePerParam(v) {
+  var n = parseInt(v, 10);
+  return PER_OPTIONS.indexOf(n) !== -1 ? n : DEFAULT_PER;
+}
+
+function parsePageParam(v) {
+  var n = parseInt(v, 10);
+  return (isNaN(n) || n < 1) ? 1 : n;
+}
+
+function totalPages(total, per) {
+  return Math.max(1, Math.ceil(total / per));
+}
+
+function clampPage(p, total, per) {
+  var t = totalPages(total, per);
+  return p > t ? t : (p < 1 ? 1 : p);
+}
+
+// [start, end) indexes of `page` within `total` items. Assumes page is
+// already clamped (see clampPage).
+function pageRange(total, page, per) {
+  var start = (page - 1) * per;
+  return [start, Math.min(start + per, total)];
+}
+
+// Page numbers to show: all when few, otherwise first/last plus a window
+// around the current page, with '…' for the gaps.
+function pageWindow(pages, current) {
+  var i, out = [];
+  if (pages <= 7) {
+    for (i = 1; i <= pages; i++) out.push(i);
+    return out;
+  }
+  var wanted = {};
+  wanted[1] = wanted[pages] = true;
+  for (i = current - 1; i <= current + 1; i++) {
+    if (i >= 1 && i <= pages) wanted[i] = true;
+  }
+  var nums = Object.keys(wanted).map(Number).sort(function(a, b) { return a - b; });
+  for (i = 0; i < nums.length; i++) {
+    if (i > 0 && nums[i] > nums[i - 1] + 1) out.push('…');
+    out.push(nums[i]);
+  }
+  return out;
+}
+
+// Prev / numbered / Next navigation for one page of results. `position`
+// is 'top' or 'bottom' (the same bar is rendered above and below the list).
+function paginationHtml(page, pages, position) {
+  if (pages <= 1) return '';
+  var html = '<nav class="pagination-nav pagination-nav-' + position + '" aria-label="' + escapeHtml(tr('pagination')) + '">';
+  html += '<span class="pagination-info">' + escapeHtml(tr('pageOf', page).replace('{1}', pages)) + '</span>';
+  html += '<button type="button" class="pagination-btn" data-page="' + (page - 1) + '"' + (page <= 1 ? ' disabled' : '') + '>' + escapeHtml(tr('prevPage')) + '</button>';
+  var win = pageWindow(pages, page);
+  for (var i = 0; i < win.length; i++) {
+    if (win[i] === '…') {
+      html += '<span class="pagination-ellipsis" aria-hidden="true">…</span>';
+    } else if (win[i] === page) {
+      html += '<button type="button" class="pagination-btn is-current" data-page="' + win[i] + '" aria-current="page">' + win[i] + '</button>';
+    } else {
+      html += '<button type="button" class="pagination-btn" data-page="' + win[i] + '">' + win[i] + '</button>';
+    }
+  }
+  html += '<button type="button" class="pagination-btn" data-page="' + (page + 1) + '"' + (page >= pages ? ' disabled' : '') + '>' + escapeHtml(tr('nextPage')) + '</button>';
+  html += '</nav>';
+  return html;
+}
 
 function getUrlParam(name) {
   return new URLSearchParams(window.location.search).get(name) || '';
@@ -34,40 +110,26 @@ function matchRank(cache, terms, k) {
   return name.indexOf(terms[0]) === 0 ? 1 : 2;
 }
 
-function renderApps(data) {
-  var container = document.getElementById('app-list');
-  var arch = document.getElementById('arch-select');
-  var lang = document.getElementById('lang');
-  var lang_value = lang.innerHTML || 'en';
-  var arch_value = arch.value ? arch.value : 'x86_64'
-  var html = '<div class="app-list">';
-  for (var i = 0; i < data.length; i++) {
-    var app = data[i];
-    html += '<div class="app-item" data-index="' + i + '">';
-    html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
-    html += '<div class="app-body">';
-    html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
-    html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
-    html += '</div>';
-    html += '<div class="app-links">';
-    var suiteMatch = app.description && app.description.match(/This is part of "([^"]+)"/);
-    var scriptName = suiteMatch ? suiteMatch[1] : app.name;
-    html += '<div class="app-script-links">';
-    html += '<a href="https://github.com/ivan-hc/AM/blob/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-blob" data-script="' + encodeURIComponent(scriptName) + '">blob</a>';
-    html += '<a href="https://raw.githubusercontent.com/ivan-hc/AM/main/programs/' + encodeURIComponent(arch_value) +'/' + encodeURIComponent(scriptName) + '" class="install-raw" data-script="' + encodeURIComponent(scriptName) + '">raw</a>';
-    html += '</div>';
-    html += '<a class="app-install-btn" href="pla-install://' + encodeURIComponent(app.name) + '" title="' + tr('installHint') + '">' + tr('install') + '</a>';
-    html += '</div>';
-    html += '</div>';
-  }
+// Build the markup for ONE app. Same HTML the list used before, now built
+// only for the results actually shown (see renderResults).
+function appHtml(app, lang_value, arch_value) {
+  var html = '<div class="app-item">';
+  html += '<img loading="lazy" src="/icons_48/' + encodeURIComponent(app.name) + '.webp" width="48" height="48" alt="icon for ' + escapeHtml(app.name) + '" onerror="this.onerror=null;this.src=\'/no-icon_48.webp\'" class="app-icon">';
+  html += '<div class="app-body">';
+  html += '<a href="/' + lang_value + '/app/' + encodeURIComponent(app.name) + '.html" class="app-name"><strong>' + escapeHtml(app.name) + '</strong></a>';
+  html += '<p class="app-desc">' + escapeHtml(app.description) + '</p>';
   html += '</div>';
-  container.innerHTML = html;
-
-  appNodes = [];
-  var items = container.querySelectorAll('.app-item');
-  for (var j = 0; j < items.length; j++) {
-    appNodes.push(items[j]);
-  }
+  html += '<div class="app-links">';
+  var suiteMatch = app.description && app.description.match(/This is part of "([^"]+)"/);
+  var scriptName = suiteMatch ? suiteMatch[1] : app.name;
+  html += '<div class="app-script-links">';
+  html += '<a href="https://github.com/ivan-hc/AM/blob/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-blob" data-script="' + encodeURIComponent(scriptName) + '">blob</a>';
+  html += '<a href="https://raw.githubusercontent.com/ivan-hc/AM/main/programs/' + encodeURIComponent(arch_value) + '/' + encodeURIComponent(scriptName) + '" class="install-raw" data-script="' + encodeURIComponent(scriptName) + '">raw</a>';
+  html += '</div>';
+  html += '<a class="app-install-btn" href="pla-install://' + encodeURIComponent(app.name) + '" title="' + tr('installHint') + '">' + tr('install') + '</a>';
+  html += '</div>';
+  html += '</div>';
+  return html;
 }
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -96,10 +158,66 @@ document.addEventListener('DOMContentLoaded', function() {
         });
       }
 
-      renderApps(dataArray);
-
       var input = document.getElementById('search-input');
       var arch = document.getElementById('arch-select');
+      var langEl = document.getElementById('lang');
+      var lang_value = langEl ? (langEl.innerHTML || 'en') : 'en';
+
+      var perSelect = document.getElementById('per-select');
+
+      // Ordered matches of the current filter and the page being shown.
+      // Rebuilt by applyFilters(); page/perPage come from ?p=/?per= and are
+      // kept in the URL by applyFilters()/goToPage().
+      var matched = [];
+      var terms = [];
+      var page = parsePageParam(getUrlParam('p'));
+      var perPage = parsePerParam(getUrlParam('per'));
+
+      // Render only the current page's slice of the matches (rank headings
+      // included), with Prev/Next + numbered pagination above and below.
+      function renderResults() {
+        var container = document.getElementById('app-list');
+        if (!container) return;
+        var pages = totalPages(matched.length, perPage);
+        page = clampPage(page, matched.length, perPage);
+        var range = pageRange(matched.length, page, perPage);
+        var topNav = paginationHtml(page, pages, 'top');
+        var bottomNav = paginationHtml(page, pages, 'bottom');
+        var html = topNav + '<div class="app-list">';
+        var lastLabel = null;
+        for (var m = range[0]; m < range[1]; m++) {
+          var entry = matched[m];
+          if (terms.length) {
+            var label = tr(RANK_KEYS[entry.rank]);
+            if (label !== lastLabel) {
+              html += '<div class="app-group-heading">' + escapeHtml(label) + '</div>';
+              lastLabel = label;
+            }
+          }
+          var arch_value = arch && arch.value ? arch.value : 'x86_64';
+          html += appHtml(dataArray[entry.index], lang_value, arch_value);
+        }
+        html += '</div>' + bottomNav;
+        container.innerHTML = html;
+      }
+
+      function goToPage(n) {
+        page = clampPage(n, matched.length, perPage);
+        updateFilterUrl({ p: page > 1 ? String(page) : '', per: perPage !== DEFAULT_PER ? String(perPage) : '' });
+        renderResults();
+        var container = document.getElementById('app-list');
+        if (container) {
+          container.scrollIntoView();
+          var buttons = container.querySelectorAll('.pagination-nav-bottom .pagination-btn[data-page="' + page + '"]');
+          if (buttons.length) buttons[0].focus({ preventScroll: true });
+        }
+      }
+
+      document.getElementById('app-list').addEventListener('click', function(e) {
+        var btn = e.target.closest ? e.target.closest('.pagination-btn') : null;
+        if (!btn || btn.disabled) return;
+        goToPage(parseInt(btn.getAttribute('data-page'), 10));
+      });
 
       // Parse ?s=term and ?a=arch from URL and initialize search/arch
       var searchParam = getUrlParam('s');
@@ -110,10 +228,11 @@ document.addEventListener('DOMContentLoaded', function() {
       if (arch && archParam) {
         arch.value = archParam;
       }
-      // Trigger filter immediately for initial URL-based search/arch
-      if ((input && searchParam) || (arch && archParam)) {
-        setTimeout(applyFilters, 0);
+      if (perSelect) {
+        perSelect.value = String(perPage);
       }
+      // Initial render (first page of the URL-filtered results).
+      applyFilters();
 
       function updateArchLinks(selectedArch) {
         var a = selectedArch || 'x86_64';
@@ -129,20 +248,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
       function applyFilters() {
         var searchTerm = input ? input.value.trim() : '';
-        var terms = searchTerm.toLowerCase().split(/\s+/).filter(Boolean);
+        terms = searchTerm.toLowerCase().split(/\s+/).filter(Boolean);
         var selectedArch = arch ? arch.value : '';
-        updateFilterUrl({ s: searchTerm, a: selectedArch });
         var container = document.getElementById('app-list');
-        var list = container ? container.querySelector('.app-list') : null;
-        if (!list) return;
-        var matched = [];
+        if (!container) return;
+        matched = [];
 
-        var oldHeadings = list.querySelectorAll('.app-group-heading');
-        for (var h = 0; h < oldHeadings.length; h++) oldHeadings[h].remove();
-        var oldEmpty = container.querySelector('.search-empty-state');
-        if (oldEmpty) oldEmpty.remove();
-
-        for (var k = 0; k < appNodes.length; k++) {
+        for (var k = 0; k < dataArray.length; k++) {
           var matchesSearch = !terms.length ||
             terms.every(function(t) {
               return cache[k].name.indexOf(t) !== -1 ||
@@ -150,16 +262,26 @@ document.addEventListener('DOMContentLoaded', function() {
             });
           var matchesArch = !selectedArch ||
             cache[k].archs.some(function(a) { return a === selectedArch; });
-          var visible = matchesSearch && matchesArch;
-          appNodes[k].style.display = visible ? '' : 'none';
-          if (visible) matched.push({ index: k, rank: terms.length ? matchRank(cache, terms, k) : 0 });
+          if (matchesSearch && matchesArch) matched.push({ index: k, rank: terms.length ? matchRank(cache, terms, k) : 0 });
         }
 
+        if (terms.length) {
+          matched.sort(function(a, b) {
+            return a.rank !== b.rank ? a.rank - b.rank : cache[a.index].name.localeCompare(cache[b.index].name);
+          });
+        }
+
+        page = clampPage(page, matched.length, perPage);
+        updateFilterUrl({
+          s: searchTerm, a: selectedArch,
+          p: page > 1 ? String(page) : '',
+          per: perPage !== DEFAULT_PER ? String(perPage) : ''
+        });
         var countEl = document.getElementById('results-count');
 
         if (matched.length === 0) {
           if (countEl) countEl.textContent = '';
-          list.style.display = 'none';
+          container.innerHTML = '<div class="app-list" style="display:none"></div>';
 
           var emptyDiv = document.createElement('div');
           emptyDiv.className = 'search-empty-state';
@@ -181,6 +303,7 @@ document.addEventListener('DOMContentLoaded', function() {
           emptyDiv.querySelector('.search-empty-reset').addEventListener('click', function() {
             if (input) input.value = '';
             if (arch) arch.value = '';
+            page = 1;
             updateArchLinks('');
             applyFilters();
             if (input) input.focus();
@@ -190,30 +313,8 @@ document.addEventListener('DOMContentLoaded', function() {
           return;
         }
 
-        list.style.display = '';
         if (countEl) countEl.textContent = tr('results', matched.length);
-
-        if (terms.length) {
-          matched.sort(function(a, b) {
-            return a.rank !== b.rank ? a.rank - b.rank : cache[a.index].name.localeCompare(cache[b.index].name);
-          });
-        }
-
-        var lastLabel = null;
-        for (var m = 0; m < matched.length; m++) {
-          var entry = matched[m];
-          if (terms.length) {
-            var label = tr(RANK_KEYS[entry.rank]);
-            if (label !== lastLabel) {
-              var heading = document.createElement('div');
-              heading.className = 'app-group-heading';
-              heading.textContent = label;
-              list.appendChild(heading);
-              lastLabel = label;
-            }
-          }
-          list.appendChild(appNodes[entry.index]);
-        }
+        renderResults();
       }
 
       if (input) {
@@ -221,6 +322,7 @@ document.addEventListener('DOMContentLoaded', function() {
         input.addEventListener('input', function() {
           clearTimeout(timer);
           timer = setTimeout(function() {
+            page = 1;
             requestAnimationFrame(applyFilters);
           }, 300);
         });
@@ -228,7 +330,18 @@ document.addEventListener('DOMContentLoaded', function() {
 
       if (arch) {
         arch.addEventListener('change', function() {
+          page = 1;
           updateArchLinks(arch.value);
+          applyFilters();
+        });
+      }
+
+      if (perSelect) {
+        perSelect.addEventListener('change', function() {
+          // Keep the first currently visible result visible on the new page size.
+          var firstVisible = (page - 1) * perPage;
+          perPage = parsePerParam(perSelect.value);
+          page = Math.floor(firstVisible / perPage) + 1;
           applyFilters();
         });
       }
