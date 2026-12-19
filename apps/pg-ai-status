@@ -1,6 +1,27 @@
 # pg-ai-status
 ===
- pg.ai gateway status viewer.
+A desktop viewer for the pg.ai gateway status feed
+(<https://status.ai.ajam.dev/status.json>), built with
+[smudge](https://github.com/QaidVoid/smudge) (crates.io `smudge 0.6`). **Completely vibecoded**.
+
+The window has five tabs:
+
+- **Overview** — overall state, upstream/gateway counts, usage-today card,
+  gateway components and dependencies (with latency), and usage by day.
+- **Upstreams** — every upstream door, worst state first, with its base URL,
+  summary and last-check age.
+- **Quota** — every provider quota window, spent-first, with a used-percent
+  bar, spent/stale flags and the time until it frees or resets.
+- **Usage** — today/week totals, the feed's busiest hours, and requests by
+  hour of day with a bar scaled to the busiest hour.
+- **Models** — every listed model flattened to one row per model
+  (provider / id · context · output · intelligence index · images · tier ·
+  default).
+
+The filter field in the header narrows the Upstreams and Models tabs.
+The Auto-refresh checkbox controls the 30 s timer; Refresh fetches now.
+Fetch errors are shown in the status line (red) while the last good data
+stays on screen.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SCREENSHOTS: Overview::https://gitlab.com/kazam0180/pg-ai-status/-/raw/main/images/01_overview.avif Upstreams::https://gitlab.com/kazam0180/pg-ai-status/-/raw/main/images/02_upstreams.avif Quota::https://gitlab.com/kazam0180/pg-ai-status/-/raw/main/images/03_quota.avif Usage::https://gitlab.com/kazam0180/pg-ai-status/-/raw/main/images/04_usage.avif Models::https://gitlab.com/kazam0180/pg-ai-status/-/raw/main/images/05_models.avif
 # SITES: https://gitlab.com/kazam0180/pg-ai-status
