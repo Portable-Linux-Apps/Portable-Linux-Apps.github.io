@@ -1,6 +1,46 @@
 # reliabilitty
 ===
- A small, very fast, reliable X11 terminal emulator.
+It renders text entirely on the CPU, with no GPU or driver on the critical
+path, yet launches quicker and uses less memory and CPU than the
+hardware-accelerated terminals it is compared against.
+
+## Why another terminal emulator?
+
+See [why.md](https://github.com/pkgforge-apps/reliabilitty/blob/main/why.md).
+
+## Performance
+
+See [PERFORMANCE.md](https://github.com/pkgforge-apps/reliabilitty/blob/main/PERFORMANCE.md) for benchmarks.
+
+## Status
+
+Linux and X11 only. There is no Wayland, macOS or Windows backend.
+
+This is an early release. The following are implemented and exercised:
+
+- UTF-8, wide characters, combining marks, emoji fallback and 256/truecolour
+  SGR.
+- Primary and alternate screens, scrollback, scrolling regions, insert/delete
+  line and character operations, tab stops and DEC graphics.
+- Cursor styles, blinking, reverse video, underline/strike/overline, dim and
+  bold.
+- Mouse reporting (X10, 1000, 1002, 1003, SGR, urxvt and UTF-8 encodings).
+- Selection with double-click words and triple-click lines, PRIMARY and
+  CLIPBOARD copy, middle-click paste, bracketed paste and OSC 52.
+- A right-click menu with copy, paste, select all and search. Applications
+  that request mouse input keep the right button, so use Shift+right-click
+  for the menu there.
+- Scrollback search with case-insensitive highlighting, Ctrl+Shift+F and
+  Enter to step through matches.
+- OSC titles, palette changes, default colour changes and terminal responses.
+- OSC 8 hyperlinks, underlined and opened with Ctrl+click via `xdg-open`.
+- Shell-style configuration with live reload and environment overrides.
+- Software rendering through SHM with a `PutImage` fallback.
+- True per-pixel background transparency through a 32-bit ARGB visual, with
+  whole-window compositor opacity as a fallback.
+- A draggable scrollbar for scrollback.
+- Static musl builds for x86_64 and aarch64, well below 3 MiB.
+
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pkgforge-apps/reliabilitty
+# SCREENSHOTS: Colors_and_Links::https://pla-shots.mrcreamy112233.workers.dev/r/reliabilitty/01_colors_and_links.avif Find_Text::https://pla-shots.mrcreamy112233.workers.dev/r/reliabilitty/02_find_text.avif Context_Menu::https://pla-shots.mrcreamy112233.workers.dev/r/reliabilitty/03_context_menu.avif
