@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/goddv/heion
 # KIND: AppImage
-# SIZE: 68467192
+# SIZE: 68053496
 # REQUIRES: *EGL1 *GLX *X11-xcb1 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

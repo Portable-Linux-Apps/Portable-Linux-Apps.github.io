@@ -7,5 +7,5 @@ Small, functional and simple source ports, created with help, efforts and bits o
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 9546232
+# SIZE: 9554424
 # REQUIRES: *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *jack *wayland-client Host_Libraries

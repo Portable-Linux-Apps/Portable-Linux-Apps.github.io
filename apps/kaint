@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ssserch/kaint
 # KIND: AppImage
-# SIZE: 74430968
+# SIZE: 76147192
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-client Host_Libraries

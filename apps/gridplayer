@@ -7,5 +7,5 @@ Play videos side-by-side
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 201595384
+# SIZE: 203135480
 # REQUIRES: *GL1 *asound2 *com_err2 *drm2 *fribidi *harfbuzz *p11-kit *thai *xcb-dri3 Host_Libraries

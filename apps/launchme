@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/uxandai/launchme
 # KIND: AppImage
-# SIZE: 187746808
+# SIZE: 188504568
 # REQUIRES: *X11-xcb1 *com_err2 *drm2 *fribidi *gpg-error *gtk-41 *harfbuzz *javascriptcoregtk-6.01 *soup-3.0 *webkitgtk-6.04 *xcb-dri3 Host_Libraries

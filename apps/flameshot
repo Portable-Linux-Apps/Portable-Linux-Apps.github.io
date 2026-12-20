@@ -7,5 +7,5 @@ Flameshot is a free and open-source, cross-platform  tool to take screenshots wi
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 50792952
+# SIZE: 58296824
 # REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries
