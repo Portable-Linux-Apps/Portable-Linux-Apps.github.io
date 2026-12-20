@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/boydsoftprez/nereussdr
 # KIND: AppImage
-# SIZE: 133503480
+# SIZE: 136591864
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *jack Host_Libraries

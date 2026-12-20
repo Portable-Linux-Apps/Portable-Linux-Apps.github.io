@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vornoff/neogeo-launcher
 # KIND: AppImage
-# SIZE: 8903160
+# SIZE: 8890872
 # REQUIRES: *OpenGL *Xcursor1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *Xss1 *Xxf86vm1 *asound2 *decor-0 *drm2 *gbm1 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

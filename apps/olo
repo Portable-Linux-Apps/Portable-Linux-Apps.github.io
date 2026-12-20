@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/benmyles/olo
+# KIND: AppImage
+# SIZE: 106027512
+# REQUIRES: *gbm1 Host_Libraries

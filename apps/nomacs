@@ -18,5 +18,5 @@ This script allows you to choose between the Official AppImage and the unofficia
 # SOURCES: https://github.com/pkgforge-dev/Nomacs-AppImage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 64367096
+# SIZE: 65047032
 # REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

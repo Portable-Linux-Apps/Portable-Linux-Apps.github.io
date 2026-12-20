@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/glacier-modding/navkit
 # KIND: AppImage
-# SIZE: 43297272
+# SIZE: 43362808
 # REQUIRES: *EGL1 *GLX *OpenGL *SM6 *gpg-error *wayland-client Host_Libraries
