@@ -7,5 +7,5 @@ A multi-platform Matrix chat client written in Rust, using the Makepad UI toolki
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 78330360
+# SIZE: 79845880
 # REQUIRES: *X11-xcb1 *asound2 *gpg-error *wayland-client Host_Libraries

@@ -7,5 +7,5 @@ An open-source PlayStation 3 emulator/debugger written in C++.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 84011117
+# SIZE: 83944311
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *drm2 *gpg-error *vulkan1 Host_Libraries

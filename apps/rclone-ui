@@ -7,5 +7,5 @@ The cross-platform desktop GUI for rclone & S3.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 220813816
+# SIZE: 220842488
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *harfbuzz *wayland-client Host_Libraries

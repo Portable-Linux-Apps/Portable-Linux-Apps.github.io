@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/chi11321/seepui
+# KIND: AppImage
+# SIZE: 19360248
+# REQUIRES: *gpg-error *harfbuzz *wayland-client Host_Libraries

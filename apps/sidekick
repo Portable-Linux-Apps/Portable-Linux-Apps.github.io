@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sidekick-poe/sidekick
 # KIND: AppImage
-# SIZE: 93309432
+# SIZE: 93379064
 # REQUIRES: *Xrandr2 *Xt6 *Xtst6 *input10 *lttng-ust *wayland-client Host_Libraries
