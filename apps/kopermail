@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/bschelst/kopermail
+# KIND: AppImage
+# SIZE: 50620920
+# REQUIRES: OpenGL Vulkan

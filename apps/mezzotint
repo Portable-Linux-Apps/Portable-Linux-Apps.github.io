@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/terrorsquad/mezzotint
+# KIND: AppImage
+# SIZE: 42445304
+# REQUIRES: OpenGL Vulkan

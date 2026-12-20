@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zjs81/meshcore-open
+# KIND: AppImage
+# SIZE: 94738936
+# REQUIRES: *wayland-client Host_Libraries

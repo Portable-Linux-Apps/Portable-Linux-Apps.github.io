@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/frederikemmer/medialyze
 # KIND: AppImage
-# SIZE: 220069024
-# REQUIRES: FUSE2 *glib-2.0 Host_Libraries
+# SIZE: 203370586
+# REQUIRES: *glib-2.0 Host_Libraries

@@ -7,5 +7,5 @@ MMapper is a graphical MUD client for the game MUME (Multi-Users in Middle-earth
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 199965176
+# SIZE: 200436216
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-client Host_Libraries

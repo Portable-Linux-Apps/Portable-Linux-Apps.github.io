@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/crono141/battle-at-antares
+# KIND: AppImage
+# SIZE: 121350648
+# REQUIRES: *glib-2.0 *gobject-2.0 *gtk-3 *webkit2gtk-4.1 Host_Libraries

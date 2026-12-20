@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/skidium/anora
+# KIND: AppImage
+# SIZE: 23247352
+# REQUIRES: *asound2 Host_Libraries

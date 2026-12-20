@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ml-rust/calibr
+# KIND: AppImage
+# SIZE: 41531896
+# REQUIRES: Host_Libraries

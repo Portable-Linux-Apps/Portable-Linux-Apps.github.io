@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fridinator1/fswlauncher
+# KIND: AppImage
+# SIZE: 30706168
+# REQUIRES: *vulkan1 Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/twtrubiks/lyra-music
 # KIND: AppImage
-# SIZE: 86006264
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
+# SIZE: 20535800
+# REQUIRES: *asound2 Host_Libraries
