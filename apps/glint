@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/orphytype/glint
+# KIND: AppImage
+# SIZE: 18668024
+# REQUIRES: *asound2 Host_Libraries

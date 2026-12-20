@@ -9,5 +9,5 @@ Mandelbulber creatively generates three-dimensional fractals. Explore trigonomet
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 332888568
+# SIZE: 332962296
 # REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *harfbuzz Host_Libraries

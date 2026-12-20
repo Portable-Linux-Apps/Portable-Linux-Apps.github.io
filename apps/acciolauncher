@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ludvdber/acciolauncher
+# KIND: AppImage
+# SIZE: 86333944
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

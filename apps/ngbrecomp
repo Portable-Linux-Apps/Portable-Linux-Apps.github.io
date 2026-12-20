@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gamboozino/ngbrecomp
 # KIND: AppImage
-# SIZE: 42252792
+# SIZE: 42228216
 # REQUIRES: *EGL1 *GLX *OpenGL *harfbuzz *md4c Host_Libraries

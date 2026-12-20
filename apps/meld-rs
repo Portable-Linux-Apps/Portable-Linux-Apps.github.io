@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/brandochn/meld-rs
 # KIND: AppImage
-# SIZE: 38402552
+# SIZE: 39131640
 # REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries
