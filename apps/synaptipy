@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/anzalks/synaptipy
 # KIND: AppImage
-# SIZE: 208321016
+# SIZE: 206187000
 # REQUIRES: *EGL1 *GL1 *clntsh231 *drm2 *mimerapi *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

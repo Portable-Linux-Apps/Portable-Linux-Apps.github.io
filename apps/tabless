@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sectapunterx/tabless
 # KIND: AppImage
-# SIZE: 56498680
+# SIZE: 56502776
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

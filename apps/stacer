@@ -8,3 +8,4 @@ Linux System Optimizer and Monitoring
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 38080824
+# REQUIRES: OpenGL

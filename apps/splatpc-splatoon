@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pc-porters/splatpc-splatoon-native-pc-port
 # KIND: AppImage
-# SIZE: 13105656
+# SIZE: 13142520
 # REQUIRES: *GL1 *wayland-client Host_Libraries

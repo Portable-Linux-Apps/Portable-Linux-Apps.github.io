@@ -8,3 +8,4 @@ LaTeX development environment
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 124166456
+# REQUIRES: OpenGL
