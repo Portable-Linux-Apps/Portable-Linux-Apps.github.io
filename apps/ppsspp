@@ -7,5 +7,5 @@ A PSP emulator for Android, Windows, Mac and Linux, written in C++.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 60940026
+# SIZE: 61146883
 # REQUIRES: OpenGL Vulkan

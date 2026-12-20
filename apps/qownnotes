@@ -7,5 +7,5 @@ Plain text notepad and todo list manager with markdown support that works
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 66988536
+# SIZE: 67000824
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6EglFSDeviceIntegration6 *Qt6QmlLocalStorage6 *Qt6QuickControls26 *Qt6QuickControls2Basic6 *Qt6QuickControls2BasicStyleImpl6 *Qt6QuickControls2FluentWinUI3StyleImpl6 *Qt6QuickControls2Fusion6 *Qt6QuickControls2FusionStyleImpl6 *Qt6QuickControls2Imagine6 *Qt6QuickControls2ImagineStyleImpl6 *Qt6QuickControls2Impl6 *Qt6QuickControls2Material6 *Qt6QuickControls2MaterialStyleImpl6 *Qt6QuickControls2Universal6 *Qt6QuickControls2UniversalStyleImpl6 *Qt6QuickDialogs26 *Qt6QuickDialogs2QuickImpl6 *Qt6QuickEffects6 *Qt6QuickLayouts6 *Qt6QuickParticles6 *Qt6QuickShapes6 *Qt6QuickShapesDesignHelpers6 *Qt6QuickTemplates26 *Qt6QuickVectorImage6 *Qt6QuickVectorImageHelpers6 *Qt6WlShellIntegration6 *X11-xcb1 *com_err2 *drm2 *gpg-error *wayland-egl1 Host_Libraries

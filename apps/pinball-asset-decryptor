@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/davidvanderburgh/pinball-asset-decryptor
 # KIND: AppImage
-# SIZE: 552262136
+# SIZE: 555145720
 # REQUIRES: *EGL1 *GL1 *clntsh231 *drm2 *mimerapi *pcsclite1 *pulse *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

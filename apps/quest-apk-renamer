@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/notyetfound/quest-apk-renamer
 # KIND: AppImage
-# SIZE: 142187000
+# SIZE: 142195192
 # REQUIRES: *EGL1 *GL1 *Qt6VirtualKeyboard6 *Qt6VirtualKeyboardQml6 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
