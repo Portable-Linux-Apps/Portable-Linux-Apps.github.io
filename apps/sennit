@@ -1,0 +1,6 @@
+# sennit
+===
+ A lightweight, native code editor written in Rust (gpui) with a built-in AI chat. It drives the official Claude and Cursor CLIs, so you can use several accounts, keep one shared chat history, and never hand over an API key. Includes SSH remote editing, an integrated terminal, and a sandboxed extension system..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/notexenis/sennit

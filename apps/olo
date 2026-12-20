@@ -1,0 +1,6 @@
+# olo
+===
+ Olo is a desktop for Linux in the spirit of BeOS. It's written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/benmyles/olo

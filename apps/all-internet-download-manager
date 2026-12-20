@@ -1,0 +1,6 @@
+# all-internet-download-manager
+===
+ A free, open source download manager written in Rust, for Windows, Linux and macOS. It speeds up downloads with multiple connections and dynamic segmentation, resumes after failures without corrupting files, and connects to Chrome, Edge, Brave and Firefox through its own browser extension.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/opencode-initiative/all-internet-download-manager

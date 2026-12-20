@@ -1,0 +1,6 @@
+# rigel
+===
+ Fast, native, open-source end-to-end testing tool in Rust: API, database, Kafka/Redis and email in one test, with an MCP server so AI assistants can write and run tests..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/manish59/rigel

@@ -1,0 +1,6 @@
+# datacraft
+===
+ Open-source, clean-room reimplementation of the classic Microsoft Access workflow in pure Rust. Reads Jet3/Jet4 .mdb, ACE .accdb, SQLite and CSV; verified Jet4/ACE/SQLite writes; desktop shell, CLI and MCP/JSON-RPC over one command bus..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/realrauch/datacraft

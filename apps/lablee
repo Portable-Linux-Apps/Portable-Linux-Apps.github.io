@@ -1,0 +1,6 @@
+# lablee
+===
+ Native C++/Qt image annotation tool for detection, oriented boxes, 3D cuboids and segmentation. YOLO, VOC, COCO, DOTA. Teacher-model auto-labeling and augmentation..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/eulercodes/lablee

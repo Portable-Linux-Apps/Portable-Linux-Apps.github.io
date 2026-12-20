@@ -1,0 +1,6 @@
+# livesub
+===
+ Real-time bilingual captions for livestreams, videos and calls. The captions show in a browser page; the audio comes from a browser tab or a microphone. Speech-to-text can run entirely on your computer with Qwen3-ASR, which holds up even over background music; translation is your choice of a cloud model, a local LLM, Firefox's offline translation models, or none.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/nexustar/livesub

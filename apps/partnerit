@@ -1,0 +1,6 @@
+# partnerit
+===
+ Open-source guardrails for AI agents in IT operations. Agents work on your servers over SSH, RDP, VNC and web panels; you enter the passwords, watch live and approve risky commands after seeing their measured impact. Secrets are redacted, the agents build a knowledge base of your systems, and every step goes to a tamper-evident audit log..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/partnerit-pl/partnerit

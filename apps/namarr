@@ -1,0 +1,6 @@
+# namarr
+===
+ Self-hosted media renamer for movies, series and anime. FileBot-style matching against TMDB, TheTVDB, TVmaze and AniDB, ReNamer-style rules for photos and music, naming formats for Plex, Jellyfin, Emby and Kodi. Preview first, undo anything. Docker, web UI..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/firsttris/namarr

@@ -1,0 +1,6 @@
+# veyraeditor
+===
+ Veyra Studio: a free, lightweight VS Code alternative. Monaco editor in a native Rust + Tauri app for Windows, macOS and Linux, with Git, terminal, IntelliSense and Live Server built in. No AI, no telemetry..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/fcopensource/veyraeditor

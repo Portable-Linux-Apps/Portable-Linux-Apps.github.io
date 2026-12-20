@@ -1,0 +1,6 @@
+# rusty-pointsmith
+===
+ Desktop editor for cleaning up lidar point classifications in large LAS/LAZ tiles (Rust, egui + wgpu)..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/ianhorn/rusty-pointsmith

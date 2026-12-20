@@ -1,0 +1,6 @@
+# assetstudio
+===
+ AssetStudio is a cross-platform (Windows x64, Linux x64, and macOS x64/ARM64) desktop and command-line tool for exploring, inspecting, and exporting Unity assets and AssetBundles — featuring a persistent SQLite project index, lazy/low-memory loading, semantic asset references and global search, integrated 3D/shader/media previews, glTF/GLB/FBX/Unity export, and a headless CLI for batch automation..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/gustavomartins123/assetstudio

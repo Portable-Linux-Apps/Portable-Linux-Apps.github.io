@@ -1,0 +1,6 @@
+# worki
+===
+ Native macOS app for running Claude Code, Codex and other coding agents in parallel, each in its own git worktree and its own sandbox: a separate macOS user, Docker Sandboxes, Docker or Podman..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/fischsil/worki

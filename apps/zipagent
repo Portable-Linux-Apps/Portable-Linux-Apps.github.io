@@ -1,0 +1,6 @@
+# zipagent
+===
+ ZipAgent — a disk-space-aware archive extractor. Unpack ZIP, 7z, RAR and tar in place when there's no room for a second copy, resume safely after any interruption, and verify extracted files with SHA-256 manifests. Desktop app + CLI for Windows, macOS and Linux..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/manan-khanna05/zipagent

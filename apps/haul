@@ -1,0 +1,6 @@
+# haul
+===
+ Self-hosted download manager for file hosters, a headless JDownloader and pyLoad alternative. Premium accounts, Click'n'Load browser extension, captcha solving, auto-extract of RAR, 7z and ZIP, and hoster plugins in TypeScript. Docker image for your home server or NAS, written in Rust..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/firsttris/haul

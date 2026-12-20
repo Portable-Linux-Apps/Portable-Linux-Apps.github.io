@@ -1,0 +1,6 @@
+# malhound
+===
+ Static reverse engineering of Windows PE and Linux ELF/.deb files: control-flow and call graphs with plain-language labels, pseudo-C, IOC extraction, and a report that says which checks ran and which did not. Recursive-descent CFG on x86/x86-64; ARM, AArch64 and MIPS use a linear sweep. Early, pre-1.0..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/lime1star/malhound

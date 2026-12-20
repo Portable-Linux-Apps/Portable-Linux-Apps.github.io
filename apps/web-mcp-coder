@@ -1,0 +1,6 @@
+# web-mcp-coder
+===
+ Let the Gemini web version (Chat, Work mode) safely read and write the local authorized project code, and at the same time, through the local main control MCP and wmc CLI, the web-side capabilities are encapsulated into programming sub-agents such as Antigravity, Claude Code, Cursor, etc. that the local main Agent can dispatch and take over at any time. ..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/evepupil/web-mcp-coder

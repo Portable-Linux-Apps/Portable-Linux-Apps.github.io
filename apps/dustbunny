@@ -1,0 +1,6 @@
+# dustbunny
+===
+ Cross-platform disk analyzer, cleaner and system optimizer for macOS, Windows and Linux. Sunburst and treemap views, whole-disk search, Trash-first cleanup, app uninstaller, dev and AI cache cleanup, and reversible OS debloat. Local-first, no telemetry. Rust + Tauri..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/waelabdrabbo/dustbunny

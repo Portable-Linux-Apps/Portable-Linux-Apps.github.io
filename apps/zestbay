@@ -1,0 +1,6 @@
+# zestbay
+===
+ A PipeWire patchbay for Linux that visualizes your audio graph, hosts LV2, VST2, VST3, LADSPA, and CLAP effects plugins inline, and auto-connects ports with persistent routing rules..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/lemonxah/zestbay

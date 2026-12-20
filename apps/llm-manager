@@ -1,0 +1,6 @@
+# llm-manager
+===
+ Web dashboard to run your whole local LLM stack: manage vLLM, llama.cpp, Ollama, LM Studio and Strata services, one-click installers, live GPU/VRAM monitor (AMD ROCm + NVIDIA), LiteLLM gateway, browser chat and benchmarks. Linux + Windows..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/sliverfold/llm-manager
