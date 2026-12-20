@@ -1,6 +1,6 @@
 # EyeCanSee
 ===
-A viewer and manager for photos, videos, 3D models and CAD drawings, with an image editor, for Linux and Windows, written in Rust.
+A viewer and manager for photos, videos, 3D models, CAD drawings and PDFs, with an image editor, for Linux and Windows, written in Rust.
 
 - Browse folders, disks, SFTP/FTP servers and Android phones, with thumbnails.
 - Convert pictures and videos, find duplicates, annotate images and cover private data.
