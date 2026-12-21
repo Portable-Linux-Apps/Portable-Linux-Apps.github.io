@@ -126,4 +126,5 @@ that by providing one-click installation on various platforms.
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/w/wekan/bf6d1d61f4c01b6f.avif
 # SITES: https://wekan.fi https://github.com/wekan/wekan
 # KIND: AppImage
-# SIZE: 200756612
+# SIZE: 239110648
+# REQUIRES: *c.musl-x86_641 Host_Libraries

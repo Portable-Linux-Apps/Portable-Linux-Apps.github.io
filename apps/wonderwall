@@ -7,5 +7,5 @@ Wallpaper manager for Linux
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 54031552
-# REQUIRES: FUSE2 *GL1 *glib-2.0 *gobject-2.0 *harfbuzz Host_Libraries
+# SIZE: 37636600
+# REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

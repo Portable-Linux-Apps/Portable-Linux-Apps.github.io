@@ -6,6 +6,6 @@ A wireguard client GUI for Debian/Linux made with nextauri
 # SITES: https://github.com/leon3s/wireguard-gui
 # SOURCES: 
 # BUTTONS: 
-# KIND: AppImage
-# SIZE: 82426360
+# KIND: other
+# SIZE: 82426360 5152
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

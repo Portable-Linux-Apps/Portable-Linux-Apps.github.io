@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wolfix-code/tunnelix
+# KIND: AppImage
+# SIZE: 57489912
+# REQUIRES: *lttng-ust Host_Libraries

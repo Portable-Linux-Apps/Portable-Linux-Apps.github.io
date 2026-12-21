@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/monscriser/ufc3mons
 # KIND: AppImage
-# SIZE: 78375416
+# SIZE: 160123384
 # REQUIRES: *X11-xcb1 *vulkan1 *wayland-client Host_Libraries

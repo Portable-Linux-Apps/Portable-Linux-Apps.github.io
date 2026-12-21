@@ -4,6 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/go-gost/wisper
-# KIND: AppImage
-# SIZE: 100280824
+# KIND: other
+# SIZE: 100280824 5199
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

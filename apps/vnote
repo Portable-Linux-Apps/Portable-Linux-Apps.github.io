@@ -7,5 +7,5 @@ Note-taking application for pleasant Markdown
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 237365752
+# SIZE: 240097784
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *fribidi *gbm1 *gpg-error *harfbuzz *nss3 *nssutil3 *wayland-client *xcb-dri3 Host_Libraries

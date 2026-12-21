@@ -6,6 +6,6 @@ Video Trimmer cuts out a fragment of a video given the start and end timestamps.
 # SITES: https://github.com/pkgforge-dev/Video-Trimmer-AppImage
 # SOURCES: 
 # BUTTONS: 
-# KIND: AppImage
-# SIZE: 110352517
+# KIND: other
+# SIZE: 110352517 20919
 # REQUIRES: OpenGL

@@ -6,5 +6,5 @@ Vifm is a file manager with curses interface, which provides Vim-like environmen
 # SITES: https://github.com/vifm/vifm
 # SOURCES: 
 # BUTTONS: 
-# KIND: AppImage
-# SIZE: 2537976
+# KIND: other
+# SIZE: 2537976 20974

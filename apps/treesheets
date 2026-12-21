@@ -13,5 +13,5 @@ It's like a text editor, but with structure.
 # SITES: https://github.com/aardappel/treesheets https://strlen.com/treesheets
 # BUTTONS: Discord::https://discord.gg/HAfKkJz Google_group::https://groups.google.com/group/treesheets Wiki::https://github.com/aardappel/treesheets/wiki
 # KIND: AppImage
-# SIZE: 42707448
+# SIZE: 42793464
 # REQUIRES: *SM6 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries
