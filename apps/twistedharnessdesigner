@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/twisted-builds-llc/twisted_builds_harness_designer
 # KIND: AppImage
-# SIZE: 33585656
-# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *gpg-error Host_Libraries
+# SIZE: 36264440
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

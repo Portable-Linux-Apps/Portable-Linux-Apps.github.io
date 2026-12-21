@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/liwei9745/tvbox-lan
+# KIND: AppImage
+# SIZE: 159838195
+# REQUIRES: FUSE2 *glib-2.0 Host_Libraries

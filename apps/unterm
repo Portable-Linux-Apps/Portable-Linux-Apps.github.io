@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/zhitongblog/unterm
 # KIND: AppImage
-# SIZE: 50395640
+# SIZE: 51710456
 # REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries
