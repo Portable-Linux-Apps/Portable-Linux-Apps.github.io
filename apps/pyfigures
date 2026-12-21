@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/baigouy/pyfigures
 # KIND: AppImage
-# SIZE: 337156600
+# SIZE: 332544504
 # REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

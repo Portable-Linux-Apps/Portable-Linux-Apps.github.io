@@ -7,5 +7,5 @@ Matrix client for desktop written in Kotlin and using the Matrix Rust SDK.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 199657976
+# SIZE: 202070520
 # REQUIRES: Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/toolcrab/toolcrab
+# KIND: AppImage
+# SIZE: 36575736
+# REQUIRES: *asound2 Host_Libraries

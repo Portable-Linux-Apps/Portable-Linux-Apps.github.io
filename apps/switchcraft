@@ -7,5 +7,5 @@ Switchcraft watches GNOME's light/dark preference and runs your shell commands w
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 31991902
+# SIZE: 24398231
 # REQUIRES: OpenGL

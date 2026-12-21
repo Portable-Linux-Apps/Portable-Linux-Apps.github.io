@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gnostiko/ready2rip
 # KIND: AppImage
-# SIZE: 105675256
+# SIZE: 105630200
 # REQUIRES: *EGL1 *GL1 *drm2 *gbm1 *ncursesw6 *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

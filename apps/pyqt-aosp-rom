@@ -6,3 +6,4 @@
 # SITES: https://github.com/efeisot/pyqt-aosp-rom-builder
 # KIND: AppImage
 # SIZE: 59918840
+# REQUIRES: OpenGL

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/azlekayn/robot-vs-exmbo
 # KIND: AppImage
-# SIZE: 163850744
+# SIZE: 165792248
 # REQUIRES: *OpenCL1 *drm2 *va-drm2 *va-x112 *va2 *vdpau1 *vpl2 *vulkan1 Host_Libraries

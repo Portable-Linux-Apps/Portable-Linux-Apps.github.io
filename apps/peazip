@@ -7,5 +7,5 @@ PeaZip Appimage for linux 64bits
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 18793664
-# REQUIRES: FUSE2 *atk-1.0 *cairo2 *gdk-x11-2.0 *gdk_pixbuf-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gthread-2.0 *gtk-x11-2.0 *pango-1.0 Host_Libraries
+# SIZE: 52858765
+# REQUIRES: OpenGL

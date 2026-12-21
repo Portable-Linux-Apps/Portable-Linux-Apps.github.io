@@ -31,5 +31,5 @@ Features:
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 84551929
-# REQUIRES: OpenGL
+# SIZE: 85329893
+# REQUIRES: Host_Libraries

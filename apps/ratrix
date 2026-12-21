@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/m-k-b-solutions/ratrix
+# KIND: AppImage
+# SIZE: 46897656
+# REQUIRES: *asound2 *pipewire-0.3 Host_Libraries

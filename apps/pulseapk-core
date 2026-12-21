@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/deemoun/pulseapk-core
+# KIND: AppImage
+# SIZE: 21120192
+# REQUIRES: FUSE2 *asound2 Host_Libraries

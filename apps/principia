@@ -8,4 +8,4 @@ Open source physics-based sandbox game.
 # BUTTONS: 
 # KIND: AppImage
 # SIZE: 19565048
-# REQUIRES: *GLX *OpenGL *curl4 Host_Libraries
+# REQUIRES: *curl4 Host_Libraries

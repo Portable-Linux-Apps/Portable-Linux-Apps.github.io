@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fjenn/spotless-publik
 # KIND: AppImage
-# SIZE: 193100280
+# SIZE: 193124856
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *usb-1.0 *wayland-client *xcb-dri3 Host_Libraries

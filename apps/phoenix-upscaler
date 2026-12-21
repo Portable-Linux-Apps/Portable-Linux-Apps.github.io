@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/thekillsquad007/phoenix-upscaler
 # KIND: AppImage
-# SIZE: 348355064
+# SIZE: 518818296
+# REQUIRES: *EGL1 *GL1 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gtk-3 *pango-1.0 *pangocairo-1.0 *pulse *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 *xkbfile1 Host_Libraries
