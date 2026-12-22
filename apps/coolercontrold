@@ -9,5 +9,5 @@ Daemon for "coolercontrol", to monitor your cooling devices.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 48805056
+# SIZE: 48874688
 # REQUIRES: FUSE2

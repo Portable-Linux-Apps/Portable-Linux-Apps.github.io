@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/happy-loki/codexhub
 # KIND: AppImage
-# SIZE: 43297272
+# SIZE: 43330040
 # REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

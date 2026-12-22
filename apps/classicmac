@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/amcchord/classicmac
 # KIND: AppImage
-# SIZE: 71547384
+# SIZE: 71789048
 # REQUIRES: *EGL1 *GLX *GLdispatch *X11-xcb1 *asound2 *pulse *wayland-client *wayland-cursor *wayland-egl1 *xcb-glx *xcb-randr *xcb-sync1 *xcb-xfixes Host_Libraries
