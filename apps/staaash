@@ -1,9 +1,14 @@
-# staaash
+# Staaash
 ===
- A self-hosted file drive with desktop sync, sharing, and a modern web interface..
+The desktop app for Staaash, a file drive you run on your own server. It keeps folders on your computer in sync with your drive, and it lives in the tray.
+
+- Sync a folder two-way, download-only or upload-only
+- Pause syncing, or limit upload and download speed
+
+**You need a Staaash server, version 2.0 or newer.** The setup guide is on staaash.org.
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/itsmeares/staaash
+# SCREENSHOTS: Desktop_app_syncing_23_files::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/desktop-dark.jpg Web_drive_home_with_recent_files_and_shared_links::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/home-dark.jpg Shared_photo_folder_open_from_a_link::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/share-dark.jpg
+# SITES: https://staaash.org https://github.com/itsmeares/staaash
 # KIND: AppImage
 # SIZE: 118941858
 # REQUIRES: *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries
