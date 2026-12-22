@@ -24,5 +24,5 @@ CubicLauncher is an open-source launcher for Minecraft: Java Edition, developed 
 
 # BUTTONS: Download_Latest_Release::https://github.com/CubicLauncherDevs/CubicLauncher/releases/latest
 # KIND: AppImage
-# SIZE: 90130936
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
+# SIZE: 29276664
+# REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

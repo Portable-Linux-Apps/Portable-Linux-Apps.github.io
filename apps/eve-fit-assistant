@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/embers-of-the-fire/eve-fit-assistant
 # KIND: AppImage
-# SIZE: 37730808
+# SIZE: 37939704
 # REQUIRES: */nix/store/da0jhl7dj82flrp9wld11jp3pvs9raxa-sqlite-3.54.0/lib/libsqlite3 *fribidi *harfbuzz *wayland-client Host_Libraries

@@ -7,5 +7,5 @@ An experimental open-source emulator for Nintendo Switch (yuzu fork, nightly bui
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 68120547
+# SIZE: 68199266
 # REQUIRES: OpenGL Vulkan

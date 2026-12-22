@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/aheck/dukebuilder
 # KIND: AppImage
-# SIZE: 11950584
+# SIZE: 12106232
 # REQUIRES: *GL1 *ICE6 *SM6 *X11-xcb1 Host_Libraries

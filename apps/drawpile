@@ -7,5 +7,5 @@ Drawpile is a Free software collaborative drawing program that allows multiple u
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 57840832
+# SIZE: 57967808
 # REQUIRES: FUSE2 *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *gpg-error Host_Libraries

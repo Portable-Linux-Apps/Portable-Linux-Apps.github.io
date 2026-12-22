@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/faugus/faugus-launcher
 # KIND: AppImage
-# SIZE: 3118202
+# SIZE: 123254076
+# REQUIRES: OpenGL Vulkan
