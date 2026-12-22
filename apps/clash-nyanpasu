@@ -7,5 +7,5 @@ A Clash GUI based on tauri.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 247134712
+# SIZE: 248945144
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
