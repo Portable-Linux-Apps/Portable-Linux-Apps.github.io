@@ -1,0 +1,6 @@
+# vorpilot
+===
+ Kubectl, but with hands: a keyboard-first Kubernetes client for macOS, Windows and Linux, and in the browser for your team. The server edition: one install in a management cluster brings all your workload clusters into one web UI behind your OIDC single sign-on, with nothing to install on them..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/vortilis/vorpilot

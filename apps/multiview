@@ -1,0 +1,6 @@
+# multiview
+===
+ MultiView shows your friends' OBS streams in floating windows over your game. Connect to the streams they share through a WHEP-compatible server such as MediaMTX, detach each into its own window, and watch everyone's point of view while you play. A Windows and Linux app built with Electron, React and TypeScript..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/aeternoxx/multiview

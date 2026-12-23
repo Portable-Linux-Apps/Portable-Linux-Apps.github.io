@@ -1,0 +1,6 @@
+# ryoku-control-center
+===
+ A Rust and Tauri 2 desktop utility for Arch Linux and CachyOS. Explore system load, manage desktop settings, inspect packages and keep recovery copies of your desktop configuration. The first target is a regular user session on x86-64 Wayland with Hyprland..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/inomiddinov/ryoku-control-center

@@ -1,0 +1,6 @@
+# bicraft
+===
+ Open-source Power BI alternative in Rust: a desktop and browser BI app that opens, edits and writes PBIX, PBIT and PBIP files (TMDL, PBIR), with its own DAX engine, Power Query (M) refresh, interactive dashboards and an MCP server for AI agents. Windows, Linux, macOS..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/digorpeptra/bicraft

@@ -1,0 +1,6 @@
+# oxpad
+===
+ Written in Tauri 2 (Rust core) and CodeMirror 6. Vietnamese typing (Telex/VNI) runs properly on Mac because the editor uses the operating system's WebKit..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/boxiboxi/oxpad

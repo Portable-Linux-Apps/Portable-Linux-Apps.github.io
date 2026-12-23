@@ -1,0 +1,6 @@
+# tactile
+===
+ Open-source Logitech G HUB alternative for Linux, Windows, and macOS - direct HID++ 2.0, onboard memory, PipeWire audio DSP, OpenRGB, and mouse diagnostics in a 10 MB Rust + Tauri app..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/aboveproof/tactile

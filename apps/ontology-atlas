@@ -1,0 +1,6 @@
+# ontology-atlas
+===
+ A desktop app for work you hand to AI agents. You and your agent keep a Markdown map of your code or of a customer's organization, and every line says what it rests on. macOS, Linux and Windows (beta), with an MCP server for Claude Code, Codex and Cursor. No account, no Atlas server. Open source (MIT)..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/wlsdks/ontology-atlas

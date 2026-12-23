@@ -1,0 +1,6 @@
+# neural-forge
+===
+ Neural Forge — runs the DLSS 5 Neural Rendering model in Linux and Proton games: a Rust Vulkan layer that runs the network on the game's GPU, with a settings app and a CLI..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/labj1987/neural-forge
