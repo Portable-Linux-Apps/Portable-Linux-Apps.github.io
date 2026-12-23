@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/invoiceninja/flutter
 # KIND: AppImage
-# SIZE: 72727032
+# SIZE: 73456120
 # REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

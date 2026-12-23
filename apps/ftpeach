@@ -17,5 +17,5 @@ Open a local folder or a server in two panes and drag files between them. Suppor
 # SITES: https://ftpeach.com https://github.com/Smooveemaan/FTPeach
 # BUTTONS: Website::https://ftpeach.com Documentation::https://github.com/Smooveemaan/FTPeach/blob/master/docs/README.md Discord::https://discord.gg/3AXgJH7naW Ko-fi::https://ko-fi.com/smooveemaan Patreon::https://www.patreon.com/Smooveemaan
 # KIND: AppImage
-# SIZE: 90212856
+# SIZE: 90335736
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

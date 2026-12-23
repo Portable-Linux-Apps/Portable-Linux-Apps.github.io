@@ -21,5 +21,5 @@ gImageReader is a simple optical character recognition (OCR) application which a
 # SOURCES: https://github.com/pkgforge-dev/gimagereader-appimage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 74675633
+# SIZE: 74864086
 # REQUIRES: OpenGL

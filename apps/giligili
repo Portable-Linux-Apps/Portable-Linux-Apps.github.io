@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mengdehong/giligili
+# KIND: AppImage
+# SIZE: 37685752
+# REQUIRES: *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 Host_Libraries
