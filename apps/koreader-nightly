@@ -7,5 +7,5 @@ A document viewer for E Ink devices. Supported fileformats include EPUB, PDF, Dj
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 40845624
+# SIZE: 40874296
 # REQUIRES: OpenGL

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/reneweller-coding/kaleidoscopeenhanced
 # KIND: AppImage
-# SIZE: 40139256
+# SIZE: 38599160
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

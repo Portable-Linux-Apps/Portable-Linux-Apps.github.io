@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/imjustadudegamer/klingon-honor-guard-android-linux
+# KIND: AppImage
+# SIZE: 63347192
+# REQUIRES: *X11-xcb1 *Xcursor1 *Xfixes3 *Xi6 *Xrandr2 *Xss1 *asound2 *decor-0 *drm2 *ffi8 *fribidi *gbm1 *gcrypt20 *gpg-error *harfbuzz *pulse *wayland-client *wayland-cursor *wayland-egl1 *xcb-dri3 Host_Libraries
