@@ -7,7 +7,7 @@ The desktop app for Staaash, a file drive you run on your own server. It keeps f
 
 **You need a Staaash server, version 2.0 or newer.** The setup guide is on staaash.org.
 ===
-# SCREENSHOTS: Desktop_app_syncing_23_files::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/desktop-dark.jpg Web_drive_home_with_recent_files_and_shared_links::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/home-dark.jpg Shared_photo_folder_open_from_a_link::https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/share-dark.jpg
+# SCREENSHOTS: Desktop_app_syncing_23_files::https://pla-shots.mrcreamy112233.workers.dev/s/staaash/33ef3e0a48c7ac3d.avif Web_drive_home_with_recent_files_and_shared_links::https://pla-shots.mrcreamy112233.workers.dev/s/staaash/5830747a6423bd90.avif Shared_photo_folder_open_from_a_link::https://pla-shots.mrcreamy112233.workers.dev/s/staaash/dd1ece718e52760c.avif
 # SITES: https://staaash.org https://github.com/itsmeares/staaash
 # KIND: AppImage
 # SIZE: 118941858
