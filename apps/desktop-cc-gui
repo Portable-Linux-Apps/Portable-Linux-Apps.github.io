@@ -7,5 +7,5 @@ Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenC
 # SCREENSHOTS: /contribute_ss.webp
 # SITES: https://www.mossx.ai/download
 # KIND: AppImage
-# SIZE: 102435320
+# SIZE: 102611448
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

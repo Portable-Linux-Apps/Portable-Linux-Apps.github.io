@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kalink0/crush-forensics
 # KIND: AppImage
-# SIZE: 361249272
+# SIZE: 361310712
 # REQUIRES: *EGL1 *GL1 *Qt6EglFsKmsGbmSupport6 *Qt6QuickShapesDesignHelpers6 *Qt6WaylandCompositorIviapplication6 *Qt6WaylandCompositorPresentationTime6 *Qt6WaylandCompositorWLShell6 *Qt6WaylandCompositorXdgShell6 *clntsh231 *drm2 *mimerapi *pcsclite1 *speechd2 *tiff5 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server *xcb-dri3 Host_Libraries

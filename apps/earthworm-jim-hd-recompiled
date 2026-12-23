@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tekrantgaming/earthworm-jim-hd-recompiled
 # KIND: AppImage
-# SIZE: 34204152
+# SIZE: 34413048
 # REQUIRES: *X11-xcb1 *wayland-client Host_Libraries

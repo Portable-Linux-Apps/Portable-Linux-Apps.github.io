@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/outtuna/dota2cfgchanger
 # KIND: AppImage
-# SIZE: 4446712
-# REQUIRES: *GL1 Host_Libraries
+# SIZE: 5978616
+# REQUIRES: OpenGL

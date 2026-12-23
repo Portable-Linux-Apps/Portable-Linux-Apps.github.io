@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/misteranderson91/decky-sunshine-res-helper
 # KIND: AppImage
-# SIZE: 69760192
+# SIZE: 68240576
 # REQUIRES: FUSE2 *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
