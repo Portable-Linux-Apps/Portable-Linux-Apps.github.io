@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mvii7/dozer
+# KIND: AppImage
+# SIZE: 110541304
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *drm2 *fribidi *gpg-error *harfbuzz *usb-1.0 *xcb-dri3 Host_Libraries

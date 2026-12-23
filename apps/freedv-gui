@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/drowe67/freedv-gui
 # KIND: AppImage
-# SIZE: 81066488
+# SIZE: 76290552
 # REQUIRES: *ICE6 *SM6 *X11-xcb1 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ashalkhakov/freecoredata
 # KIND: AppImage
-# SIZE: 71342584
+# SIZE: 72067576
 # REQUIRES: *GL1 *ICE6 *SM6 *com_err2 *gpg-error *lcms22 *mariadb3 *pq5 Host_Libraries

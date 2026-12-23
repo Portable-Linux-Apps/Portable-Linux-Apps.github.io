@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gabbycat4/dd2recomp
+# KIND: AppImage
+# SIZE: 8288760
+# REQUIRES: *GLX *OpenGL Host_Libraries
