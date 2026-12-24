@@ -7,5 +7,5 @@ PCSX2 is a free and open-source PlayStation 2 (PS2) emulator, using a combinatio
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 60631544
+# SIZE: 60668408
 # REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *drm2 *gpg-error *harfbuzz Host_Libraries

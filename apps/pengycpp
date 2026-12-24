@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/patw/pengycpp
+# KIND: AppImage
+# SIZE: 33925624
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6OpenGL6 *Qt6WlShellIntegration6 *X11-xcb1 *com_err2 *gpg-error *wayland-client *wayland-egl1 Host_Libraries
