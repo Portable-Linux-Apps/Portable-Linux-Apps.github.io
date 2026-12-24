@@ -7,5 +7,5 @@ A Hex Editor for Reverse Engineers, Programmers and people  who value their reti
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 55355896
+# SIZE: 55376376
 # REQUIRES: *GL1 *GLX *OpenGL *wayland-client Host_Libraries

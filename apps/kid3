@@ -25,5 +25,5 @@ prefer Kid3-qt instead, which is without KDE dependencies.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 84039233
+# SIZE: 84271356
 # REQUIRES: Host_Libraries

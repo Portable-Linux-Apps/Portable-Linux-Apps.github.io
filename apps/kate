@@ -40,5 +40,5 @@ This script also installs kwrite.
 # SITES: https://kate-editor.org https://apps.kde.org/kwrite
 # SOURCES: https://github.com/pkgforge-dev/Kate-AppImage-Enhanced
 # KIND: AppImage
-# SIZE: 69687335
+# SIZE: 69948905
 # REQUIRES: OpenGL

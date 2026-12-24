@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arakuma-studio/jasperengine
 # KIND: AppImage
-# SIZE: 222554616
+# SIZE: 222722552
 # REQUIRES: *GL1 *Xrandr2 *wayland-client Host_Libraries

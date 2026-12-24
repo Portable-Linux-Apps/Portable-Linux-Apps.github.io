@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kartas39/k1drive
 # KIND: AppImage
-# SIZE: 28899832
+# SIZE: 30321144
 # REQUIRES: *KF6CoreAddons6 *KF6I18n6 *KF6KIOCore6 *KF6KIOWidgets6 *Qt6Core6 *Qt6DBus6 *Qt6Gui6 *Qt6Widgets6 Host_Libraries

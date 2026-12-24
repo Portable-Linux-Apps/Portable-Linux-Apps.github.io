@@ -7,5 +7,5 @@ A modern, lightweight, music player application built with Rust and the Dioxus f
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 72636920
+# SIZE: 72722936
 # REQUIRES: *asound2 Host_Libraries
