@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tgacquin/mm3d-dekui
+# KIND: AppImage
+# SIZE: 136555000
+# REQUIRES: *EGL1 *GLX *OpenGL *X11-xcb1 *com_err2 *harfbuzz *wayland-client Host_Libraries

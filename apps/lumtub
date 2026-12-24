@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/0x696c757a696f/lumtub
 # KIND: AppImage
-# SIZE: 58092024
-# REQUIRES: *EGL1 *Xfixes3 *asound2 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *epoxy *ffi8 *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *pulse *wayland-cursor *wayland-egl1 Host_Libraries
+# SIZE: 51161592
+# REQUIRES: *EGL1 *X11-xcb1 *Xfixes3 *apparmor1 *asound2 *cairo2 *drm2 *ffi8 *fribidi *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *graphene-1.0 *gtk-41 *harfbuzz *jpeg8 *lcms22 *ogg *pango-1.0 *pangocairo-1.0 *pangoft2-1.0 *vorbis Host_Libraries
