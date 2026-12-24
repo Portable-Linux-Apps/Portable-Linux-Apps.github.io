@@ -16,5 +16,5 @@ OBS Studio is a free and open source software for video recording and live  stre
 # SOURCES: https://github.com/pkgforge-dev/OBS-Studio-AppImage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 241736389
+# SIZE: 242277176
 # REQUIRES: *DeckLinkAPI Host_Libraries

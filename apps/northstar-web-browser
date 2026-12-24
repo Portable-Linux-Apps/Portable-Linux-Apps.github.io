@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nordstjernen-web/northstar-web-browser
 # KIND: AppImage
-# SIZE: 52427256
+# SIZE: 52345336
 # REQUIRES: *com_err2 *fribidi *harfbuzz *wayland-client Host_Libraries

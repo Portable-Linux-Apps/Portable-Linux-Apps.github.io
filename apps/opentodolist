@@ -7,5 +7,5 @@ A note and task managing application
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 73652728
-# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6VirtualKeyboardSettings6 *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries
+# SIZE: 77797880
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *Qt6Multimedia6 *X11-xcb1 *com_err2 *gpg-error *wayland-client Host_Libraries

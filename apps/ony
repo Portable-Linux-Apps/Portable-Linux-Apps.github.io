@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sceptive/ony
+# KIND: AppImage
+# SIZE: 57854456
+# REQUIRES: *X11-xcb1 *asound2 *com_err2 *gpg-error *usb-1.0 Host_Libraries

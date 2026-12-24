@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/geekrhapsody/odysseylauncher
+# KIND: AppImage
+# SIZE: 142399992
+# REQUIRES: *lttng-ust Host_Libraries
