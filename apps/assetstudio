@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gustavomartins123/assetstudio
 # KIND: AppImage
-# SIZE: 139319800
+# SIZE: 141859320
 # REQUIRES: *lttng-ust *wayland-client Host_Libraries

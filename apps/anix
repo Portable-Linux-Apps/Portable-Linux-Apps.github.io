@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/maidlover69/anix
 # KIND: AppImage
-# SIZE: 170822136
+# SIZE: 170965496
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *va-wayland2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

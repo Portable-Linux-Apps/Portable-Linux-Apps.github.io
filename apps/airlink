@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kasimtmc/airlink
 # KIND: AppImage
-# SIZE: 28543480
+# SIZE: 28576248
 # REQUIRES: *com_err2 *ffi8 *pulse-simple *pulse Host_Libraries
