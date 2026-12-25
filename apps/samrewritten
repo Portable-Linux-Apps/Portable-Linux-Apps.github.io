@@ -7,5 +7,5 @@ Steam Achievement Manager For Linux. Rewritten in C++.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 5249528
+# SIZE: 5257720
 # REQUIRES: *adwaita-1 *gio-2.0 *glib-2.0 *gobject-2.0 *graphene-1.0 *gtk-41 *pango-1.0 Host_Libraries

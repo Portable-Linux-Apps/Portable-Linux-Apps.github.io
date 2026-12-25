@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/siebe-uy/shiv
 # KIND: AppImage
-# SIZE: 22911480
+# SIZE: 21924344
+# REQUIRES: *wayland-client Host_Libraries

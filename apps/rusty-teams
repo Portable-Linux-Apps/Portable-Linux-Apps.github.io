@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/danieldaeschle/rusty-teams
 # KIND: AppImage
-# SIZE: 93764088
+# SIZE: 102672888
 # REQUIRES: *asound2 *gio-2.0 *glib-2.0 *gobject-2.0 *pulse-simple *pulse Host_Libraries
