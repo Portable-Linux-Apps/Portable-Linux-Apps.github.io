@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mattfor/lexiglance
 # KIND: AppImage
-# SIZE: 42379768
+# SIZE: 42961400
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz Host_Libraries

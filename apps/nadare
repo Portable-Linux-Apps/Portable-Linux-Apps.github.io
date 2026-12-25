@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/frostlinuxdev/nadare
 # KIND: AppImage
-# SIZE: 71150072
+# SIZE: 71256568
 # REQUIRES: *X11-xcb1 *com_err2 *drm2 *fribidi *gpg-error *harfbuzz *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/theinvisible/proton-forge
 # KIND: AppImage
-# SIZE: 30317048
+# SIZE: 30321144
 # REQUIRES: *EGL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries

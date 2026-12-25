@@ -7,5 +7,5 @@ A libre SIP client
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 199309816
+# SIZE: 199604728
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *asound2 *com_err2 *gpg-error Host_Libraries

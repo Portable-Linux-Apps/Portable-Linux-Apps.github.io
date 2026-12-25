@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ymatrix1/nd-matrix-1
 # KIND: AppImage
-# SIZE: 20605432
+# SIZE: 22301176
 # REQUIRES: *GL1 *X11-xcb1 *asound2 Host_Libraries

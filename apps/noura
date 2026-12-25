@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lobbystack/noura
+# KIND: AppImage
+# SIZE: 64403960
+# REQUIRES: *X11-xcb1 *asound2 *gpg-error Host_Libraries

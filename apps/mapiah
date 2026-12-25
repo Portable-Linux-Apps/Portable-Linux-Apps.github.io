@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rsevero/mapiah
 # KIND: AppImage
-# SIZE: 57398464
+# SIZE: 57402560
 # REQUIRES: FUSE2 *wayland-egl1 Host_Libraries

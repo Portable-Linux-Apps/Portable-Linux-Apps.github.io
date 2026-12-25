@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/davekai/navia
+# KIND: AppImage
+# SIZE: 38476280
+# REQUIRES: *asound2 Host_Libraries

@@ -7,5 +7,5 @@ Process viewer and system resource monitor, from the MATE Desktop Environment.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 34380928
+# SIZE: 34474624
 # REQUIRES: OpenGL

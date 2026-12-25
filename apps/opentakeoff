@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kentucky-ai/opentakeoff
 # KIND: AppImage
-# SIZE: 784153080
+# SIZE: 788322808
 # REQUIRES: *EGL1 *GL1 *ICE6 *SM6 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

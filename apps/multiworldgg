@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/multiworldgg/multiworldgg
 # KIND: AppImage
-# SIZE: 274901496
+# SIZE: 278948344
 # REQUIRES: *GL1 *atk-1.0 *cairo-gobject2 *cairo2 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *girepository-1.01 *glib-2.0 *gobject-2.0 *gtk-3 *pango-1.0 *pangocairo-1.0 Host_Libraries

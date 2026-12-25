@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/lyrilika/mukyu-launcher
 # KIND: AppImage
-# SIZE: 25803256
+# SIZE: 25983480
 # REQUIRES: *asound2 *c.musl-x86_641 *c Host_Libraries

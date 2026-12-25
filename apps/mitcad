@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mitcad/mitcad
 # KIND: AppImage
-# SIZE: 452942328
+# SIZE: 484022776
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *cups2 *gio-2.0 *glib-2.0 *gobject-2.0 *gpg-error *gthread-2.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
