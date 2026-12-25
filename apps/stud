@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/catpieleaf/stud
 # KIND: AppImage
-# SIZE: 151235702
-# REQUIRES: OpenGL
+# SIZE: 156083290
+# REQUIRES: OpenGL Vulkan

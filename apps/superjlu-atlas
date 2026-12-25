@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sweetcornna/superjlu-atlas
 # KIND: AppImage
-# SIZE: 1485304
+# SIZE: 1509880
 # REQUIRES: *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gnutls30 *gobject-2.0 *gtk-41 *javascriptcoregtk-6.01 *json-glib-1.0 *secret-1 *soup-3.0 *webkitgtk-6.04 Host_Libraries

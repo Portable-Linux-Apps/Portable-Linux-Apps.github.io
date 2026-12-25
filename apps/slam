@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sheynor43/slam
 # KIND: AppImage
-# SIZE: 20736504
-# REQUIRES: *pipewire-0.3 Host_Libraries
+# SIZE: 24304120
+# REQUIRES: OpenGL

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/blunedev/tellie
+# KIND: AppImage
+# SIZE: 115190264
+# REQUIRES: *lttng-ust Host_Libraries

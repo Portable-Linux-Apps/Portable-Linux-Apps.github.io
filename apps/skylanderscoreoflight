@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tsapz/skylanderscoreoflight
 # KIND: AppImage
-# SIZE: 4762104
-# REQUIRES: *GLX *OpenGL *archive13 *curl4 *usb-1.0 Host_Libraries
+# SIZE: 7121400
+# REQUIRES: *GL1 *archive13 *curl4 *usb-1.0 Host_Libraries

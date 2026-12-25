@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gustavocaruzogoncalves/sonic-4-episode-1-definitive-edition-recompiled
+# KIND: AppImage
+# SIZE: 21117432
+# REQUIRES: *GLX *OpenGL *SDL2-2.0 *spirv-cross-c-shared *vulkan1 Host_Libraries
