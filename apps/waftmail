@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/peng2132/waftmail
 # KIND: AppImage
-# SIZE: 68708856
+# SIZE: 68975096
 # REQUIRES: *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

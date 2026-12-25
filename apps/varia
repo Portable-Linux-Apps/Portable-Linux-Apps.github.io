@@ -27,5 +27,5 @@ Control a remote aria2 instance running on any server through Remote Mode
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 85580726
+# SIZE: 85660125
 # REQUIRES: OpenGL

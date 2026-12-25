@@ -9,5 +9,5 @@ This is an unofficial community AppImage repackaging of the proprietary Microsof
 # SOURCES: https://github.com/pkgforge-dev/visual-studio-code-appimage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 312522632
+# SIZE: 312467260
 # REQUIRES: OpenGL Vulkan
