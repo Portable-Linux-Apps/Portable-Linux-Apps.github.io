@@ -1,9 +1,0 @@
-# Transcritorio
-===
- App desktop local para transcricao automatica de entrevistas em portugues brasileiro.
-===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/antrologos/transcritorio
-# KIND: AppImage
-# SIZE: 893568192
-# REQUIRES: FUSE2 *EGL1 *GL1 *avcodec59 *avcodec60 *avdevice59 *avdevice60 *avdevice61 *avfilter10 *avfilter8 *avfilter9 *avformat59 *avformat60 *avutil57 *avutil58 *drm2 *pcsclite1 *sox *swresample4 *swscale6 *swscale7 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries
