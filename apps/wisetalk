@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/wiselessgroup/wisetalk
 # KIND: other
-# SIZE: 29178360 5183
+# SIZE: 30423544 5183
 # REQUIRES: *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *atk-1.0 *cairo-gobject2 *cairo2 *drm2 *epoxy *gbm1 *gdk-3 *gdk_pixbuf-2.0 *gio-2.0 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *pulse-simple *pulse *secret-1 Host_Libraries

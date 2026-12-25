@@ -7,5 +7,5 @@ Xbox 360 Emulator Research Project, fork of the Xenia emulator, with the aim of 
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 32750072
+# SIZE: 33028600
 # REQUIRES: *ICE6 *SM6 *X11-xcb1 *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries
