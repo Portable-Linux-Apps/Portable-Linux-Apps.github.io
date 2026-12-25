@@ -7,5 +7,5 @@ SciQLop is an ergonomic and efficient application to browse and label in situ pl
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 128485880
+# SIZE: 126609912
 # REQUIRES: *ICE6 *SM6 *Xcursor1 *Xfixes3 *Xft2 *Xinerama1 Host_Libraries

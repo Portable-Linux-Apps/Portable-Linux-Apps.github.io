@@ -7,5 +7,5 @@ PC-8801 emulator for macOS and other platforms
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 22374904
+# SIZE: 22383096
 # REQUIRES: *X11-xcb1 *asound2 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries

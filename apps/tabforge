@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cobhc95/tabforge
 # KIND: AppImage
-# SIZE: 264722936
+# SIZE: 315427320
 # REQUIRES: *OpenCL1 *asound2 *avcodec58 *avformat58 *avutil56 *capi203 *glib-2.0 *gobject-2.0 *gphoto26 *gphoto2_port12 *gstaudio-1.0 *gstreamer-1.0 *gsttag-1.0 *gstvideo-1.0 *lttng-ust *pcap1 *pcsclite1 *pulse *sane1 *usb-1.0 *wayland-client *wayland-egl1 *xkbregistry Host_Libraries

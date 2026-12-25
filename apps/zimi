@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/epheterson/zimi
 # KIND: AppImage
-# SIZE: 240835064
+# SIZE: 240871928
 # REQUIRES: *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

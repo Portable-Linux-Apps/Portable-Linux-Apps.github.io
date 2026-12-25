@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/miskibin/wave-daw
 # KIND: AppImage
-# SIZE: 288905720
+# SIZE: 282810872
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *asound2 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

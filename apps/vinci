@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dionatansimioni/vinci
+# KIND: AppImage
+# SIZE: 38406648
+# REQUIRES: *com_err2 *fribidi *gpg-error *harfbuzz *wayland-client Host_Libraries

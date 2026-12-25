@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/joyfulneurob/slb-agent
 # KIND: AppImage
-# SIZE: 213039722
-# REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *drm2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries
+# SIZE: 261648908
+# REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *drm2 *ecpg6 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *icui18n60 *icuuc60 *nspr4 *nss3 *nssutil3 *pango-1.0 *perl526 *pgtypes3 *pq5 *python3.6m1 *smime3 *tcl8.6 Host_Libraries

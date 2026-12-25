@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/brenoprata10/rommate
 # KIND: AppImage
-# SIZE: 88353272
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
+# SIZE: 118630904
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gpg-error *harfbuzz *nghttp214 *wayland-client Host_Libraries

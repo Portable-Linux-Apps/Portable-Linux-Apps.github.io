@@ -8,5 +8,5 @@ BitTorrent P2P multi-platform search engine for Desktop
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 63691256
+# SIZE: 64203256
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

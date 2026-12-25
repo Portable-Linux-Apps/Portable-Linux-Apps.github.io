@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nicolaikurz/railbench
 # KIND: AppImage
-# SIZE: 9112056
+# SIZE: 9206264
+# REQUIRES: Host_Libraries

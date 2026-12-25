@@ -7,5 +7,5 @@ Xbox streaming application, XStreaming client for windows/macOS/Linux(steamOS).
 # SCREENSHOTS: https://pla-shots.mrcreamy112233.workers.dev/x/xstreamingdesktop/1.avif https://pla-shots.mrcreamy112233.workers.dev/x/xstreamingdesktop/2.avif https://pla-shots.mrcreamy112233.workers.dev/x/xstreamingdesktop/3.avif https://pla-shots.mrcreamy112233.workers.dev/x/xstreamingdesktop/4.avif
 # SITES: https://github.com/Geocld/XStreamingDesktop
 # KIND: AppImage
-# SIZE: 136352427
+# SIZE: 136856857
 # REQUIRES: FUSE2 *SDL2-2.0 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstreamer-1.0 *gstva-1.0 *gstvideo-1.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 *va2 Host_Libraries

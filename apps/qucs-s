@@ -7,5 +7,5 @@ A circuit simulation program with Qt-based GUI.
 # SCREENSHOTS: https://Portable-Linux-Apps.github./contribute_ss.webp
 # SITES: https://ra3xdh.github.io/
 # KIND: AppImage
-# SIZE: 46717432
+# SIZE: 46762488
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

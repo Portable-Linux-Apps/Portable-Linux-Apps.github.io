@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/avaneesh-inamdar/stream-tube-desktop
 # KIND: AppImage
-# SIZE: 40516088
+# SIZE: 40536568
 # REQUIRES: *X11-xcb1 *asound2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries

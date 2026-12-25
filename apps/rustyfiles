@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gelenmedya/rustyfiles
+# KIND: AppImage
+# SIZE: 35719672
+# REQUIRES: OpenGL Vulkan

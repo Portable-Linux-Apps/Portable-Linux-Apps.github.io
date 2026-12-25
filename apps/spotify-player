@@ -7,5 +7,5 @@ A Spotify player in the terminal with full feature parity.
 # SOURCES: 
 # BUTTONS: 
 # KIND: Binary
-# SIZE: 48100399 211660999
+# SIZE: 52611582 228408719
 # REQUIRES: *asound2 Host_Libraries

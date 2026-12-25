@@ -19,5 +19,5 @@ Changes only affect GTK3/4 applications; other UI toolkits are not affected
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 59536958
+# SIZE: 59617762
 # REQUIRES: OpenGL

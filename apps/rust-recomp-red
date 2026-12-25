@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/albertoha94/rust.recomp.red
+# KIND: AppImage
+# SIZE: 128588280
+# REQUIRES: *gomp1 *vulkan1 Host_Libraries

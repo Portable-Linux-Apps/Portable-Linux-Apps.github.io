@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/akitaonrails/rea-outrun-2006
 # KIND: AppImage
-# SIZE: 189569528
+# SIZE: 193063416
 # REQUIRES: *OpenCL1 *asound2 *avcodec58 *avformat58 *avutil56 *capi203 *glib-2.0 *gobject-2.0 *gphoto26 *gphoto2_port12 *gssapi_krb52 *gstaudio-1.0 *gstreamer-1.0 *gsttag-1.0 *gstvideo-1.0 *krb53 *pcap1 *pcsclite1 *pulse *sane1 *usb-1.0 *wayland-client *wayland-egl1 *xkbregistry Host_Libraries

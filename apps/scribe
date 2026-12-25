@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gnacho/scribe
 # KIND: AppImage
-# SIZE: 33339896
+# SIZE: 33421816
 # REQUIRES: *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *vulkan1 *wayland-client *wayland-egl1 Host_Libraries

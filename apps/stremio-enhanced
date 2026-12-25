@@ -7,5 +7,5 @@ Electron-based Stremio client with support for plugins and themes. This is a com
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 319569897
+# SIZE: 319888186
 # REQUIRES: FUSE2 *EGL1 *GL1 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xrandr2 *Xv1 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cups2 *drm2 *fribidi *gbm1 *gcrypt20 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *gomp1 *gpg-error *gssapi_krb52 *gtk-3 *harfbuzz *idn2 *jack *nspr4 *nss3 *nssutil3 *p11-kit *pipewire-0.3 *pulse *smime3 *sndio7 *tasn16 *unistring5 *va-drm2 *va-wayland2 *va-x112 *va2 *vdpau1 *wayland-client *wayland-cursor *wayland-egl1 *xcb-xfixes Host_Libraries

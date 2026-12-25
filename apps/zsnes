@@ -9,5 +9,5 @@ The original ZSNES project needs patches to build and is not maintained anymore.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 24621283
+# SIZE: 24638308
 # REQUIRES: OpenGL

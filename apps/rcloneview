@@ -7,5 +7,5 @@ The ultimate GUI for Cloud Data Sync and File Management. Effortlessly browse, o
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 307119296
+# SIZE: 306660544
 # REQUIRES: FUSE2 *wayland-cursor Host_Libraries

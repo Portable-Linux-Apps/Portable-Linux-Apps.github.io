@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/pablovsouza/typex2-recomp
 # KIND: AppImage
-# SIZE: 125774328
+# SIZE: 125778424
 # REQUIRES: *EGL1 *GL1 *GLX *GLdispatch *gbm1 *wayland-client *xcb-dri3 Host_Libraries
