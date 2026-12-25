@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', function () {
   mounts.forEach(function (el) {
     AsciinemaPlayer.create(el.getAttribute('data-cast'), el, {
       preload: true,
-      autoplay: false,
-      loop: false,
+      autoplay: true,
+      loop: true,
       idleTimeLimit: 1,
       theme: 'monokai',
       terminalFontFamily: 'Fira Code, monospace'
