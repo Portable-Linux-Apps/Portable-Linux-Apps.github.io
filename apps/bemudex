@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/vish-1109/bemudex
 # KIND: AppImage
-# SIZE: 72960504
+# SIZE: 73214456
 # REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
