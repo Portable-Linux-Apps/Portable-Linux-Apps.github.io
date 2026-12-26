@@ -7,5 +7,5 @@ The shell-like, command line terminal file manager: simple, fast, extensible, an
 # SOURCES: 
 # BUTTONS: 
 # KIND: Binary
-# SIZE: 1572855 1870038
+# SIZE: 1572855 1866589
 # REQUIRES: *magic1 Host_Libraries

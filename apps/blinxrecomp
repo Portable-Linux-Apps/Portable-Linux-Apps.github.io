@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/blinxrecomp
 # KIND: AppImage
-# SIZE: 110447096
+# SIZE: 114878968
 # REQUIRES: *OpenGL *X11-xcb1 *asound2 *drm2 *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
