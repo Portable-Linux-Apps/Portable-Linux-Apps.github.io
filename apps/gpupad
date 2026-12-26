@@ -7,5 +7,5 @@ A flexible GLSL shader editor and IDE.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 51689976
+# SIZE: 43780600
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *com_err2 *gpg-error *harfbuzz Host_Libraries
