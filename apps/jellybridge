@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/oddbench-co/jellybridge
+# KIND: AppImage
+# SIZE: 20126200
+# REQUIRES: *EGL1 *asound2 *drm2 *fribidi *harfbuzz *lcms22 *pulse Host_Libraries
