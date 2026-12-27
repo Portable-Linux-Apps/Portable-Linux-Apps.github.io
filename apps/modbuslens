@@ -10,7 +10,7 @@ Free Modbus TCP & RTU client and server with network discovery, tag monitoring, 
 - Writes always ask for confirmation; nothing is written automatically
 ===
 
-# SCREENSHOTS: Overview_with_two_devices_online::https://craftparking.github.io/ModbusLens/assets/catalog/overview.webp Tags_tab_with_live_values::https://craftparking.github.io/ModbusLens/assets/catalog/tags.webp Address_Table_reading_holding_registers::https://craftparking.github.io/ModbusLens/assets/catalog/address-table.webp Trend_graph_with_three_pens::https://craftparking.github.io/ModbusLens/assets/catalog/trend.webp
+# SCREENSHOTS: Overview_with_two_devices_online::https://pla-shots.mrcreamy112233.workers.dev/m/modbuslens/fced578a0e622e32.avif Tags_tab_with_live_values::https://craftparking.github.io/ModbusLens/assets/catalog/tags.webp Address_Table_reading_holding_registers::https://pla-shots.mrcreamy112233.workers.dev/m/modbuslens/55779f962fbed967.avif Trend_graph_with_three_pens::https://craftparking.github.io/ModbusLens/assets/catalog/trend.webp
 # SITES: https://github.com/craftparking/modbuslens https://craftparking.github.io/ModbusLens/
 # BUTTONS: Documentation::https://craftparking.github.io/ModbusLens/documentation.html Community::https://www.reddit.com/r/ModbusLens/ Donate::https://buymeacoffee.com/craftparking
 # KIND: AppImage
