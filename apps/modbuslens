@@ -1,9 +1,18 @@
 # Modbuslens
 ===
- Free Modbus TCP & RTU client and server with network discovery, tag monitoring, and diagnostics.
+Free Modbus TCP & RTU client and server with network discovery, tag monitoring, and diagnostics.
+
+- **Read and write** holding/input registers, coils and discrete inputs over Modbus TCP or serial (RTU), with several devices at once
+- **Tags** with groups, engineering-unit scaling, alarms and CSV logging, plus live **Trend** graphs and a Raw Data frame log
+- **Address Table, Scanner, Serial Discovery** and network diagnostics to find devices and map unknown registers
+- **Device profiles** and a library of ready-made register maps for hundreds of devices
+- **Server mode** to simulate a device or act as a TCP-to-serial gateway, and a **Script** tab for test sequences
+- Writes always ask for confirmation; nothing is written automatically
 ===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/craftparking/modbuslens
+
+# SCREENSHOTS: Overview_with_two_devices_online::https://craftparking.github.io/ModbusLens/assets/catalog/overview.webp Tags_tab_with_live_values::https://craftparking.github.io/ModbusLens/assets/catalog/tags.webp Address_Table_reading_holding_registers::https://craftparking.github.io/ModbusLens/assets/catalog/address-table.webp Trend_graph_with_three_pens::https://craftparking.github.io/ModbusLens/assets/catalog/trend.webp
+# SITES: https://github.com/craftparking/modbuslens https://craftparking.github.io/ModbusLens/
+# BUTTONS: Documentation::https://craftparking.github.io/ModbusLens/documentation.html Community::https://www.reddit.com/r/ModbusLens/ Donate::https://buymeacoffee.com/craftparking
 # KIND: AppImage
 # SIZE: 74299896
 # REQUIRES: *EGL1 *GL1 *atk-1.0 *cairo-gobject2 *cairo2 *cups2 *drm2 *gdk-3 *gdk_pixbuf-2.0 *gtk-3 *harfbuzz *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
