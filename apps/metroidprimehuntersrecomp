@@ -4,5 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mstan/metroidprimehuntersrecomp
-# KIND: other
-# SIZE: 113837518 691
+# KIND: AppImage
+# SIZE: 92166648
+# REQUIRES: *OpenGL Host_Libraries
