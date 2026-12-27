@@ -7,5 +7,5 @@ Tool for processing film negatives.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 241342968
+# SIZE: 245828088
 # REQUIRES: *EGL1 *GL1 *Xfixes3 *drm2 *jpeg8 *sane1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
