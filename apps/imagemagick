@@ -8,5 +8,5 @@ This script lets you choose between the official AppImage and the unofficial Any
 # SITES: https://imagemagick.org
 # SOURCES: https://github.com/imagemagick/imagemagick https://github.com/pkgforge-dev/imagemagick-appimage
 # KIND: AppImage
-# SIZE: 33618424
+# SIZE: 33675768
 # REQUIRES: *fribidi *harfbuzz Host_Libraries
