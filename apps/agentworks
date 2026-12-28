@@ -1,9 +1,10 @@
 # agentworks
 ===
- Multiplayer AI across multiple coding CLIs — run Claude Code, Codex, Cursor, Antigravity & Pi side by side in a unified team workspace with shared skills, tools, deep context, and 24/7 workflows. MIT open source..
+ Team of online AI agents that many people share. Build them with Claude Code, Codex, Cursor, Antigravity or Pi, give each a goal and schedules, and run them on your company's own servers.
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/manishiitg/agentworks
+# SITES: https://agentworkshq.com/
+# SOURCES: https://github.com/manishiitg/agentworks-releases
 # KIND: AppImage
 # SIZE: 147257581
 # REQUIRES: FUSE2 *Xcomposite1 *Xdamage1 *Xfixes3 *Xrandr2 *asound2 *atk-1.0 *atk-bridge-2.0 *atspi *cairo2 *cups2 *drm2 *gbm1 *gio-2.0 *glib-2.0 *gobject-2.0 *gtk-3 *nspr4 *nss3 *nssutil3 *pango-1.0 *smime3 Host_Libraries
