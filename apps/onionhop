@@ -7,5 +7,5 @@ Privacy-first Desktop app that routes your traffic through Tor - Anonymous brows
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 120191480
+# SIZE: 120248824
 # REQUIRES: *lttng-ust Host_Libraries
