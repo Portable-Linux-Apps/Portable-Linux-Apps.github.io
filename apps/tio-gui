@@ -1,0 +1,6 @@
+# tio-gui
+===
+ Lightweight cross-platform serial terminal GUI built around tio with auto-reconnect, structured logging, and Modbus RTU support.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/keithxc/tio-gui
