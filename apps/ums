@@ -7,5 +7,5 @@ A DLNA, UPnP and HTTP(S) Media Server.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 220314104
+# SIZE: 220387832
 # REQUIRES: *Xi6 *Xtst6 *asound2 Host_Libraries
