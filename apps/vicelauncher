@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luckyhead11/vicelauncher
 # KIND: AppImage
-# SIZE: 35777016
+# SIZE: 16292344
+# REQUIRES: OpenGL Vulkan
