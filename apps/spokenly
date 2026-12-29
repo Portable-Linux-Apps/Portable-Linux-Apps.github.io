@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://spokenly.app
+# KIND: AppImage
+# SIZE: 108755448
+# REQUIRES: *asound2 Host_Libraries
