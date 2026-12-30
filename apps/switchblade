@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/anomalyco/switchblade
+# KIND: AppImage
+# SIZE: 10344952
+# REQUIRES: *cairo2 *harfbuzz *wayland-client Host_Libraries
