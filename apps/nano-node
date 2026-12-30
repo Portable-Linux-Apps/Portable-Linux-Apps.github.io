@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nanocurrency/nano-node
+# KIND: Binary
+# SIZE: 19332371 64146059
+# REQUIRES: *Qt5Core5 *Qt5Gui5 *Qt5Widgets5 Host_Libraries
