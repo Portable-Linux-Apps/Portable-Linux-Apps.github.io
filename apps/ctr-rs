@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/elipp/ctr-rs
 # KIND: AppImage
-# SIZE: 37140984
+# SIZE: 37366264
 # REQUIRES: *asound2 *wayland-client Host_Libraries

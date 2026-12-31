@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cresohq/cresoedit
 # KIND: AppImage
-# SIZE: 40905208
-# REQUIRES: *asound2 Host_Libraries
+# SIZE: 52435448
+# REQUIRES: *asound2 *vulkan1 Host_Libraries

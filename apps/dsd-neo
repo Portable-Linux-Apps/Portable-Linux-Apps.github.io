@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arancormonk/dsd-neo
 # KIND: AppImage
-# SIZE: 16108024
-# REQUIRES: *com_err2 *gpg-error *usb-1.0 Host_Libraries
+# SIZE: 66263544
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gpg-error *usb-1.0 *wayland-client Host_Libraries
