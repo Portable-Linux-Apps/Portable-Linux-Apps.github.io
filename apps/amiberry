@@ -18,5 +18,5 @@ interface for fine-tuning every aspect of the emulated hardware.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 45664324
+# SIZE: 45740376
 # REQUIRES: OpenGL

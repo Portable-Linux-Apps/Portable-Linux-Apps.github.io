@@ -7,5 +7,5 @@
 # SOURCES: https://github.com/pkgforge-dev/86box-AppImage-Enhanced
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 93985272
-# REQUIRES: *asound2 Host_Libraries
+# SIZE: 103283192
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL *asound2 *wayland-client Host_Libraries

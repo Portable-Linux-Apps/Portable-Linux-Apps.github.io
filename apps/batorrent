@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/batorrent-app/batorrent
 # KIND: AppImage
-# SIZE: 78051832
+# SIZE: 75872760
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *wayland-client Host_Libraries
