@@ -9,5 +9,5 @@ APX Ground Control
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 83474936
+# SIZE: 84089336
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *drm2 Host_Libraries

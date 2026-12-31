@@ -4,6 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/luohoa97/cordial
-# KIND: AppImage
-# SIZE: 97278456
+# KIND: other
+# SIZE: 16973476 7695
 # REQUIRES: *EGL1 *GL1 *drm2 *gbm1 *wayland-client Host_Libraries
