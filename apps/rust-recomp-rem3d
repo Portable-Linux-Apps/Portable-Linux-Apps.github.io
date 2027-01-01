@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/albertoha94/rust.recomp.rem3d
+# KIND: AppImage
+# SIZE: 128219640
+# REQUIRES: *asound2 *gomp1 *vulkan1 Host_Libraries

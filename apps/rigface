@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gjyoung1974/rigface
+# KIND: AppImage
+# SIZE: 31922304
+# REQUIRES: *fribidi *harfbuzz *wayland-client Host_Libraries

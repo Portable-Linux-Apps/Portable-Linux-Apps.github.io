@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sevagjb/printview3d
 # KIND: AppImage
-# SIZE: 224856568
-# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
+# SIZE: 225131000
+# REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries

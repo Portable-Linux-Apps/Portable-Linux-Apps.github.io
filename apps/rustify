@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/davidonchik/rustify
+# KIND: AppImage
+# SIZE: 41802232
+# REQUIRES: *asound2 Host_Libraries

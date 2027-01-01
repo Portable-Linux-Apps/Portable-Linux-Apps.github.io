@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/nightterror1721/populous-new-beginning-releases
+# KIND: AppImage
+# SIZE: 114682512
+# REQUIRES: *cairo2 *gobject-2.0 *pango-1.0 *pangocairo-1.0 *wayland-client *wayland-cursor Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/everybodyai/quickai
+# KIND: AppImage
+# SIZE: 1154779640
+# REQUIRES: *gomp1 *vulkan1 Host_Libraries
