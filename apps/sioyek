@@ -7,5 +7,5 @@ A PDF viewer designed for reading research papers and technical books.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 94998922
-# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gbm1 *gpg-error *harfbuzz Host_Libraries
+# SIZE: 97314525
+# REQUIRES: FUSE2 *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *gpg-error *harfbuzz Host_Libraries

@@ -7,5 +7,5 @@ The official Qt launcher for shadps4 PlayStation 4 emulator.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 58838796
+# SIZE: 58842764
 # REQUIRES: *OpenGL Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/velkchor/spotirs
+# KIND: AppImage
+# SIZE: 42859000
+# REQUIRES: *asound2 Host_Libraries
