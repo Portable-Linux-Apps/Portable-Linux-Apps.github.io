@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hlalumiere/rustytsc
+# KIND: AppImage
+# SIZE: 49601016
+# REQUIRES: *X11-xcb1 *gio-2.0 *glib-2.0 *gmodule-2.0 *gobject-2.0 *harfbuzz *wayland-client Host_Libraries

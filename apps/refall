@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gregwar/refall
+# KIND: AppImage
+# SIZE: 17312248
+# REQUIRES: *EGL1 *OpenGL Host_Libraries
