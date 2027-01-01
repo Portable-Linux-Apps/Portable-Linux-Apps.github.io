@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/arefmozafari/nasib
+# KIND: AppImage
+# SIZE: 28768760
+# REQUIRES: *fribidi *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mahamedg1424/netrust
+# KIND: AppImage
+# SIZE: 11090424
+# REQUIRES: *gpg-error Host_Libraries
