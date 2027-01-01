@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/dcore-labs/lorecraft
+# KIND: AppImage
+# SIZE: 9540800
+# REQUIRES: FUSE2 *asound2 Host_Libraries

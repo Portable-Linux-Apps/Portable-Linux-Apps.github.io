@@ -7,5 +7,5 @@ Modern markdown editor application, Build fast and efficient workflows.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 112634360
+# SIZE: 113330680
 # REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

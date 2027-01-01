@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rages4calm/breathoffire3psxrecomp
+# KIND: AppImage
+# SIZE: 196385272
+# REQUIRES: *GL1 *gomp1 *vulkan1 Host_Libraries

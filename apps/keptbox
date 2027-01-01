@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/keptbox/keptbox
+# KIND: AppImage
+# SIZE: 13879800
+# REQUIRES: *GL1 *KF6CoreAddons6 *KF6KIOCore6 *KF6KIOGui6 *KF6KIOWidgets6 *KF6Purpose6 *KF6Service6 *Qt6Core6 *Qt6Gui6 *Qt6Network6 *Qt6Widgets6 *wayland-client Host_Libraries

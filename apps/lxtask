@@ -7,5 +7,5 @@ LXTask - lightweight and desktop-independent task manager derived from xfce4-tas
 # SOURCES: https://github.com/ivan-hc/lxtask-appimage
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 30787995
+# SIZE: 30858085
 # REQUIRES: OpenGL

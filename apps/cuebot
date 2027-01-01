@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/techdaddykb/cuebot
+# KIND: AppImage
+# SIZE: 93334008
+# REQUIRES: *ggml-base-whisper1 *ggml-cpu-whisper1 *ggml-whisper1 *lttng-ust Host_Libraries

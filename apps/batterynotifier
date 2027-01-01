@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sandip124/batterynotifier
+# KIND: AppImage
+# SIZE: 25569784
+# REQUIRES: *lttng-ust Host_Libraries

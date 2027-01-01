@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ryanschrang/alienstudio
+# KIND: AppImage
+# SIZE: 45382136
+# REQUIRES: *asound2 Host_Libraries

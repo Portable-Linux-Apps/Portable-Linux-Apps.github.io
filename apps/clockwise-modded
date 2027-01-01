@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/princesingus/clockwise-modded
+# KIND: AppImage
+# SIZE: 65481208
+# REQUIRES: *Xft2 *Xrandr2 Host_Libraries

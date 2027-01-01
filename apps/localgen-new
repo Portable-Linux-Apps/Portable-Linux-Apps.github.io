@@ -4,6 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/szxc-wg/localgen-new
-# KIND: other
-# SIZE: 2236705 15078
+# KIND: AppImage
+# SIZE: 32279032
 # REQUIRES: *EGL1 *GL1 *GLX *OpenGL *X11-xcb1 *com_err2 *gpg-error Host_Libraries

@@ -7,4 +7,5 @@ A lightweight text editor written in Lua.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 6179320
+# SIZE: 3385848
+# REQUIRES: OpenGL

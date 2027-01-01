@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kreaton/edit3270
+# KIND: AppImage
+# SIZE: 51061294
+# REQUIRES: *lttng-ust Host_Libraries

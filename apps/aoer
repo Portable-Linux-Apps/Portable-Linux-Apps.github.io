@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/mcm190/aoer
+# KIND: AppImage
+# SIZE: 233118200
+# REQUIRES: *vulkan1 Host_Libraries
