@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/horizon-rust/horizon
+# KIND: AppImage
+# SIZE: 38074872
+# REQUIRES: OpenGL Vulkan

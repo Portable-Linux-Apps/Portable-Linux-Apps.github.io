@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/sharno/iriunwebcam-appimage
 # KIND: AppImage
-# SIZE: 35064322
-# REQUIRES: OpenGL
+# SIZE: 41086212
+# REQUIRES: OpenGL Vulkan

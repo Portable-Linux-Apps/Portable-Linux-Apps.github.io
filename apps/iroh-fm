@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/usagi-coffee/iroh-fm
 # KIND: AppImage
-# SIZE: 158157304
+# SIZE: 158169592
 # REQUIRES: *EGL1 *GLX *OpenGL *asound2 *com_err2 *gbm1 *harfbuzz *xcb-dri3 Host_Libraries
