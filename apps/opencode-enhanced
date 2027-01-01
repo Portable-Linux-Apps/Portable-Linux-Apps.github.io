@@ -7,4 +7,5 @@
 # SOURCES: https://github.com/pkgforge-dev/opencode-AppImage-Enhanced
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 187598170
+# SIZE: 188934659
+# REQUIRES: Vulkan

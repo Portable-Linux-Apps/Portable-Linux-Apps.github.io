@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/backmeupplz/plaintext
+# KIND: AppImage
+# SIZE: 45910520
+# REQUIRES: *harfbuzz Host_Libraries

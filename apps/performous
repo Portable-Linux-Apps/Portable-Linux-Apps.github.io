@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/performous/performous
 # KIND: AppImage
-# SIZE: 203351232
-# REQUIRES: FUSE2 *asound2 Host_Libraries
+# SIZE: 219531768
+# REQUIRES: *wayland-egl1 Host_Libraries

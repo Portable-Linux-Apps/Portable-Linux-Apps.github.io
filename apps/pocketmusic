@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tsarev-is/pocketmusic
+# KIND: AppImage
+# SIZE: 147343864
+# REQUIRES: *lttng-ust Host_Libraries

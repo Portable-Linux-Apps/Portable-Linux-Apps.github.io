@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ppmpreetham/plonk
+# KIND: AppImage
+# SIZE: 21916152
+# REQUIRES: *asound2 *gbm1 Host_Libraries

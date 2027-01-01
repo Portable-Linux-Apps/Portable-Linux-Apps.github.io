@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/tangency-labs/pcbcraft
 # KIND: AppImage
-# SIZE: 70839008
+# SIZE: 53553096
+# REQUIRES: Host_Libraries
