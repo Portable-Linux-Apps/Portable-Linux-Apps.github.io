@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/grazyping/grazysai
 # KIND: AppImage
-# SIZE: 14727672
+# SIZE: 14780920
+# REQUIRES: Host_Libraries
