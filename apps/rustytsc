@@ -1,0 +1,6 @@
+# rustytsc
+===
+ Wayland-native GPU-accelerated RDP/VNC/SPICE client for Linux, made to match (and exceed!) mstsc: a connection manager with groups, tabs and an encrypted store, GPU rendering and H.264, sharp at any scale, multi-monitor, RemoteApp..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/hlalumiere/rustytsc

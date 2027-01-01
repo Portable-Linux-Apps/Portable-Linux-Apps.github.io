@@ -1,0 +1,6 @@
+# agent-dispatch
+===
+ Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls & SSE streams, and inspect every request locally..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/audrey-cn/agent-dispatch

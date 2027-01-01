@@ -1,0 +1,6 @@
+# flashforge-bridge
+===
+ Offline desktop app (Rust + Tauri) to convert MakerWorld and Bambu Lab .3mf projects for Flashforge printers (Creator 5, Creator 5 Pro, AD5X, Adventurer 5M/Pro) while preserving designer settings and multi-color profiles..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/zamora322/flashforge-bridge

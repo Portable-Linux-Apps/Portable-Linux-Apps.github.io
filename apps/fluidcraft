@@ -1,0 +1,6 @@
+# fluidcraft
+===
+ Open-source CFD (computational fluid dynamics): simulates air and water flowing around vehicles, drones, ships and buildings. RANS finite volume (SST, transition, DES/LES, VOF, overset 6-DOF, compressible) and lattice Boltzmann, on GPU and CPU. Rule-based best-practice advisor, public benchmark validation, AI-agent control via MCP. Alpha..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/assistance-systems/fluidcraft

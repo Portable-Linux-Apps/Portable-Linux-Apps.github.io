@@ -1,0 +1,6 @@
+# nativeidea
+===
+ A fast, low-memory native desktop IDE built in pure Go & NSGo (no Electron/WebView) with multi-language LSP/DAP, Git/VCS, integrated terminal, and an extensible native plugin ecosystem for macOS, Windows, and Linux..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/nativeidea-dev/nativeidea

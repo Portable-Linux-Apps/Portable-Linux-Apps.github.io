@@ -1,0 +1,6 @@
+# xiaomi-interconnect
+===
+ Unofficial Xiaomi HyperOS Interconnect cross-platform desktop client (Linux, Windows, macOS): no additional mobile app or ADB required, native support for two-way cross-end clipboard, MiShare, device status awareness, two-way ring search, notification flow and Miaoxiang screencasting (Rust + GPUI)..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/yunzia/xiaomi-interconnect

@@ -1,0 +1,6 @@
+# hibr
+===
+ Hibr OCR: like Ollama, but for OCR. Pull, run and compare 25+ OCR engines and models (17 local and offline, 8 cloud OCR providers) in 100+ languages: Tesseract, PaddleOCR, EasyOCR, Surya, GLM-OCR, DeepSeek-OCR, Mistral OCR, Gemini. Desktop app, CLI, REST API, Python library and MCP server for AI agents..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/alaa-eldeen-essam/hibr

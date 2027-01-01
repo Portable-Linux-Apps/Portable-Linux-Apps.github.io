@@ -1,0 +1,6 @@
+# numera-video-sub-finder
+===
+ Extract burned-in subtitles offline into SRT, VTT, ASS, and JSON. Desktop app (Next.js + Tauri + wgpu) and AI-ready CLI in Rust for Windows and Linux..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/kiarosama/numera-video-sub-finder

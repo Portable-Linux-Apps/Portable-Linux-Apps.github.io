@@ -1,0 +1,6 @@
+# faxina
+===
+ Cleaning and maintenance for Linux, inspired by CCleaner, PrivaZer and Stacer. Removes backed up .deb, Flatpak, Snap and AppImage apps, cleans cache and browser traces, shows what takes up space and manages startup, services and updates. Made in GTK4 for Debian, Ubuntu and derivatives..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/bezkyn/faxina

@@ -1,0 +1,6 @@
+# sky-wallpaper
+===
+ Ultra-lightweight live video wallpaper engine written in Rust (D3D11/DXVA on Windows, ~2-5 MB RAM; Linux foundation in progress)..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/hordsky/sky-wallpaper

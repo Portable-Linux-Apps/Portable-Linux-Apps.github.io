@@ -1,0 +1,6 @@
+# magpie-rust
+===
+ Magpie-Rust — Independent local AI gateway for Claude Code, Codex, OpenCode and Gemini CLI. Route OpenAI and Anthropic requests, track tokens, limit task costs and switch providers on 429. Built in Rust. Unaffiliated with yetone/magpie..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/wnzai/magpie-rust

@@ -1,0 +1,6 @@
+# paxon-nt
+===
+ Packet radio terminal and node for Windows, macOS and Linux, written in Rust. Built-in AX.25, soundmodem (AFSK 1200, G3RUH 9600), KISS, 6PACK, AXUDP and hostmode TNCs, file transfer (YAPP, 7Plus, DIDADIT), and PaxNet, a digipeater with FlexNet, NET/ROM and convers. Successor to Paxon for Windows..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/udvlp/paxon-nt

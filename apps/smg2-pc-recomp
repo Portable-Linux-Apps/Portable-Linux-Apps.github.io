@@ -1,0 +1,6 @@
+# smg2-pc-recomp
+===
+ Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC exe; the game's own Vulkan runs on your driver. Boots to the title screen, not playable yet. Roadmap: docs/galaxy-plan.md. No game files included..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/lucas-blip-png/smg2-pc-recomp

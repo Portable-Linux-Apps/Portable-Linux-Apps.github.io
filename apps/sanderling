@@ -1,0 +1,6 @@
+# sanderling
+===
+ A quick little browser, 100% Rust, with its own JavaScript engine and WebGL. Blocks ads and runs Chromium extensions. Early preview for Windows, macOS and Linux..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/sanderlingbrowser/sanderling

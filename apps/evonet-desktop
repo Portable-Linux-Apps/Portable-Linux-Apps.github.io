@@ -1,0 +1,6 @@
+# evonet-desktop
+===
+ - Pure Rust Document Warehouse (Zero Python): Direct drag and drop (tauri://drag-drop) PDF (automatically convert old font TCVN3 → Unicode NFC + PDF scan warning), Word (.docx) to hold tables, Excel (.xlsx/.xls/.ods) and CSV for Q&A with citations..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/phonghhd/evonet-desktop

@@ -1,0 +1,6 @@
+# clack
+===
+ A slack client written in go and gio. what makes this different from any other slack client is that its really fucking fast. its __12x faster to open__ than taut. it aims for 100% parity with real slack while maintaining low resource usage.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/some-du6e/clack

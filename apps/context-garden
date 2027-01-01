@@ -1,0 +1,6 @@
+# context-garden
+===
+ 🌱 Context Garden is a context management suite for coding agents on multi-repo platforms. Shares system knowledge across repositories and agent swarms, and cuts what each agent reads: exact code ranges, clustered logs, remembered repo facts. Offline Claude Code skills, no LLM calls..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/oliverweissl/context-garden

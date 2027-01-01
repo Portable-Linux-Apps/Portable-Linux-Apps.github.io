@@ -1,0 +1,6 @@
+# wasos
+===
+ Open WebAssembly applications directly from a URL or local file, with true isolation on Linux (isolated threads, namespaces, seccomp-bpf, GPU and media) and strict network, file and permissions control.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/theanibalos/wasos

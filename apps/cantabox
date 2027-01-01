@@ -1,0 +1,6 @@
+# cantabox
+===
+ Desktop proxy client written in Rust + Slint, supporting Windows, macOS, and Linux. Dual-core mihomo and sing-box, without WebView, the interface memory is released when the window is closed. ..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/knifelfstudio/cantabox-gui

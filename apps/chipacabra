@@ -1,0 +1,6 @@
+# chipacabra
+===
+ A personal-first software updater for Windows, macOS and Linux: scans installed software, matches winget, WSL2, Homebrew, Mac App Store, Sparkle, Flatpak, Snap, Linux package managers and GitHub Releases, verifies installers and applies updates from CLI, TUI and GUI..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/xopoiii/chipacabra

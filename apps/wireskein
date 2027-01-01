@@ -1,0 +1,6 @@
+# wireskein
+===
+ WireSkein reads what a logic analyzer recorded: it finds by itself which lines carry which bus, and says what was sent. What it reads can be looked at on a screen, held to expectations in a test, or handed to a script or an AI agent. MIT license..
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/open-embedded-probe/wireskein

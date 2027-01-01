@@ -1,0 +1,6 @@
+# files
+===
+ Files (Rust + GPUI Fork of GNOME Nautilus). Built primarily for macOS (Metal + native AppKit integration), with Linux support (Wayland & X11 via wgpu + GPUI Adwaita UI):.
+===
+# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
+# SITES: https://github.com/carlosxfelipe/files
