@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/viceverse-cz/serein
 # KIND: AppImage
-# SIZE: 68467192
+# SIZE: 68594168
 # REQUIRES: *asound2 *gio-2.0 *glib-2.0 *gobject-2.0 *gstapp-1.0 *gstbase-1.0 *gstreamer-1.0 *gstvideo-1.0 *pulse Host_Libraries
