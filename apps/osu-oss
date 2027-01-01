@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/ruject/osu-oss
+# KIND: AppImage
+# SIZE: 202275320
+# REQUIRES: *lttng-ust Host_Libraries

@@ -7,5 +7,5 @@ Openterface Mini-KVM.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 55998968
+# SIZE: 56429048
 # REQUIRES: *X11-xcb1 *gbm1 *gpg-error Host_Libraries

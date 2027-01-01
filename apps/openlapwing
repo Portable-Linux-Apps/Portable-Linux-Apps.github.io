@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/open-free-llm-api/openlapwing
+# KIND: AppImage
+# SIZE: 86112760
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *Xcomposite1 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xinerama1 *Xrandr2 *drm2 *gbm1 *wayland-client *wayland-cursor *wayland-egl1 *wayland-server Host_Libraries
