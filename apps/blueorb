@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/louka2b/blueorb
+# KIND: AppImage
+# SIZE: 79665656
+# REQUIRES: *asound2 Host_Libraries

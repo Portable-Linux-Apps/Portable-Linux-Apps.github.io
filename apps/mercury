@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/rhizomatica/mercury
+# KIND: AppImage
+# SIZE: 34548216
+# REQUIRES: *GL1 *asound2 *com_err2 *gpg-error *usb-1.0 *wayland-client Host_Libraries

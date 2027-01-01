@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/realdealcpa-vr/iron-jarvis
+# KIND: AppImage
+# SIZE: 438675078
+# REQUIRES: *glib-2.0 Host_Libraries

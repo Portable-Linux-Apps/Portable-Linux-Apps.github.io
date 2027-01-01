@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/deadbeef7/electrobench
+# KIND: AppImage
+# SIZE: 27666936
+# REQUIRES: *GL1 *drm2 *gbm1 Host_Libraries

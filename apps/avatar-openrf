@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/fire18parrot/avatar-openrf
+# KIND: AppImage
+# SIZE: 37505528
+# REQUIRES: *EGL1 *GLX *OpenGL Host_Libraries

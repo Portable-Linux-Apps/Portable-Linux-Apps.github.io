@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yldm-ai/kaji
+# KIND: AppImage
+# SIZE: 176810488
+# REQUIRES: *va-drm2 *va2 Host_Libraries

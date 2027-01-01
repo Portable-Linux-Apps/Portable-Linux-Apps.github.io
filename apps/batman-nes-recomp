@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/quarantaeric-eng/batman-nes-recomp
+# KIND: AppImage
+# SIZE: 40409592
+# REQUIRES: *ffi8 *gdbm6 *glib-2.0 *gthread-2.0 *ncursesw6 *panelw6 Host_Libraries
