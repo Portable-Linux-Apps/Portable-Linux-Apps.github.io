@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/d3sox/nevumi
+# KIND: AppImage
+# SIZE: 212339192
+# REQUIRES: *GLX *OpenGL *drm2 *gbm1 Host_Libraries

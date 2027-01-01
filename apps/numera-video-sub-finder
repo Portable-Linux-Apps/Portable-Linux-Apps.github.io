@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kiarosama/numera-video-sub-finder
+# KIND: AppImage
+# SIZE: 194615800
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *gbm1 *gpg-error *wayland-client Host_Libraries

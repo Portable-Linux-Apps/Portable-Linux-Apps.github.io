@@ -7,5 +7,5 @@ A cross-platform tauri gui where Oblique Strategies meets Pomodoro
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 77982200
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz Host_Libraries
+# SIZE: 89451000
+# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries

@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/hailey-ross/nativemons
+# KIND: AppImage
+# SIZE: 338115064
+# REQUIRES: *EGL1 *asound2 Host_Libraries
