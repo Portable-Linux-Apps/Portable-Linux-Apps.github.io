@@ -5,4 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gjyoung1974/gtty
 # KIND: AppImage
-# SIZE: 49346496
+# SIZE: 52353528
+# REQUIRES: *X11-xcb1 *asound2 *com_err2 *fribidi *gpg-error *harfbuzz *jack *usb-1.0 *wayland-client Host_Libraries
