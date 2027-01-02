@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/astrovm/ytmusicfs
+# KIND: AppImage
+# SIZE: 19032568
+# REQUIRES: *EGL1 *GL1 Host_Libraries

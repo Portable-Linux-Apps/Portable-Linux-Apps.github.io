@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/yunzia/xiaomi-interconnect
+# KIND: AppImage
+# SIZE: 27970040
+# REQUIRES: *gio-2.0 *glib-2.0 *gobject-2.0 *secret-1 Host_Libraries

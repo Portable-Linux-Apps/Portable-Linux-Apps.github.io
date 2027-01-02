@@ -6,5 +6,6 @@ WinRAR unofficial AppImage, by ryuuzaki42.
 # SITES: https://github.com/ryuuzaki42/WinRAR_AppImage
 # SOURCES: 
 # BUTTONS: 
-# KIND: other
-# SIZE: 55411000 5124
+# KIND: AppImage
+# SIZE: 55411000
+# REQUIRES: *FAudio *OpenCL1 *glib-2.0 *gobject-2.0 *gstaudio-1.0 *gstreamer-1.0 *gstvideo-1.0 *lber-2.42 *ldap_r-2.42 *openal1 *pcap8 Host_Libraries
