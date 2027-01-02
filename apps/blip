@@ -1,9 +1,0 @@
-# Blip
-===
- BLIP - peer-to-peer LAN messenger for local networks, Hamachi, and Radmin VPN. Text, voice, video, screen share, and file transfer with no cloud, no servers, and no accounts. Electron + WebRTC. GPL-3.0.
-===
-# SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/krwg/blip
-# KIND: AppImage
-# SIZE: 83569144
-# REQUIRES: *EGL1 *GL1 *X11-xcb1 *com_err2 *drm2 *fribidi *gbm1 *gpg-error *harfbuzz *wayland-client Host_Libraries
