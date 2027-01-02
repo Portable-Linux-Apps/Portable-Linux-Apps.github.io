@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/cranyozen/vexo
+# KIND: AppImage
+# SIZE: 64498168
+# REQUIRES: *EGL1 *GL1 *GLX *OpenGL Host_Libraries

@@ -7,5 +7,5 @@ Synfig Studio animation software. This is the unofficial AppImage.
 # SOURCES: https://github.com/BobSynfig/synfig
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 78313976
+# SIZE: 78322168
 # REQUIRES: *ICE6 *SM6 *Xcursor1 *Xdamage1 *Xfixes3 *Xi6 *Xtst6 *asound2 *ltdl7 *lzo22 *opus *xcb-xfixes Host_Libraries

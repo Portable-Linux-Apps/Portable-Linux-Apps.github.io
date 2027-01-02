@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/matt-pulsipher/tt-revisited
+# KIND: AppImage
+# SIZE: 21338616
+# REQUIRES: *curl4 Host_Libraries

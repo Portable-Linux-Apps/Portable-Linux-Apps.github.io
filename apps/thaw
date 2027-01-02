@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jeffreykentjr/thaw
+# KIND: AppImage
+# SIZE: 169568760
+# REQUIRES: *asound2 *wayland-client Host_Libraries
