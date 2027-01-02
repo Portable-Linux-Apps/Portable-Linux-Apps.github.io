@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/marc1326/anvil-organizer
 # KIND: AppImage
-# SIZE: 83794424
+# SIZE: 83872248
 # REQUIRES: *EGL1 *GL1 *drm2 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries
