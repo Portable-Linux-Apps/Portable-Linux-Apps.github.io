@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/muxx/ummka
+# KIND: AppImage
+# SIZE: 178407928
+# REQUIRES: *EGL1 *GL1 *com_err2 *gbm1 *gpg-error *wayland-client Host_Libraries

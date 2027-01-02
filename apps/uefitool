@@ -8,5 +8,5 @@ firmware image into a tree structure, verifies image integrity and provides a GU
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 23811608
+# SIZE: 29867518
 # REQUIRES: OpenGL

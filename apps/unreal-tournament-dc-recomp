@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/djultra64/unreal-tournament-dc-recomp
+# KIND: AppImage
+# SIZE: 16181752
+# REQUIRES: *decor-0 *vulkan1 *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

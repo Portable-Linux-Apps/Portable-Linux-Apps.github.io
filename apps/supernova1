@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/gminustwo/supernova1
+# KIND: AppImage
+# SIZE: 84257272
+# REQUIRES: *vulkan1 Host_Libraries
