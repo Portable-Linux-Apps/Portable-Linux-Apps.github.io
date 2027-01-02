@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/louka2b/blueorb
 # KIND: AppImage
-# SIZE: 79665656
-# REQUIRES: *asound2 Host_Libraries
+# SIZE: 87800312
+# REQUIRES: *Xinerama1 *Xss1 *Xxf86vm1 *asound2 *decor-0 *drm2 *gbm1 *pulse *wayland-client *wayland-cursor *wayland-egl1 Host_Libraries

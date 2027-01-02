@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/jimbambuli/apk-starter
 # KIND: AppImage
-# SIZE: 258054739
+# SIZE: 258116309
 # REQUIRES: *GLESv3 *amidi *android_runtime *binder_ndk *camera2ndk *dl *dl_android *jnigraphics *m *mediandk *nativewindow *neuralnetworks *webviewchromium_plat_support Host_Libraries
