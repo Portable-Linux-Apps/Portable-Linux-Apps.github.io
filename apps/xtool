@@ -7,5 +7,5 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM.
 # SOURCES: 
 # BUTTONS: 
 # KIND: AppImage
-# SIZE: 101951992
+# SIZE: 105916920
 # REQUIRES: *com_err2 Host_Libraries

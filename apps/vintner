@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/guang233/vintner
+# KIND: AppImage
+# SIZE: 64350712
+# REQUIRES: *lttng-ust Host_Libraries

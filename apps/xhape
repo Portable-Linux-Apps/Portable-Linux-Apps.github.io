@@ -4,3 +4,6 @@
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/blad3mak3r/xhape
+# KIND: AppImage
+# SIZE: 133302776
+# REQUIRES: *asound2 *drm2 *fribidi *gpg-error *harfbuzz Host_Libraries
