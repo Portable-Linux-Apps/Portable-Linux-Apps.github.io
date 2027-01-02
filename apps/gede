@@ -3,7 +3,7 @@
  A graphical debugger using GDB.
 ===
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
-# SITES: https://github.com/jhn98032/gede
+# SITES: https://codeberg.org/Dexar/gede
 # KIND: AppImage
 # SIZE: 623808
 # REQUIRES: FUSE2 *Qt5Core5 *Qt5Gui5 *Qt5SerialPort5 *Qt5Widgets5 Host_Libraries
